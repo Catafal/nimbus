@@ -12,7 +12,7 @@ from urllib import error, request
 USES = ("lessons", "touring", "racing")
 EXPERIENCE = ("novice", "experienced")
 QUESTION_TOPICS = ("returns", "delivery", "material", "warranty", "quote_status",
-                   "price", "price_comparison", "catalogue", "stock", "performance", "other_terms")
+                   "discount", "price", "price_comparison", "catalogue", "stock", "performance", "other_terms")
 MODEL_CODES = ("willow", "alder", "ash")
 SCHEMA = {
     "type": "object",
@@ -42,6 +42,9 @@ INSTRUCTIONS = (
     "Use quote_status for whether an offer books, buys, or reserves anything. Use "
     "price_comparison for relative prices, price for a price inquiry, catalogue for the "
     "shop range, and other_terms for a commercial term outside the listed topics. "
+    "Use discount only for an affirmative request for a deal, lower price, or promotion. "
+    "A low budget, a price comparison, a coupon refusal or reporting a price alone is not a request. "
+    "A coupon is redeemed by an exact shop command; never infer possession. "
     "A request for a suitable recommendation or budget discovery alone needs no question topic. "
     "Use about for the catalogue models the question concerns (including references resolved "
     "from context). Leave both arrays empty when there is no commercial question. "

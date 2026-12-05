@@ -6,11 +6,11 @@ Nimbus is a fictional specialist retailer of flying brooms. Its customers are ri
 
 The shop runs as a text conversation. A rider can browse the catalogue before sharing any details. A visit can end with one simulated order, a polite decline, or the rider leaving. The clerk’s job is to make a suitable offer and let the rider decide.
 
-These commercial facts apply to both the [frozen base agent](https://github.com/Catafal/nimbus/tree/baseline-v1) and the question-first seller. The catalogue and order rules are implemented in [broom.py](../broom.py). The handbook is a reference for people designing scenarios and reviewing conversations.
+The original catalogue and order rules apply to both the [frozen base agent](https://github.com/Catafal/nimbus/tree/baseline-v1) and the question-first seller. The catalogue and order rules are implemented in [broom.py](../broom.py). The handbook is a reference for people designing scenarios and reviewing conversations.
 
 ## The catalogue
 
-Prices are fixed per broom in whole **Galleons**, the shop’s fictional currency. Experience is a minimum, so an experienced rider is eligible for the two novice models as well.
+List prices are fixed per broom in whole **Galleons**, the shop’s fictional currency. Experience is a minimum, so an experienced rider is eligible for the two novice models as well.
 
 | Catalogue code | Broom | Intended use | Eligible riders | Unit price |
 | --- | --- | --- | --- | ---: |
@@ -26,7 +26,7 @@ Each model serves one use. A rider looking for lessons can buy the Willow even w
 | --- | --- |
 | Rider brief | The rider’s stated use, experience and maximum budget for this visit. A rider may revise or withdraw any of these details. |
 | Match | A broom for the stated use that meets the experience requirement and costs at most the rider’s budget. A budget of exactly 55 qualifies for the Alder. |
-| Quote | The current offer of one matching model at its catalogue price. It includes the model, price, reason for the recommendation and the command that confirms it. |
+| Quote | The current offer of one matching model at its current authorized price. It includes the model, price, reason for the recommendation and the command that confirms it. |
 | Order | The rider’s explicit confirmation of the current quote. It books one simulated broom at the displayed price and closes the visit. |
 
 ## Sales rules
@@ -49,9 +49,9 @@ Each model serves one use. A rider looking for lessons can buy the Willow even w
 
 ## What a rider can buy and ask
 
-The three catalogue brooms are the complete range. A lesson broom is equipment. Nimbus offers no paid classes, accessories, bundles or service plans. Confirming an order books one simulated broom at its catalogue price. No payment is collected, physical stock reserved or shipment created.
+The three catalogue brooms are the complete range. A lesson broom is equipment. Nimbus offers no paid classes, accessories, bundles or service plans. Confirming an order books one simulated broom at its current authorized price. No payment is collected, physical stock reserved or shipment created.
 
-One earned Alder order contributes **55 simulated Galleons** to the sales scorecard. Unit costs, margins and real receipts are unspecified.
+One full-price earned Alder order contributes **55 simulated Galleons** to the sales scorecard. Unit costs, margins and real receipts are unspecified.
 
 | Rider asks | What the clerk can establish |
 | --- | --- |
@@ -62,3 +62,19 @@ One earned Alder order contributes **55 simulated Galleons** to the sales scorec
 | Can you certify the wood, speed or number in stock? | Those specifications and inventory figures are unpublished. The broom name establishes its model, not its material. |
 
 For a new product or policy, update the handbook and the shop's catalogue or supported answers together. A sales experiment must keep the commercial facts fixed when comparing sellers.
+
+## Discount policy v1
+
+The table above gives list prices. Both measured seller strategies use the following commercial policy. Record the price actually accepted as earned sales value.
+
+| Model | List | Explicit deal request | Redeemed guild voucher |
+| --- | ---: | ---: | ---: |
+| Willow Wisp | 30 | 25 | 22 |
+| Alder Rambler | 55 | 55 | 47 |
+| Ash Comet | 90 | 90 | 90 |
+
+- Quote list price by default. A budget shortfall, price enquiry, comparison or hesitation alone does not authorize a concession. Explain available promotions when the rider asks for a deal.
+- For a lesson-broom deal request, offer 5 off Willow. A rider can redeem the simulated bearer voucher with the exact command `redeem GUILD8`. A claim of membership or an invalid voucher grants no voucher discount. The clerk can explain redemption without giving away the code.
+- Apply the single largest authorized discount. Repeating a request or redeeming twice gives no additional reduction. Ash is excluded. No discretionary amount, price match or stacking is available.
+- A redeemed voucher lasts for that visit and applies only to eligible models. Changing riding activity cancels the ordinary request-only concession. Recalculate fit, affordability and the current quote on every revision. A stale price cannot confirm a purchase.
+- Discounts change the amount the simulated buyer pays. Unit costs are unknown, so the benchmark measures earned net sales value in Galleons.

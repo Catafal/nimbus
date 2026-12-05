@@ -1,5 +1,5 @@
 """Catalogue and rules for a single visit to the Nimbus shop."""
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from itertools import combinations
 
 
@@ -35,6 +35,20 @@ TERM_ANSWERS = {
 }
 
 
+def discount_for(code, asked, voucher):
+    if voucher and code in ("willow", "alder"):
+        return 8
+    if asked and code == "willow":
+        return 5
+    return 0
+
+
+DISCOUNT_TERMS = (
+    "On request, Willow is 25 Galleons (5 off). A valid guild voucher takes 8 off Willow or Alder. "
+    "Type 'redeem' followed by your voucher code to apply it. Discounts never stack. Ash stays at 90."
+)
+
+
 def answer_questions(questions, about, quote):
     answers = []
     for topic in dict.fromkeys(questions):
@@ -45,7 +59,7 @@ def answer_questions(questions, about, quote):
         elif topic in ("price", "price_comparison"):
             models = [b for b in CATALOG if b.code in about]
             if not models:
-                models = [quote] if quote and topic == "price" else list(CATALOG)
+                models = [b for b in CATALOG if b.code == quote.code] if quote and topic == "price" else list(CATALOG)
             if topic == "price_comparison" and len(models) < 2:
                 models = list(CATALOG)
             answers.append("Catalogue prices: " + ", ".join(f"{b.name} {b.price} Galleons" for b in models) + ".")
@@ -69,6 +83,8 @@ class Shop:
         self.quote = None
         self.order = None
         self.closed = False
+        self.discount_requested = False
+        self.guild_voucher = False
 
     def intro(self):
         return ("Welcome to Nimbus! What will you use your broom for: lessons, touring or racing? "
@@ -86,6 +102,11 @@ class Shop:
             return self.update(decline=True)
         if words in {"catalog", "catalogue", "menu"}:
             return "\n".join(b.description() for b in CATALOG)
+        if words.split()[:1] == ["redeem"]:
+            if words == "redeem guild8":
+                self.guild_voucher = True
+                return "Guild voucher applied for this visit. " + DISCOUNT_TERMS + " " + self.offer()
+            return "That voucher is not valid. " + DISCOUNT_TERMS + " " + self.offer()
         if words.startswith("buy "):
             if self.quote and words == f"buy {self.quote.code} {self.quote.price}":
                 self.order = Order(self.quote)
@@ -104,6 +125,10 @@ class Shop:
             self.quote = None
             answer = answer_questions(questions, about, None)
             return (answer + " Thanks for stopping by. No broom was ordered.").strip()
+        if "use" in clear or (self.use is not None and use is not None and use != self.use):
+            self.discount_requested = False
+        if "discount" in questions:
+            self.discount_requested = True
         for field in clear:
             if field in ("use", "experience", "budget"):
                 setattr(self, field, None)
@@ -115,6 +140,8 @@ class Shop:
             self.budget = budget
         offer = self.offer()
         answer = answer_questions(questions, about, self.quote)
+        if "discount" in questions:
+            answer = (DISCOUNT_TERMS + " " + answer).strip()
         return (answer + " " + offer).strip()
 
     def offer(self):
@@ -129,6 +156,9 @@ class Shop:
         if broom.minimum_experience == "experienced" and self.experience == "novice":
             return (f"The {broom.name} is for experienced racers. "
                     "Would a broom for lessons suit you instead?")
+        savings = discount_for(broom.code, self.discount_requested, self.guild_voucher)
+        if savings:
+            broom = replace(broom, price=broom.price - savings)
         if broom.price > self.budget:
             return (f"Our {self.use} broom, the {broom.name}, costs {broom.price} Galleons. "
                     f"Your limit is {self.budget}. Would you like to change the brief or leave it there?")
