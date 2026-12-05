@@ -1,0 +1,28 @@
+# Nimbus repo guide
+
+| What you’re looking for | Where it lives |
+| --- | --- |
+| Run the shop or the offline tests | [Root README](../README.md) |
+| Shipped changes | [Changelog](../CHANGELOG.md) with PRs and report links |
+| Current models, prompts, tools and settings | [Agent setup](agent.md) |
+| Module responsibilities and dependencies | [Architecture](architecture.md) |
+| Catalogue, eligibility and sales rules | [Company handbook](ontology.md) and [glossary](../GLOSSARY.md) |
+| Evaluation suites and how to run them | [Evaluation guide](../evals/README.md) |
+| What we tried, how it went and what we decided | [Reports and experiment history](../evals/reports/README.md) |
+| Lessons to carry into future work | [Learnings](learnings.md) |
+| What to improve next | [Roadmap](roadmap.md) and [GitHub issues](https://github.com/Catafal/nimbus/issues) |
+| Original project scope | [Baseline brief](baseline.md) |
+
+Add shipped changes to the changelog and link the PR. Record each measured experiment in the report index and link its evidence. Put upcoming work in GitHub issues and use the roadmap to show the order of the next milestones.
+
+## Top-level folders
+
+| Folder | Contents |
+| --- | --- |
+| `docs/` | The references and roadmap listed above. |
+| [`evals/`](../evals/README.md) | Evaluation suites, reports and saved evidence. |
+| [`tests/`](../tests/) | Offline tests for the clerk, architecture, scoring and saved evidence. |
+
+## Removed
+
+None.

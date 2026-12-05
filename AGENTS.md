@@ -1,6 +1,8 @@
 # Nimbus
 
-Use the broom-shop terms in docs/ontology.md. Run make check before calling a change complete. Keep orders simulated and prices in whole Galleons. Product evals and sales optimization are separate, later milestones.
+Use the [glossary](GLOSSARY.md) and [company handbook](docs/ontology.md). Keep orders simulated and prices in whole Galleons. Run `make check` before calling a change complete.
+
+Use the [repo guide](docs/README.md) to find where to record shipped changes, evaluation evidence, experiment decisions and planned work.
 
 Factory bindings and run evidence live on the machine that initialized this checkout. On a fresh clone, use the standard test command above. To start a formal run, install a local Factory binding first.
 
