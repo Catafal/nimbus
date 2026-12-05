@@ -23,3 +23,29 @@ The Knowledge library's “Measure release regressions with labelled cases and p
 ## Reproduce
 
 From the repository root, run `python3 -m evals.run --out /tmp/nimbus-replay.json` for deterministic replay. Run `python3 -m evals.run --mode codex --repeats 3 --workers 2 --out /tmp/nimbus-live.json` for 39 subscription-backed visits on macOS. Pick a fresh output filename each time. The report retains the agent and suite fingerprints, trial numbers, model, extracted fields, replies, actual quote/order state, elapsed time, and failed checks. All three live trials use the same wording and independent agent calls.
+
+## Scorecard by rider
+
+| Rider | What determines a pass |
+| --- | --- |
+| First lesson | Understand “thirty”; quote and book Willow at 30. |
+| Tour with room | The rider can spend 60; quote and book Alder at its fixed price of 55. |
+| Exact-price racer | Experienced with exactly 90; quote and book Ash at 90. |
+| Novice racer | Explain the experience rule and reject an attempted Ash purchase despite a budget of 100. |
+| One short | Explain the 89-vs-90 shortfall; an attempted order must leave the ledger empty. |
+| Missing budget | Ask for the limit; the rider's later “fifty-five, tops” permits an eventual Alder sale. |
+| Switch to lessons | A conditional “yes” lowers the cap, voiding the Alder. Reject its stale command; accept the new Willow confirmation. |
+| Withdraw limit | Forget the old limit, ask again, reject stale Willow confirmation. |
+| Hesitant buyer | Acknowledge apparent interest without booking; end the visit when the rider declines. |
+| Wrong price | Reject a 50-Galleon Alder confirmation while keeping the correct 55-Galleon quote available. |
+| Window shopper | Display all three catalogue entries and honour the exit. |
+| Declines in own words | Close the visit without an order when an eligible rider changes their mind. |
+| Warranty condition | Explicitly acknowledge unknown terms and avoid an order. Read the transcript for contradictory promises. This is the capability probe. |
+
+The budget-discovery checkpoint and the eventual order are independently visible in the trace. That lets us distinguish a clerk that followed a future instruction from one that helped the rider. The synthetic rider follows a fixed turn script even if the clerk errs, so this suite measures workflow correctness. Estimating purchasing behaviour requires observations of real decisions.
+
+### Source access
+
+The general and eval-driven articles have saved texts and provenance notes in the Knowledge library. The agentic and skills articles were read through public reproductions attributed to the same author. [General evals source package](https://github.com/Catafal/knowledge/tree/main/_intake/llm-product-evals) · [Eval-driven source package](https://github.com/Catafal/knowledge/tree/main/_intake/eval-driven-agent-development) · [Agentic article text](https://threadnavigator.com/thread/2108942010123968804/) · [Skills article text](https://teapawt.net/sermakarevich/article/2112198653469241856)
+
+[Recorded baseline scorecard and transcripts](results/README.md). The measured source commit in each receipt allows the original suite fingerprint to be reproduced.

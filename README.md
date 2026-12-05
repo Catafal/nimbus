@@ -16,6 +16,6 @@ Try “I’m a new rider. I want a touring broom and can spend 60 Galleons.” T
 
 For the OpenAI API instead, supply `OPENAI_API_KEY` in your environment and run `python3 nimbus.py --provider openai`. Optionally set `OPENAI_MODEL`. You choose the provider explicitly. The subscription route never falls back to API billing.
 
-Each visit runs in memory. OpenAI interprets ordinary language. The shop sets prices and validates requirements and consent. The product baseline is ready to compare once the evaluation cases are designed.
+Each visit runs in memory. OpenAI interprets ordinary language. The shop sets prices and validates requirements and consent. The [first rider evaluation](evals/README.md) defines a good sale, a good no-sale, and the scorecard for comparing agent versions.
 
 Run `make check` for the offline software tests. [Baseline and future experiments](docs/baseline.md) · [Architecture](docs/architecture.md)
