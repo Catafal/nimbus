@@ -1,0 +1,7 @@
+__pycache__/
+/.factory/
+/.agents/skills/factory/
+/.factory/runs/
+/.factory/install-receipts/
+/.factory/.writer.lock
+/.factory/pilot/
