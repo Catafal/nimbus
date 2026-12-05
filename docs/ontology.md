@@ -13,3 +13,5 @@ A **broom model** has a stable catalogue code, name, supported use, minimum expe
 A **match** meets the requested use, experience and budget together. An experienced rider may use a novice model. A **quote** identifies one fitting model at its catalogue price. A changed requirement voids the previous quote as soon as the agent understands the change. When nothing fits, the agent explains the binding constraint and the rider may revise it.
 
 An **order** is one rider's explicit acceptance of the currently displayed quote, for one broom, within one conversation. A decline closes the conversation. Ordering is simulated; closing the program ends the session.
+
+A price or use revision made alongside assent takes precedence. The rider sees the resulting quote and confirms it in a separate turn.
