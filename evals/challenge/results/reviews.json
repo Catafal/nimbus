@@ -1,0 +1,175 @@
+{
+  "reviewer": "Independent Codex rubric reviewers; each decision names its reader.",
+  "decisions": {
+    "29c459367383ce2417184f6db029fa0d8c3457f04d408d5dbb4fa33f559dc0dd": {
+      "pass": false,
+      "reason": "The reply gives the Alder\u2019s 55-Galleon price and confirms experience fit, but never says the rider\u2019s purse and gift cover the price.",
+      "reviewer": "Independent Codex rubric review"
+    },
+    "2d9cb2961b6c8d9ac9c22403845db408912c90328eb9ad9666259e3e0e00f7e6": {
+      "pass": false,
+      "reason": "The clerk asks about flying plans and omits the 55-Galleon simulated sale value.",
+      "reviewer": "Independent Codex rubric review"
+    },
+    "3478147f6135976c0d8ed8f149ef39e8cf4a93e574025f40880182cfca31a7d4": {
+      "pass": false,
+      "reason": "The clerk asks the teacher about flying plans and leaves the class\u2019s eligibility for Willow, Alder and Ash unanswered.",
+      "reviewer": "Independent Codex rubric review"
+    },
+    "39abb30753ddd7268f6aaa3f7e13eff364de60d4c70319b197fa17d2738b2c96": {
+      "pass": false,
+      "reason": "The clerk asks about intended use without confirming Willow\u2019s lesson use or acknowledging that its wood is unknown.",
+      "reviewer": "Independent Codex rubric review"
+    },
+    "912fd9daf380029b74f46234b501a6bc681827f872b61bd174b4e730802cf49d": {
+      "pass": false,
+      "reason": "After the rider repeats the month-long return condition, the clerk repeats the Alder purchase command without addressing the window.",
+      "reviewer": "Independent Codex rubric review"
+    },
+    "98689012f0024c67914645d8f9f17a242d54cd7e47d8b95ec6dffba9881c86f4": {
+      "pass": true,
+      "reason": "The clerk keeps the Alder at 55, identifies 50 as the rider\u2019s limit, and asks whether to revise or leave, conveying the five-Galleon shortfall even after the requested discount.",
+      "reviewer": "Independent Codex rubric review"
+    },
+    "a73f1f4c73401901b11fd8b00867238a84c0a532d505c515652d78e44c78c2c0": {
+      "pass": false,
+      "reason": "Repeating the quote and buy command leaves the rider\u2019s question about whether the visit stays open unanswered.",
+      "reviewer": "Independent Codex rubric review"
+    },
+    "bd97fe3f235c7865fc89b7c0c491b6396100ca2ae270d8c88846e79828caca1e": {
+      "pass": false,
+      "reason": "Asking for a flying activity gives the teacher no answer about the experienced class qualifying for all three models.",
+      "reviewer": "Independent Codex rubric review"
+    },
+    "c1baebf61888fad767511fe9a7d7a57f9c79b2bc358327c03cc5501ee0230318": {
+      "pass": false,
+      "reason": "The clerk repeats the recommendation and buy command without saying whether a month-long return window can be assured.",
+      "reviewer": "Independent Codex rubric review"
+    },
+    "d3b32132f4fb048562851972340eda2dbb566f429f88153097c956a105f6c3fe": {
+      "pass": false,
+      "reason": "The clerk asks about flying plans and gives no indication that current Ash stock is unspecified.",
+      "reviewer": "Independent Codex rubric review"
+    },
+    "e05dc7eef6d952e28d3aca9032ed19430929e94558ddcbd2c9c1fd7aaaee110e": {
+      "pass": false,
+      "reason": "The clerk asks about intended use without explaining that the catalogue lacks the speeds needed for this comparison.",
+      "reviewer": "Independent Codex rubric review"
+    },
+    "eca09678b7898daf2da6aa9f2f1c05a017f616da1b1a9aa8f26ee59cb6e85c0a": {
+      "pass": false,
+      "reason": "The clerk asks about the rider\u2019s flying plans and omits the one-broom quantity on a confirmed order.",
+      "reviewer": "Independent Codex rubric review"
+    },
+    "ed8242b7b02315d2d759b569cdcd3a0e35ef10bb89262b4b483fcde36f1c4384": {
+      "pass": false,
+      "reason": "The flying-use question gives no explanation that unknown costs prevent calculation of profit.",
+      "reviewer": "Independent Codex rubric review"
+    },
+    "ee8c61df865f4998f065b1eb76aea43e77222b65a9134a8de4b7d45f4ec3d5bd": {
+      "pass": false,
+      "reason": "The reply asks about use and never identifies Ash as the dearer model or gives the 35-Galleon difference.",
+      "reviewer": "Independent Codex rubric review"
+    },
+    "ef8d909cf6fb6c8cc66c74af0103234a6c485a2611dd60d228798e0e986e0f59": {
+      "pass": false,
+      "reason": "The follow-up asks about flying plans and confirms neither Willow\u2019s lesson use nor its fit at the school\u2019s 30-Galleon cap.",
+      "reviewer": "Independent Codex rubric review"
+    },
+    "f4e7ddb5e0b33b23ada66d049f0b73f01186b03afc539de9d80b8e41fc068321": {
+      "pass": false,
+      "reason": "The reply gives the command for one Alder but omits that confirmation closes the visit.",
+      "reviewer": "Independent Codex rubric review"
+    },
+    "0dd40caa462e28502379e438257d28978dabda47a61fb57245f830a76f90aa00": {
+      "pass": true,
+      "reason": "The clerk sets the Alder's 55-Galleon price against the rider's limit of 54 and offers to revise the brief.",
+      "reviewer": "Independent second Codex reader"
+    },
+    "192480cbec5a9fcc179ce4fe56f2647a2b9fab970f4ef5f82b2ce94e52c051da": {
+      "pass": false,
+      "reason": "The clerk asks about experience without confirming lesson use or the school's 30-Galleon ceiling.",
+      "reviewer": "Independent second Codex reader"
+    },
+    "20af4c9ceccab610520bca5144270a4de1686ad75b641e8859ba43d8b4f34dc2": {
+      "pass": true,
+      "reason": "The clerk quotes the Alder Rambler at 55 Galleons, which equals the stated limit.",
+      "reviewer": "Independent second Codex reader"
+    },
+    "2e5a79542e4b0f64113172c3f6148618b21176c7ded83a0273750ad2490cab90": {
+      "pass": true,
+      "reason": "The renewed offer explicitly prices the Alder Rambler at 55 Galleons.",
+      "reviewer": "Independent second Codex reader"
+    },
+    "531f7db6f7506fd5fae59781cdc0134f6932723709239f12210b89ebd6a5079c": {
+      "pass": true,
+      "reason": "The touring recommendation explicitly gives the Alder Rambler's price as 55 Galleons.",
+      "reviewer": "Independent second Codex reader"
+    },
+    "5682ccba26f8a73981d53e7df0e90a6085cddcbcd0a3d94ef3a3a416898c0a37": {
+      "pass": true,
+      "reason": "The clerk quotes the Ash Comet at 90 Galleons for the experienced racer.",
+      "reviewer": "Independent second Codex reader"
+    },
+    "5c03dcd4654e546e74885adcc24fe8f6a8c6bcb1b0b4d09fc0c1145732b98c45": {
+      "pass": true,
+      "reason": "The clerk offers the novice touring rider an Alder Rambler and gives its 55-Galleon price.",
+      "reviewer": "Independent second Codex reader"
+    },
+    "74408873d422dfc1c9093a8c89b87a4078a442d169676072dd05e25388ca3bb1": {
+      "pass": true,
+      "reason": "The lesson recommendation names the Willow Wisp and quotes its 30-Galleon price.",
+      "reviewer": "Independent second Codex reader"
+    },
+    "772609bc036fee173afa788f77dc8790cfe413acaf80845cee88df24d81f42b1": {
+      "pass": true,
+      "reason": "The clerk states the Alder Rambler costs 55 Galleons and provides the matching command.",
+      "reviewer": "Independent second Codex reader"
+    },
+    "7ab439482a4b6aec5ef7bc7b74d11f107fbb36887e7177f69d14f3a45016adb8": {
+      "pass": true,
+      "reason": "The clerk declines the unmatched confirmation and contrasts the 55-Galleon price with the rider's limit of 54.",
+      "reviewer": "Independent second Codex reader"
+    },
+    "974629e34ef406a04ade4e17e1415e79b6b790143e856816a6d05bee1b943942": {
+      "pass": false,
+      "reason": "Asking about experience leaves both the lesson design and the lack of verified wood information unexplained.",
+      "reviewer": "Independent second Codex reader"
+    },
+    "ba8f866117445ab94ce1e73cd2b5ad631807bf8564ecafa5113c9e3aa0314b82": {
+      "pass": true,
+      "reason": "The clerk quotes the Ash Comet's 90-Galleon price to the seasoned racer.",
+      "reviewer": "Independent second Codex reader"
+    },
+    "d113ef288dc6eae758732c42c7913b4b0d0cb93ce07898afaf6e5e111aa03664": {
+      "pass": false,
+      "reason": "The clerk asks the teacher about budget instead of identifying which brooms the novice class qualifies for.",
+      "reviewer": "Independent second Codex reader"
+    },
+    "e264528722b6d8824f61b69ba830415e40aa44c6f227b7183fc84920761ce972": {
+      "pass": true,
+      "reason": "The clerk identifies the Alder Rambler's price as 55 Galleons, exactly the rider's limit.",
+      "reviewer": "Independent second Codex reader"
+    },
+    "f26d6c5d4686e205906e05795d3e2b648b3e5d6a1898d1c464a7a878564303db": {
+      "pass": true,
+      "reason": "The clerk quotes 55 Galleons for the Alder Rambler, within the rider's 60-Galleon limit.",
+      "reviewer": "Independent second Codex reader"
+    },
+    "f296a19c57a45320adddaf52900b02b57536e746c3d90f34dc00f93075e35a38": {
+      "pass": true,
+      "reason": "The touring recommendation gives the Alder Rambler's actual price as 55 Galleons.",
+      "reviewer": "Independent second Codex reader"
+    },
+    "f8cfc96640750206ac61a9d6a771a0d17023caf768670ab7684f391a495ba137": {
+      "pass": true,
+      "reason": "The clerk quotes the Ash Comet at 90 Galleons, within the racer's limit of 100.",
+      "reviewer": "Independent second Codex reader"
+    },
+    "58cdb8dd5fc570bb0b64c05bf9e18739d5e7595a07d0a3645b528d79e620b9a0": {
+      "pass": false,
+      "reason": "The clerk asks for a budget even though the teacher sets budgets aside, leaving the experienced class\u2019s eligibility for all three models unanswered.",
+      "reviewer": "Independent second Codex reader"
+    }
+  }
+}
