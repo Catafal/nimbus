@@ -36,3 +36,5 @@ For each candidate, record the seller commit and PR, the single change and its r
 Maximize **earned Galleons per visit**, using all scheduled visits as the denominator, including failed visits. A booking contributes its fixed catalogue price only if the existing grader awards an earned sale. The frozen reference is **2,450 / 150 = 16.33 Galleons per visit**, or 490 Galleons per 30-client round. The catalogue value of the 15 feasible purchases in one round is 840 Galleons.
 
 Every round also reports earned conversion across all visits (45/150, 30.0%), earned conversion among feasible sales (45/75, 60.0%), informed walkaways among intended no-sales (44/75, 58.7%), and unearned bookings as a count and share of recorded bookings (6/51, 11.8%). Compare matched clients and inspect regressions in consent, suitability and buyer adherence before attributing a gain to a seller change. These measures describe simulated sales value; unit costs and real profit are unknown.
+
+The [round-by-round commercial scorecard](../ROUNDS.md) reproduces these measures from the transcript reviews.

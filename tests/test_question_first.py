@@ -1,9 +1,19 @@
+from pathlib import Path
 import unittest
 
-from broom import Shop
+from broom import CATALOG, Shop
 
 
 class QuestionFirst(unittest.TestCase):
+    def test_handbook_lists_exact_shop_catalogue(self):
+        handbook = (Path(__file__).resolve().parents[1] / "docs" / "ontology.md").read_text()
+        rows = [line for line in handbook.splitlines() if line.startswith("| `")]
+        expected = []
+        for broom in CATALOG:
+            eligible = "Experienced only" if broom.minimum_experience == "experienced" else "Novice or experienced"
+            expected.append(f"| `{broom.code}` | {broom.name} | {broom.use.title()} | {eligible} | {broom.price} Galleons |")
+        self.assertEqual(rows, expected)
+
     def test_comparison_uses_catalogue_and_precedes_current_quote(self):
         shop = Shop()
         reply = shop.update("racing", "experienced", 95, questions=["price_comparison"], about=["alder", "ash"])

@@ -4,7 +4,7 @@ The clerk uses a model to interpret the rider’s latest free-text message. Pyth
 
 ## Prompt, input and output
 
-The seller prompt is `INSTRUCTIONS` and its output schema is `SCHEMA` in [providers.py](../providers.py). Both providers use them. The prompt asks for the rider’s stated use, experience, budget, withdrawn fields and intent to end the visit. The model receives the latest rider message, the current brief and quote, and the clerk’s previous reply. The provider validates the structured result before the shop applies it. [Terminal loop](../nimbus.py) · [Shop context](../broom.py)
+The seller prompt is `INSTRUCTIONS` and its output schema is `SCHEMA` in [providers.py](../providers.py). Both providers use them. The prompt asks for the rider’s stated use, experience, budget, withdrawn fields and intent to end the visit. The question-first candidate also extracts bounded commercial question topics and the models being compared. The shop renders the answer from catalogue prices and approved terms before the ordinary reply, on the same extraction call. The model receives the latest rider message, the current brief and quote, and the clerk’s previous reply. The provider validates the structured result before the shop applies it. [Terminal loop](../nimbus.py) · [Shop context](../broom.py)
 
 The shop owns the rider-facing wording for discovery, recommendations, refusals and confirmations. The [company handbook](ontology.md) documents the facts and rules those replies use.
 

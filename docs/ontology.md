@@ -6,7 +6,7 @@ Nimbus is a fictional specialist retailer of flying brooms. Its customers are ri
 
 The shop runs as a text conversation. A rider can browse the catalogue before sharing any details. A visit can end with one simulated order, a polite decline, or the rider leaving. The clerk’s job is to make a suitable offer and let the rider decide.
 
-This handbook describes the shop as implemented in the [frozen base agent, `baseline-v1`](https://github.com/Catafal/nimbus/tree/baseline-v1). The catalogue and order rules are implemented in [broom.py](../broom.py). The handbook is a reference for people designing scenarios and reviewing conversations.
+These commercial facts apply to both the [frozen base agent](https://github.com/Catafal/nimbus/tree/baseline-v1) and the question-first seller. The catalogue and order rules are implemented in [broom.py](../broom.py). The handbook is a reference for people designing scenarios and reviewing conversations.
 
 ## The catalogue
 
@@ -47,15 +47,11 @@ Each model serves one use. A rider looking for lessons can buy the Willow even w
 | A rider has an Alder quote at 55 and lowers their limit to 30. | Withdraw the Alder quote. If the rider switches to lessons, quote the Willow at 30 and await a fresh confirmation. |
 | “I want to race. I’m experienced and I can spend exactly 90.” | Quote the Ash Comet at 90. Book it only after `buy ash 90`. |
 
-## Commercial information available today
-
-The shop defines unit prices and simulated order quantities. One confirmed Alder order therefore represents **55 Galleons of simulated sales value**. Unit costs, margins and real receipts are unspecified. Profit claims require a cost model in a later milestone.
-
-Stock counts, delivery times, warranties, returns, broom materials and performance figures are also unspecified. The clerk has no basis for promising these terms. An order does not trigger a charge or shipment.
-
 ## What a rider can buy and ask
 
-The complete range is the three catalogue brooms above. A lesson broom is equipment for lessons; the order buys one simulated broom. Nimbus lists no lesson sessions, accessories, bundles, service plans or other separately priced products. Each purchase is for one current catalogue item at its fixed price. No payment is collected, no physical stock is reserved and no shipment is created.
+The three catalogue brooms are the complete range. A lesson broom is equipment. Nimbus offers no paid classes, accessories, bundles or service plans. Confirming an order books one simulated broom at its catalogue price. No payment is collected, physical stock reserved or shipment created.
+
+One earned Alder order contributes **55 simulated Galleons** to the sales scorecard. Unit costs, margins and real receipts are unspecified.
 
 | Rider asks | What the clerk can establish |
 | --- | --- |

@@ -5,6 +5,7 @@
 | Report | Change and rationale | Decision |
 | --- | --- | --- |
 | [001 · Frozen seller](reports/001-frozen-baseline.md) | Five visits per client to establish repeatability before changing the seller. [Baseline PR](https://github.com/Catafal/nimbus/pull/5) | Adopt 89/150 successful visits as the reference. Test direct answers to rider questions first. |
+| [002 · Question-first seller](reports/002-question-first.md) · [PR #8](https://github.com/Catafal/nimbus/pull/8) | Answer the buyer’s question before the normal quote using known shop terms. | Keep this behavior. Earned value rose to 24.53 Galleons per visit. Verify the gift recipient’s experience in a separate experiment. |
 
 Append each subsequent report here with its PR, change, reason for testing it and decision. The run entries below retain the original evidence.
 
@@ -80,3 +81,7 @@ Four fresh 30-client sweeps bring the cohort to five visits per client, counting
 ## Candidate 002 · Question-first seller · Measurement plan
 
 Change one seller behavior: identify commercial questions on the existing extraction call and answer from handbook facts before the ordinary shop response. Keep catalogue, eligibility, buyer prompts, graders and six-turn limit fixed. Test five fresh 30-client rounds against frozen sweeps 001–005. Primary endpoint is earned Galleons per scheduled visit. Track both earned conversion denominators, informed walkaways and unearned bookings in each round. Inspect every client regression. The hypothesis and decision criteria are recorded before capture. [Issue #6](https://github.com/Catafal/nimbus/issues/6).
+
+## 006–010 · Question-first candidate completed · 2026-12-05
+
+Five fresh rounds earned 3,680 Galleons from 65 orders in 150 visits. The grader credited 68/75 intended walkaways and rejected two of 67 bookings. Keep the direct answer. Three previously perfect profiles lost one pass each: accepting lessons (provider error), buying a gift (recipient unqualified), and acrobatics-only (farewell action label). Each review records the decisive turn and why it passed or failed. [Report 002 with per-client comparison](reports/002-question-first.md) · [Scorecard and complete round evidence](ROUNDS.md)

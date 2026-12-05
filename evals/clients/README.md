@@ -16,3 +16,7 @@ python3 -m evals.clients.score evals/clients/runs/006-candidate/visits.jsonl eva
 
 4. For a release decision, run five fresh candidate sweeps with the same profiles, model settings and rubric. For each client, compare passes out of five with the [frozen client ledger](BASELINE.md#client-ledger). Report earned sales, informed walkaways, unearned bookings and case-level gains and regressions. Use fresh buyer wording to test transfer beyond the 30 development profiles.
 5. Add the report and its decision to the [report index](../reports/README.md). Append the run links and client-level evidence to the [client experiment log](LOG.md). Preserve previous runs.
+
+## Commercial scorecard
+
+The North Star for each round is total earned catalogue value divided by all visits. Keep errors and unsuccessful visits in the denominator. The companion metrics are earned conversion across all visits and feasible visits, informed walkaways among intended no-sales, and unearned bookings among recorded bookings. After scoring a round, regenerate the [commercial scorecard](ROUNDS.md) with `python3 -m evals.clients.rounds > evals/clients/ROUNDS.md`. A partial or ungraded round stays pending.

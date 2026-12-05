@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Locked earned Galleons per visit as the commercial objective, documented the full shop range and tested answering questions before quoting. [PR #8](https://github.com/Catafal/nimbus/pull/8) · [Report 002](evals/clients/reports/002-question-first.md)
+
 - Added a repo guide, agent setup reference, report index and issue-linked roadmap.
 
 ## 2026-12-05
