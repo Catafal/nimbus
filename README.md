@@ -4,6 +4,8 @@ Nimbus is a flying-broom shop. Tell the clerk how you fly, how experienced you a
 
 Read the [company handbook](docs/ontology.md) for the catalogue, rider eligibility, sales rules and worked examples. The [frozen base agent](https://github.com/Catafal/nimbus/tree/baseline-v1) is the comparison point for future experiments.
 
+[Report 001 · Frozen seller](evals/clients/reports/001-frozen-baseline.md) records the first five-sweep sales baseline. The [experiment log](evals/clients/LOG.md) tracks seller changes, measured outcomes and decisions.
+
 ## Visit the shop
 
 The subscription route uses Python 3.10+, macOS and the Codex CLI signed in with ChatGPT with access to `gpt-6.2-sol`. The subscription adapter was tested with Codex CLI 0.172.0. Check your subscription login with `codex login status`, then run:

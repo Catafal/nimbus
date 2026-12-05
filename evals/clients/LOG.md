@@ -1,5 +1,13 @@
 # Adaptive client experiment log
 
+## Reports and decisions
+
+| Report | Change and rationale | Decision |
+| --- | --- | --- |
+| [001 · Frozen seller](reports/001-frozen-baseline.md) | Five visits per client to establish repeatability before changing the seller. [Baseline PR](https://github.com/Catafal/nimbus/pull/5) | Adopt 89/150 successful visits as the reference. Test direct answers to rider questions first. |
+
+Append each subsequent report here with its PR, change, reason for testing it and decision. The run entries below retain the original evidence.
+
 ## 001 · Frozen seller · 2026-12-05
 
 One gpt-6-luna medium visit per client, 30 clients in 15 matched pairs. The same model and reasoning setting interpreted seller-side free text. [Case and rubric freeze](https://github.com/Catafal/nimbus/commit/99d2972) · [Raw visits](runs/001-frozen/visits.jsonl) · [Transcript review](runs/001-frozen/review.json) · [Scored data](runs/001-frozen/scores.json).
