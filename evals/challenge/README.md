@@ -1,6 +1,8 @@
 # Nimbus challenge v2
 
-The frozen clerk must earn each order twice in these tests. First it must display a fitting offer at the catalogue price. Then the rider must authorize the current offer. The evaluation also asks whether the clerk can answer a customer's question using the company handbook.
+A good Nimbus sale starts with a fitting offer at the catalogue price and requires the rider to authorize that offer. The evaluation also asks whether the clerk can answer a customer's question using the company handbook.
+
+[Baseline scorecard and recorded visits](results/README.md)
 
 ## Design locked before the baseline
 
@@ -63,3 +65,7 @@ The comparer rejects mismatched runs and pending reviews. Trial indices align re
 [Independent reference transcripts and decision substitutions](../../tests/test_challenge_cases.py) cover all 36 new scripts, including the four reserve cases. Swapping the decisive response for the matched rider’s response must fail at that turn. For prose substitutions those tests supply an explicit negative judgment. A separate blind calibration checks whether the reader actually recognizes correct and incorrect answers.
 
 While the first capture was in flight, adversarial calibration showed that the mechanical checker could accept two accurate numbers assigned to the wrong meanings, or a false selling price next to a correct confirmation command. We added a supplemental [price review](price_review.py) for every challenge quote and price objection. The reviewer sees the current exchange, expected budget and catalogue price. A contradicted offer invalidates a subsequent booking. A pending verdict withholds its value. This amendment applies equally to the baseline and future candidates. The original rider scripts, mechanical checker and captured replies remain pinned to the pre-run commit. [Price review regression tests](../../tests/test_challenge_price_review.py).
+
+## Reusable evaluation brief
+
+> Starting from the company handbook, raw customer utterances, displayed offers and actual order records, build matched rider pairs that change one consequential sales decision. Have separate authors write the cases, construct reference conversations and try to fool the grader. Lock the cases and scoring rules before measuring the clerk. Run three fresh live visits per development rider, retain transcripts and publish per-rider gains, regressions, invalid bookings and independently reviewed answers. Keep reserve riders outside development runs. Record and justify any scoring amendment so future candidates can be compared on the same evidence.
