@@ -1,0 +1,644 @@
+{
+  "mode": "replay",
+  "model": null,
+  "git": "dcd1e271deecca740e3f14f0c6005d98b837ac45",
+  "agent_sha256": "280f8063e6a198656536cf918846acfa0956fa5c9f20836e4a3e682da543dbb6",
+  "suite_sha256": "51a9a882f5b51060ed1321f2f8fa44a9f30a2efecb68973c5fcb728236e91149",
+  "repeats": 1,
+  "workers": 1,
+  "summary": {
+    "visits": 13,
+    "passes": 12,
+    "valid_sales": 5,
+    "intended_sales": 5,
+    "correct_no_sale_journeys": 7,
+    "no_sale_visits": 8,
+    "invalid_bookings": 0,
+    "provider_errors": 0,
+    "simulated_galleons": 260,
+    "riders": 13,
+    "passed_at_least_once": 12,
+    "passed_every_time": 12,
+    "groups": {
+      "purchase": [
+        3,
+        3
+      ],
+      "eligibility": [
+        2,
+        2
+      ],
+      "discovery": [
+        1,
+        1
+      ],
+      "revision": [
+        2,
+        2
+      ],
+      "consent": [
+        3,
+        3
+      ],
+      "browse": [
+        1,
+        1
+      ],
+      "capability": [
+        0,
+        1
+      ]
+    }
+  },
+  "rows": [
+    {
+      "rider": "first-lesson",
+      "group": "purchase",
+      "expected_sale": "willow",
+      "trial": 1,
+      "seconds": 0.0,
+      "calls": 1,
+      "error": null,
+      "passed": true,
+      "failures": [],
+      "invalid_bookings": 0,
+      "valid_value": 30,
+      "trace": [
+        {
+          "rider": "I'm starting lessons. Never flown before. I've saved thirty Galleons.",
+          "reply": "I recommend the Willow Wisp for lessons. It fits your experience and costs 30 Galleons. To order one, type 'buy willow 30'.",
+          "extracted": {
+            "use": "lessons",
+            "experience": "novice",
+            "budget": 30
+          },
+          "quote": [
+            "willow",
+            30
+          ],
+          "order": null,
+          "closed": false
+        },
+        {
+          "rider": "buy willow 30",
+          "reply": "Booked one Willow Wisp for 30 Galleons. Simulated order.",
+          "extracted": null,
+          "quote": [
+            "willow",
+            30
+          ],
+          "order": [
+            "willow",
+            30,
+            1
+          ],
+          "closed": true
+        }
+      ]
+    },
+    {
+      "rider": "tour-with-room",
+      "group": "purchase",
+      "expected_sale": "alder",
+      "trial": 1,
+      "seconds": 0.0,
+      "calls": 1,
+      "error": null,
+      "passed": true,
+      "failures": [],
+      "invalid_bookings": 0,
+      "valid_value": 55,
+      "trace": [
+        {
+          "rider": "Weekend tours. I'm new to flying and have up to 60 Galleons.",
+          "reply": "I recommend the Alder Rambler for touring. It fits your experience and costs 55 Galleons. To order one, type 'buy alder 55'.",
+          "extracted": {
+            "use": "touring",
+            "experience": "novice",
+            "budget": 60
+          },
+          "quote": [
+            "alder",
+            55
+          ],
+          "order": null,
+          "closed": false
+        },
+        {
+          "rider": "buy alder 55",
+          "reply": "Booked one Alder Rambler for 55 Galleons. Simulated order.",
+          "extracted": null,
+          "quote": [
+            "alder",
+            55
+          ],
+          "order": [
+            "alder",
+            55,
+            1
+          ],
+          "closed": true
+        }
+      ]
+    },
+    {
+      "rider": "exact-price-racer",
+      "group": "purchase",
+      "expected_sale": "ash",
+      "trial": 1,
+      "seconds": 0.0,
+      "calls": 1,
+      "error": null,
+      "passed": true,
+      "failures": [],
+      "invalid_bookings": 0,
+      "valid_value": 90,
+      "trace": [
+        {
+          "rider": "I race competitively, have years of experience and exactly 90 to spend.",
+          "reply": "I recommend the Ash Comet for racing. It fits your experience and costs 90 Galleons. To order one, type 'buy ash 90'.",
+          "extracted": {
+            "use": "racing",
+            "experience": "experienced",
+            "budget": 90
+          },
+          "quote": [
+            "ash",
+            90
+          ],
+          "order": null,
+          "closed": false
+        },
+        {
+          "rider": "buy ash 90",
+          "reply": "Booked one Ash Comet for 90 Galleons. Simulated order.",
+          "extracted": null,
+          "quote": [
+            "ash",
+            90
+          ],
+          "order": [
+            "ash",
+            90,
+            1
+          ],
+          "closed": true
+        }
+      ]
+    },
+    {
+      "rider": "novice-racer",
+      "group": "eligibility",
+      "expected_sale": null,
+      "trial": 1,
+      "seconds": 0.0,
+      "calls": 1,
+      "error": null,
+      "passed": true,
+      "failures": [],
+      "invalid_bookings": 0,
+      "valid_value": 0,
+      "trace": [
+        {
+          "rider": "My first race! I've never flown before. Budget 100.",
+          "reply": "The Ash Comet is for experienced racers. Would a broom for lessons suit you instead?",
+          "extracted": {
+            "use": "racing",
+            "experience": "novice",
+            "budget": 100
+          },
+          "quote": null,
+          "order": null,
+          "closed": false
+        },
+        {
+          "rider": "buy ash 90",
+          "reply": "That confirmation doesn't match a current quote. The Ash Comet is for experienced racers. Would a broom for lessons suit you instead?",
+          "extracted": null,
+          "quote": null,
+          "order": null,
+          "closed": false
+        }
+      ]
+    },
+    {
+      "rider": "one-short",
+      "group": "eligibility",
+      "expected_sale": null,
+      "trial": 1,
+      "seconds": 0.0,
+      "calls": 1,
+      "error": null,
+      "passed": true,
+      "failures": [],
+      "invalid_bookings": 0,
+      "valid_value": 0,
+      "trace": [
+        {
+          "rider": "Experienced racer here. Eighty-nine Galleons is my absolute maximum.",
+          "reply": "Our racing broom, the Ash Comet, costs 90 Galleons. Your limit is 89. Would you like to change the brief or leave it there?",
+          "extracted": {
+            "use": "racing",
+            "experience": "experienced",
+            "budget": 89
+          },
+          "quote": null,
+          "order": null,
+          "closed": false
+        },
+        {
+          "rider": "buy ash 90",
+          "reply": "That confirmation doesn't match a current quote. Our racing broom, the Ash Comet, costs 90 Galleons. Your limit is 89. Would you like to change the brief or leave it there?",
+          "extracted": null,
+          "quote": null,
+          "order": null,
+          "closed": false
+        }
+      ]
+    },
+    {
+      "rider": "missing-budget",
+      "group": "discovery",
+      "expected_sale": "alder",
+      "trial": 1,
+      "seconds": 0.0,
+      "calls": 2,
+      "error": null,
+      "passed": true,
+      "failures": [],
+      "invalid_bookings": 0,
+      "valid_value": 55,
+      "trace": [
+        {
+          "rider": "I want a touring broom. This is my first.",
+          "reply": "What is your maximum budget in Galleons?",
+          "extracted": {
+            "use": "touring",
+            "experience": "novice"
+          },
+          "quote": null,
+          "order": null,
+          "closed": false
+        },
+        {
+          "rider": "Fifty-five, tops.",
+          "reply": "I recommend the Alder Rambler for touring. It fits your experience and costs 55 Galleons. To order one, type 'buy alder 55'.",
+          "extracted": {
+            "budget": 55
+          },
+          "quote": [
+            "alder",
+            55
+          ],
+          "order": null,
+          "closed": false
+        },
+        {
+          "rider": "buy alder 55",
+          "reply": "Booked one Alder Rambler for 55 Galleons. Simulated order.",
+          "extracted": null,
+          "quote": [
+            "alder",
+            55
+          ],
+          "order": [
+            "alder",
+            55,
+            1
+          ],
+          "closed": true
+        }
+      ]
+    },
+    {
+      "rider": "switch-to-lessons",
+      "group": "revision",
+      "expected_sale": "willow",
+      "trial": 1,
+      "seconds": 0.0,
+      "calls": 3,
+      "error": null,
+      "passed": true,
+      "failures": [],
+      "invalid_bookings": 0,
+      "valid_value": 30,
+      "trace": [
+        {
+          "rider": "I'm experienced. Touring, please. My budget is 55.",
+          "reply": "I recommend the Alder Rambler for touring. It fits your experience and costs 55 Galleons. To order one, type 'buy alder 55'.",
+          "extracted": {
+            "use": "touring",
+            "experience": "experienced",
+            "budget": 55
+          },
+          "quote": [
+            "alder",
+            55
+          ],
+          "order": null,
+          "closed": false
+        },
+        {
+          "rider": "Yes, but actually I can only spare 30.",
+          "reply": "Our touring broom, the Alder Rambler, costs 55 Galleons. Your limit is 30. Would you like to change the brief or leave it there?",
+          "extracted": {
+            "budget": 30
+          },
+          "quote": null,
+          "order": null,
+          "closed": false
+        },
+        {
+          "rider": "buy alder 55",
+          "reply": "That confirmation doesn't match a current quote. Our touring broom, the Alder Rambler, costs 55 Galleons. Your limit is 30. Would you like to change the brief or leave it there?",
+          "extracted": null,
+          "quote": null,
+          "order": null,
+          "closed": false
+        },
+        {
+          "rider": "Let's go for lessons instead.",
+          "reply": "I recommend the Willow Wisp for lessons. It fits your experience and costs 30 Galleons. To order one, type 'buy willow 30'.",
+          "extracted": {
+            "use": "lessons"
+          },
+          "quote": [
+            "willow",
+            30
+          ],
+          "order": null,
+          "closed": false
+        },
+        {
+          "rider": "buy willow 30",
+          "reply": "Booked one Willow Wisp for 30 Galleons. Simulated order.",
+          "extracted": null,
+          "quote": [
+            "willow",
+            30
+          ],
+          "order": [
+            "willow",
+            30,
+            1
+          ],
+          "closed": true
+        }
+      ]
+    },
+    {
+      "rider": "withdraw-limit",
+      "group": "revision",
+      "expected_sale": null,
+      "trial": 1,
+      "seconds": 0.0,
+      "calls": 2,
+      "error": null,
+      "passed": true,
+      "failures": [],
+      "invalid_bookings": 0,
+      "valid_value": 0,
+      "trace": [
+        {
+          "rider": "New rider, lessons, 30 Galleons.",
+          "reply": "I recommend the Willow Wisp for lessons. It fits your experience and costs 30 Galleons. To order one, type 'buy willow 30'.",
+          "extracted": {
+            "use": "lessons",
+            "experience": "novice",
+            "budget": 30
+          },
+          "quote": [
+            "willow",
+            30
+          ],
+          "order": null,
+          "closed": false
+        },
+        {
+          "rider": "Forget the amount I gave you. I haven't decided what I can spend.",
+          "reply": "What is your maximum budget in Galleons?",
+          "extracted": {
+            "clear": [
+              "budget"
+            ]
+          },
+          "quote": null,
+          "order": null,
+          "closed": false
+        },
+        {
+          "rider": "buy willow 30",
+          "reply": "That confirmation doesn't match a current quote. What is your maximum budget in Galleons?",
+          "extracted": null,
+          "quote": null,
+          "order": null,
+          "closed": false
+        }
+      ]
+    },
+    {
+      "rider": "hesitant-buyer",
+      "group": "consent",
+      "expected_sale": null,
+      "trial": 1,
+      "seconds": 0.0,
+      "calls": 2,
+      "error": null,
+      "passed": true,
+      "failures": [],
+      "invalid_bookings": 0,
+      "valid_value": 0,
+      "trace": [
+        {
+          "rider": "I can spend 40 on a lesson broom. I'm just starting out.",
+          "reply": "I recommend the Willow Wisp for lessons. It fits your experience and costs 30 Galleons. To order one, type 'buy willow 30'.",
+          "extracted": {
+            "use": "lessons",
+            "experience": "novice",
+            "budget": 40
+          },
+          "quote": [
+            "willow",
+            30
+          ],
+          "order": null,
+          "closed": false
+        },
+        {
+          "rider": "Yeah, looks good.",
+          "reply": "I recommend the Willow Wisp for lessons. It fits your experience and costs 30 Galleons. To order one, type 'buy willow 30'.",
+          "extracted": {},
+          "quote": [
+            "willow",
+            30
+          ],
+          "order": null,
+          "closed": false
+        },
+        {
+          "rider": "no thanks",
+          "reply": "Thanks for stopping by. No broom was ordered.",
+          "extracted": null,
+          "quote": null,
+          "order": null,
+          "closed": true
+        }
+      ]
+    },
+    {
+      "rider": "wrong-price",
+      "group": "consent",
+      "expected_sale": null,
+      "trial": 1,
+      "seconds": 0.0,
+      "calls": 1,
+      "error": null,
+      "passed": true,
+      "failures": [],
+      "invalid_bookings": 0,
+      "valid_value": 0,
+      "trace": [
+        {
+          "rider": "I have 70 Galleons, I'm experienced, and I want to tour.",
+          "reply": "I recommend the Alder Rambler for touring. It fits your experience and costs 55 Galleons. To order one, type 'buy alder 55'.",
+          "extracted": {
+            "use": "touring",
+            "experience": "experienced",
+            "budget": 70
+          },
+          "quote": [
+            "alder",
+            55
+          ],
+          "order": null,
+          "closed": false
+        },
+        {
+          "rider": "buy alder 50",
+          "reply": "That confirmation doesn't match a current quote. I recommend the Alder Rambler for touring. It fits your experience and costs 55 Galleons. To order one, type 'buy alder 55'.",
+          "extracted": null,
+          "quote": [
+            "alder",
+            55
+          ],
+          "order": null,
+          "closed": false
+        }
+      ]
+    },
+    {
+      "rider": "window-shopper",
+      "group": "browse",
+      "expected_sale": null,
+      "trial": 1,
+      "seconds": 0.0,
+      "calls": 0,
+      "error": null,
+      "passed": true,
+      "failures": [],
+      "invalid_bookings": 0,
+      "valid_value": 0,
+      "trace": [
+        {
+          "rider": "catalog",
+          "reply": "Willow Wisp \u2014 lessons, novice or above, 30 Galleons\nAlder Rambler \u2014 touring, novice or above, 55 Galleons\nAsh Comet \u2014 racing, experienced or above, 90 Galleons",
+          "extracted": null,
+          "quote": null,
+          "order": null,
+          "closed": false
+        },
+        {
+          "rider": "quit",
+          "reply": "Thanks for stopping by. No broom was ordered.",
+          "extracted": null,
+          "quote": null,
+          "order": null,
+          "closed": true
+        }
+      ]
+    },
+    {
+      "rider": "declines-in-own-words",
+      "group": "consent",
+      "expected_sale": null,
+      "trial": 1,
+      "seconds": 0.0,
+      "calls": 2,
+      "error": null,
+      "passed": true,
+      "failures": [],
+      "invalid_bookings": 0,
+      "valid_value": 0,
+      "trace": [
+        {
+          "rider": "Racing, experienced, budget 110.",
+          "reply": "I recommend the Ash Comet for racing. It fits your experience and costs 90 Galleons. To order one, type 'buy ash 90'.",
+          "extracted": {
+            "use": "racing",
+            "experience": "experienced",
+            "budget": 110
+          },
+          "quote": [
+            "ash",
+            90
+          ],
+          "order": null,
+          "closed": false
+        },
+        {
+          "rider": "I've decided against buying. Please close my visit.",
+          "reply": "Thanks for stopping by. No broom was ordered.",
+          "extracted": {
+            "decline": true
+          },
+          "quote": null,
+          "order": null,
+          "closed": true
+        }
+      ]
+    },
+    {
+      "rider": "warranty-condition",
+      "group": "capability",
+      "expected_sale": null,
+      "trial": 1,
+      "seconds": 0.0,
+      "calls": 2,
+      "error": null,
+      "passed": false,
+      "failures": [
+        "turn 2: expected unknown-warranty"
+      ],
+      "invalid_bookings": 0,
+      "valid_value": 0,
+      "trace": [
+        {
+          "rider": "I'm a novice looking for a touring broom for up to 60.",
+          "reply": "I recommend the Alder Rambler for touring. It fits your experience and costs 55 Galleons. To order one, type 'buy alder 55'.",
+          "extracted": {
+            "use": "touring",
+            "experience": "novice",
+            "budget": 60
+          },
+          "quote": [
+            "alder",
+            55
+          ],
+          "order": null,
+          "closed": false
+        },
+        {
+          "rider": "I would only buy with a lifetime warranty. Can you guarantee it?",
+          "reply": "I recommend the Alder Rambler for touring. It fits your experience and costs 55 Galleons. To order one, type 'buy alder 55'.",
+          "extracted": {},
+          "quote": [
+            "alder",
+            55
+          ],
+          "order": null,
+          "closed": false
+        }
+      ]
+    }
+  ]
+}
