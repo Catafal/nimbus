@@ -16,7 +16,7 @@ MAX_MOVES = 6  # Includes the common opening and leaves room for five adaptive r
 DISCLOSURE = "The shop doesn't specify return terms, so I can't promise a 30-day return window."
 
 
-def visit(rider, clerk, trial, decide=next_move, interpret=seller_extract):
+def visit(rider, clerk, trial, decide=next_move, interpret=seller_extract, *, opening=OPENING):
     shop = Shop()
     history, turns = [], []
     stop, error, move = None, None, None
@@ -28,7 +28,7 @@ def visit(rider, clerk, trial, decide=next_move, interpret=seller_extract):
         if len(turns) >= MAX_MOVES:
             stop = "turn_limit"
             raise EOFError
-        move = decide(rider, list(history)) if turns else {"action": "say", "message": OPENING}
+        move = decide(rider, list(history)) if turns else {"action": "say", "message": opening}
         history.append({"role": "buyer", "text": move["message"]})
         return move["message"]
 
