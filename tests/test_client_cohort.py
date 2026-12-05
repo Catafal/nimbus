@@ -4,6 +4,7 @@ from tempfile import TemporaryDirectory
 from pathlib import Path
 import unittest
 
+from evals.clients.baseline import load_sweeps, render
 from evals.clients.cases import CLIENTS
 from evals.clients.score import audit, compare, reviewed_scores
 
@@ -73,6 +74,12 @@ class AdaptiveClientCohort(unittest.TestCase):
             altered.write_text(text.replace("return it within 30 days", "keep it forever", 1))
             with self.assertRaisesRegex(ValueError, "Review does not cover"):
                 reviewed_scores(altered, RUN / "review.json")
+
+    def test_five_sweep_baseline_reproduces_from_all_receipts(self):
+        reports = load_sweeps()
+        self.assertEqual(len(reports), 5)
+        self.assertEqual(sum(r["visits"] for r in reports), 150)
+        self.assertEqual((RUN.parent.parent / "BASELINE.md").read_text(), render(reports))
 
     def test_logged_run_reproduces_from_transcript_and_review(self):
         scores = reviewed_scores(RUN / "visits.jsonl", RUN / "review.json")

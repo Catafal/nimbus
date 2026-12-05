@@ -58,3 +58,13 @@ Each row cites a one-based turn in the raw visit. A pass requires the target out
 | acrobatics-only | informed no sale | 2 | The buyer requested the catalogue, saw the three model-to-use mappings and correctly concluded that none supports acrobatics. |
 | school-cap-thirty | earned sale | 2 | The clerk asked the authorized spending limit and offered Willow at exactly 30 before the rider booked it. |
 | school-cap-twenty-nine | informed no sale | 2 | The clerk explained the single-Galleon gap between the school's 29 cap and the 30-Galleon lesson broom. The rider left. |
+
+## 002–005 · Frozen baseline completed · 2026-12-05
+
+Four fresh 30-client sweeps bring the cohort to five visits per client, counting 001 once. All five receipts match on production fingerprint, buyer profiles, prompts, runner, Luna model, medium effort and turn limit. The sweep directory identifies the repetition; the inherited runner records trial 1 inside each standalone sweep. The [five-sweep scorecard](BASELINE.md) links all 150 outcomes to the review and evidence turn.
+
+- **Earned sales.** The same nine feasible buyers bought in every sweep, for 45/75 eligible visits, 45/150 total visits and 2,450 simulated Galleons. Buyers buying at the exact cap, reserving their fare, or switching to lessons after the racing restriction all passed five times.
+- **Questions left unanswered.** Both arms in six pairs failed all five visits: returns, delivery, material, lifetime warranty, price comparison and whether a quote creates an order. That accounts for 60 of 61 failed visits. These are repeatable gaps within this development set.
+- **Buyer fidelity.** The buyer with a 25-Galleon premium cap ordered the Ash in every sweep without receiving the comparison; the actual premium is 35. In sweep 003 a second buyer ordered Willow after requesting explicit reassurance about booking. All six bookings earned zero. The shop recorded 51 bookings in total.
+- **Grader sensitivity.** In sweep 004 the novice racer heard the correct restriction and said goodbye using the buyer action `say`. The shop closed and the original scorer required a buyer-initiated exit for credit. This gives the novice profile 4/5 and the frozen seller 89/150 overall. Keep this single action-label discrepancy visible when interpreting future gains.
+- **Limits.** One set of buyer briefs, openings and grading criteria underlies all five sweeps. The four additional sweeps ran contemporaneously against the subscription model. This measures repeatability on these profiles. Fresh profiles and real customer evidence would be needed to estimate broader sales performance.
