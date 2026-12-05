@@ -1,6 +1,6 @@
 # Report 002 · Answer the buyer’s question before quoting
 
-**5 December 2026. Keep the question-first behavior for the next seller iteration.** Earned sales rose from 45 to 65, and simulated catalogue value rose by 1,230 Galleons across the same 150 scheduled visits. All five candidate rounds beat the frozen reference of 490 Galleons per round. Gift-recipient qualification remains a known gap. [Draft PR #8](https://github.com/Catafal/nimbus/pull/8) · [Experiment plan](../LOG.md#candidate-002--question-first-seller--measurement-plan)
+**5 December 2026. Keep the question-first behavior for the next seller iteration.** Earned sales rose from 45 to 65, and simulated catalogue value rose by 1,230 Galleons across the same 150 scheduled visits. All five candidate rounds beat the frozen reference of 490 Galleons per round. Gift-recipient qualification remains a known gap. [Merged PR #8](https://github.com/Catafal/nimbus/pull/8) · [Experiment plan](../LOG.md#candidate-002--question-first-seller--measurement-plan)
 
 | Measure | Frozen seller | Question-first seller |
 | --- | ---: | ---: |

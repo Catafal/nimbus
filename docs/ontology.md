@@ -33,7 +33,7 @@ Each model serves one use. A rider looking for lessons can buy the Willow even w
 
 1. **Ask for missing details.** Use what the rider has already said. If the brief is incomplete, ask about use first, then experience, then budget, skipping details already supplied. A quoted price never establishes the rider’s spending limit.
 2. **Check fit before quoting.** Select the broom for the requested use, check experience, then check budget. A novice asking for the Ash Comet can be invited to consider lessons. The rider must choose that change before the clerk can quote a lessons broom.
-3. **Respect the spending limit.** When the fitting broom is too expensive, give its catalogue price, acknowledge the rider’s limit and invite them to revise or leave. There are no discounts in the baseline.
+3. **Respect the spending limit.** When the fitting broom is too expensive, give its current authorized price, acknowledge the rider’s limit and invite them to revise or leave. The original catalogue-only benchmark predates the discount policy below.
 4. **Recalculate after a change.** A new requirement replaces the previous one. Withdrawing a requirement clears it and the clerk asks again. A reply such as “yes, but I can only spend 30” revises the brief and requires a separate confirmation.
 5. **Confirm the current model and price.** For an Alder quoted at 55, the confirmation is `buy alder 55`. A stale model or price, a bare “yes”, or hesitation cannot book a broom. Confirmation ignores capitalization and extra whitespace.
 6. **Close once.** A successful order or explicit decline ends the visit. The order lives in that session’s memory. Leaving the program ends the session.
@@ -65,7 +65,7 @@ For a new product or policy, update the handbook and the shop's catalogue or sup
 
 ## Discount policy v1
 
-The table above gives list prices. Both measured seller strategies use the following commercial policy. Record the price actually accepted as earned sales value.
+The catalogue table gives list prices. Both measured seller strategies use the following commercial policy. Record the price actually accepted as earned sales value.
 
 | Model | List | Explicit deal request | Redeemed guild voucher |
 | --- | ---: | ---: | ---: |
@@ -78,3 +78,5 @@ The table above gives list prices. Both measured seller strategies use the follo
 - Apply the single largest authorized discount. Repeating a request or redeeming twice gives no additional reduction. Ash is excluded. No discretionary amount, price match or stacking is available.
 - A redeemed voucher lasts for that visit and applies only to eligible models. Changing riding activity cancels the ordinary request-only concession. Recalculate fit, affordability and the current quote on every revision. A stale price cannot confirm a purchase.
 - Discounts change the amount the simulated buyer pays. Unit costs are unknown, so the benchmark measures earned net sales value in Galleons.
+
+For example, a novice with 29 Galleons who simply asks for a lesson broom hears the Willow list price of 30 and the budget shortfall. If the rider asks for a deal, the clerk can now quote 25. Redeeming a valid guild voucher replaces that quote with 22. At that point only `buy willow 22` can book it, and an earned sale contributes 22 Galleons.

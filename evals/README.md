@@ -64,3 +64,5 @@ The budget-discovery checkpoint and the eventual order are independently visible
 The general and eval-driven articles have saved texts and provenance notes in the Knowledge library. The agentic and skills articles were read through public reproductions attributed to the same author. [General evals source package](https://github.com/Catafal/knowledge/tree/main/_intake/llm-product-evals) · [Eval-driven source package](https://github.com/Catafal/knowledge/tree/main/_intake/eval-driven-agent-development) · [Agentic article text](https://threadnavigator.com/thread/2108942010123968804/) · [Skills article text](https://teapawt.net/sermakarevich/article/2112198653469241856)
 
 [Recorded baseline scorecard and transcripts](results/README.md). The measured source commit in each receipt allows the original suite fingerprint to be reproduced.
+
+The [discount negotiation benchmark](negotiation/README.md) is the development comparison for the current shop. It adds ten negotiation profiles to the original thirty and measures earned sales at the confirmed net price.

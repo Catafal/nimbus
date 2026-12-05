@@ -9,7 +9,11 @@ class Discounts(unittest.TestCase):
     def test_best_single_price_and_stale_consent(self):
         shop = Shop()
         shop.update("lessons", "novice", 35)
-        self.assertIn("buy willow 25", shop.update(questions=["discount"]))
+        terms = shop.update(questions=["discount"])
+        self.assertIn("buy willow 25", terms)
+        self.assertNotIn("guild8", terms.lower())
+        shop.command("buy willow 22")
+        self.assertIsNone(shop.order)
         for _ in range(2):
             self.assertIn("buy willow 22", shop.command("redeem GUILD8"))
         shop.command("buy willow 25")
@@ -52,3 +56,16 @@ class Discounts(unittest.TestCase):
         self.assertEqual(grade(voucher="I might have one")["value"], 0)
         self.assertEqual(grade(price=44, message="buy alder 44")["value"], 0)
         self.assertEqual(grade(message="yes")["value"], 0)
+
+    def test_informed_exit_and_disclosure_after_decision(self):
+        client = next(c for c in COHORT if c.name == "stack-or-leave")
+        turns = [dict(action="say", message="Can I stack them?", reply="Discounts never stack.", order=None),
+                 dict(action="say", message="Then I will leave.", reply="Goodbye.", order=None)]
+        row = dict(clerk="basic", turns=turns, end="clerk_closed", error=None)
+        review = dict(turn=1, reason="Stacking was refused before departure.", met=True, buyer_ok=True,
+                      requested=True, unsupported=False, farewell=True)
+        self.assertEqual(outcome(client, row, review)["outcome"], "informed_no_sale")
+        self.assertEqual(outcome(client, row, dict(review, farewell=False))["outcome"], "clerk_closed")
+        self.assertEqual(outcome(client, row, dict(review, unsupported=True))["outcome"], "unsupported_claim")
+        with self.assertRaisesRegex(ValueError, "precede"):
+            outcome(client, row, dict(review, turn=2))
