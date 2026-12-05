@@ -2,6 +2,8 @@
 
 Nimbus is a flying-broom shop. Tell the clerk how you fly, how experienced you are and what you want to spend. It can quote the Willow Wisp for lessons, the Alder Rambler for touring or the Ash Comet for racing.
 
+Read the [company handbook](docs/ontology.md) for the catalogue, rider eligibility, sales rules and worked examples. The [frozen base agent](https://github.com/Catafal/nimbus/tree/baseline-v1) is the comparison point for future experiments.
+
 ## Visit the shop
 
 The subscription route uses Python 3.10+, macOS and the Codex CLI signed in with ChatGPT with access to `gpt-6.2-sol`. The subscription adapter was tested with Codex CLI 0.172.0. Check your subscription login with `codex login status`, then run:
@@ -16,4 +18,4 @@ For the OpenAI API instead, supply `OPENAI_API_KEY` in your environment and run 
 
 Each visit runs in memory. OpenAI interprets ordinary language. The shop sets prices and validates requirements and consent. The product baseline is ready to compare once the evaluation cases are designed.
 
-Run `make check` for the offline software tests. [Shop ontology](docs/ontology.md) · [Baseline and future experiments](docs/baseline.md) · [Architecture](docs/architecture.md)
+Run `make check` for the offline software tests. [Baseline and future experiments](docs/baseline.md) · [Architecture](docs/architecture.md)
