@@ -1,6 +1,4 @@
-import ast
 import unittest
-from pathlib import Path
 
 from broom import Shop
 
@@ -50,16 +48,3 @@ class BroomSale(unittest.TestCase):
         self.assertIn("experience", shop.update(use="lessons"))
         self.assertIn("budget", shop.update(experience="novice"))
         self.assertIn("30", shop.update(budget=0))
-
-
-class Architecture(unittest.TestCase):
-    def test_domain_and_provider_are_independent(self):
-        root = Path(__file__).resolve().parents[1]
-        for module, forbidden in (("broom", {"nimbus", "providers"}), ("providers", {"nimbus", "broom"})):
-            imports = set()
-            for node in ast.walk(ast.parse((root / f"{module}.py").read_text())):
-                if isinstance(node, ast.Import):
-                    imports.update(alias.name for alias in node.names)
-                if isinstance(node, ast.ImportFrom):
-                    imports.add(node.module)
-            self.assertFalse(imports & forbidden)

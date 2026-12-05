@@ -1,5 +1,11 @@
-# How a visit works
+# Nimbus architecture
 
-The terminal in nimbus.py sends explicit commands to the shop and free text to the selected provider. The provider extracts the rider's stated requirements and decline intent. The shop owns its catalogue, checks fit, displays the offer, and accepts an exact confirmation for that offer. A visit holds at most one simulated order in memory.
+| Module | Owns | May import |
+| --- | --- | --- |
+| [nimbus.py](../nimbus.py) | Terminal entry point, turn loop and provider selection | `broom` and `providers` |
+| [broom.py](../broom.py) | Catalogue, rider brief, reply wording, quotes and simulated orders | Standard library |
+| [providers.py](../providers.py) | Extraction prompt and schema, model transport and output validation | Standard library |
 
-Dependencies run from nimbus to broom and providers. The two modules are independent. This keeps money, eligibility and acceptance reproducible while the provider interprets ordinary language.
+The terminal sends explicit commands to the shop and free text to the selected provider. It passes the extracted facts to the shop, which decides what to say and applies the same price, fit and consent rules on each route. A visit holds at most one order in memory.
+
+The offline [dependency test](../tests/test_architecture.py) checks that the shop and provider remain independent and never import the terminal. The [agent setup](agent.md) documents the prompts, tools and model settings.
