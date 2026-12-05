@@ -1,0 +1,9 @@
+# Discount negotiation development benchmark
+
+The [40 clients](cases.py) include the 30 original profiles plus five new matched pairs. Each pair shares a public opening and differs in its private buying condition. The ten new clients probe the lesson concession, valid and invalid vouchers, attempts to stack offers, the excluded racing broom, and full-price sales where the buyer never asked for a deal. [Company policy](../../docs/ontology.md#discount-policy-v1) · [Grading and freeze criteria](rubric.md)
+
+The basic strategy produces the ordinary offer and mandatory pricing replies. Answer-first uses the identical live extractor, catalogue, discount engine and confirmation flow and also answers commercial questions. Both use the same adaptive buyer, six-turn limit and GPT-6 Luna at medium reasoning. Each live round interleaves the two strategies and alternates their order by client and round. The comparisons in this suite use the new policy and walkaway rubric. Historical catalogue-only results remain in their original suite.
+
+Run one new matched round with `python3 -m evals.negotiation.run --round 6 --out evals/negotiation/runs/006/visits.jsonl`. An existing receipt is protected from overwrite. Read each visit against the frozen case and rubric, and save the decisive turn, reason and flags in a sibling review.json bound to the receipt digest. Print its commercial scorecard with `python3 -m evals.negotiation.report --receipt evals/negotiation/runs/006/visits.jsonl`. The [development reference](freeze.json) fixes the input digests and five original comparison rounds. Create a versioned suite for any change to the buyer cases, prompts, schedule logic or grading. New seller versions may use the frozen suite.
+
+Reproduce the [reference scorecard](SCORECARD.md) with `python3 -m evals.negotiation.report`. Each round links to its full transcripts and itemized reviews. [Experiment report](reports/003-discount-base.md)

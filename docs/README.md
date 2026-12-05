@@ -8,6 +8,7 @@
 | Module responsibilities and dependencies | [Architecture](architecture.md) |
 | Catalogue, eligibility and sales rules | [Company handbook](ontology.md) and [glossary](../GLOSSARY.md) |
 | Evaluation suites and how to run them | [Evaluation guide](../evals/README.md) |
+| Current discount rules and negotiation benchmark | [Discount policy](ontology.md#discount-policy-v1) and [40-client benchmark](../evals/negotiation/README.md) |
 | What we tried, how it went and what we decided | [Reports and experiment history](../evals/reports/README.md) |
 | Lessons to carry into future work | [Learnings](learnings.md) |
 | What to improve next | [Roadmap](roadmap.md) and [GitHub issues](https://github.com/Catafal/nimbus/issues) |

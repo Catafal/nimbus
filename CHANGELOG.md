@@ -2,11 +2,12 @@
 
 ## Unreleased
 
-- Locked earned Galleons per visit as the commercial objective, documented the full shop range and tested answering questions before quoting. [PR #8](https://github.com/Catafal/nimbus/pull/8) · [Report 002](evals/clients/reports/002-question-first.md)
-
 - Added a repo guide, agent setup reference, report index and issue-linked roadmap.
 
 ## 2026-12-05
+
+- Merged the answer-first seller and preserved its catalogue-only reference. [PR #8](https://github.com/Catafal/nimbus/pull/8) · [Report 002](evals/clients/reports/002-question-first.md)
+- Added request-only lesson pricing, a redeemable guild voucher and an excluded racing model. The new benchmark measures earned net Galleons and reviews ten additional negotiation clients. [PR #9](https://github.com/Catafal/nimbus/pull/9) · [Report 003](evals/negotiation/reports/003-discount-base.md)
 
 - Established the five-sweep baseline for 30 adaptive clients and published its per-client decision ledger. [PR #5](https://github.com/Catafal/nimbus/pull/5) · [Report 001](evals/clients/reports/001-frozen-baseline.md)
 - Tested a truthful returns disclosure in a two-persona evaluation control and published the transcripts. [PR #4](https://github.com/Catafal/nimbus/pull/4) · [Pilot report](evals/adaptive/README.md#first-measured-result)

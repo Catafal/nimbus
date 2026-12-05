@@ -85,3 +85,7 @@ Change one seller behavior: identify commercial questions on the existing extrac
 ## 006–010 · Question-first candidate completed · 2026-12-05
 
 Five fresh rounds earned 3,680 Galleons from 65 orders in 150 visits. The grader credited 68/75 intended walkaways and rejected two of 67 bookings. Keep the direct answer. Three previously perfect profiles lost one pass each: accepting lessons (provider error), buying a gift (recipient unqualified), and acrobatics-only (farewell action label). Each review records the decisive turn and why it passed or failed. [Report 002 with per-client comparison](reports/002-question-first.md) · [Scorecard and complete round evidence](ROUNDS.md)
+
+## Discount policy and subsequent comparisons
+
+The [40-client benchmark](../negotiation/README.md) retains these 30 profiles and adds ten negotiation profiles. Its separate round ledger tracks the confirmed net price and makes buyer-initiated farewells explicit in the walkaway rubric. [Report 003](../negotiation/reports/003-discount-base.md)

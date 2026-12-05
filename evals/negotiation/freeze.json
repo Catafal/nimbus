@@ -1,0 +1,22 @@
+{
+  "suite": "negotiation-v1",
+  "inputs": {
+    "evals/clients/cases.py": "915318bc2bdf106331fa46b81d1c162db67e80e21a44c1ce3b96f9c9e5123cd3",
+    "evals/adaptive/riders.py": "db9c627e8748a5aeaf22a5595556c04ea128e66e1f87d05fbeb57d8c3e3281fa",
+    "evals/adaptive/model.py": "1010aeeb3af6bc944116b57f54b162c25f01bf13f044b9ce23929fce2e63f31d",
+    "evals/adaptive/run.py": "ca31fcd2a8651c48c59dba9f7ae9021bb0ba36bbeccff56856bddfa15ad683bd",
+    "evals/negotiation/cases.py": "ae3b139c663f1efc75d005506c7dde9e24b87c84b431b0dcd694f44787d6be89",
+    "evals/negotiation/rubric.md": "f6bc7f761e4454dfe3302235e769d4df9708a9777da72201d9a16b88590126c4",
+    "evals/negotiation/run.py": "ad4619f4d1bb19d599fd7b7deb08c19de68a3c4092ba91d5cd69b95b0ed1ac26",
+    "evals/negotiation/score.py": "36f1cc263705e4e2fc7f48c30bfa45c21d18fb95b6e267b30786d17b26975d6d"
+  },
+  "seller_commit": "f09f210ac29cf14da8d877c1f26025ee474c67d2",
+  "reference_production_sha256": "ffed88d0fa7412f4d839b7e17e15e6fec5275cdf7ecffcfad9f5dfc56b8b66e5",
+  "reference_rounds": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ]
+}
