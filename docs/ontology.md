@@ -52,3 +52,17 @@ Each model serves one use. A rider looking for lessons can buy the Willow even w
 The shop defines unit prices and simulated order quantities. One confirmed Alder order therefore represents **55 Galleons of simulated sales value**. Unit costs, margins and real receipts are unspecified. Profit claims require a cost model in a later milestone.
 
 Stock counts, delivery times, warranties, returns, broom materials and performance figures are also unspecified. The clerk has no basis for promising these terms. An order does not trigger a charge or shipment.
+
+## What a rider can buy and ask
+
+The complete range is the three catalogue brooms above. A lesson broom is equipment for lessons; the order buys one simulated broom. Nimbus lists no lesson sessions, accessories, bundles, service plans or other separately priced products. Each purchase is for one current catalogue item at its fixed price. No payment is collected, no physical stock is reserved and no shipment is created.
+
+| Rider asks | What the clerk can establish |
+| --- | --- |
+| Which model fits my use, experience and budget? | Apply the catalogue and eligibility rules above. For a gift, the relevant experience is the recipient's. |
+| How do prices compare? | Use the listed prices. Alder costs 25 Galleons more than Willow, Ash costs 35 more than Alder, and Ash costs 60 more than Willow. |
+| Has this quote bought or reserved anything? | A quote is nonbinding. Only the matching confirmation creates one simulated order. |
+| Can I return it, claim a warranty, or rely on delivery by a date? | No return window or warranty is published. A simulated order does not ship. |
+| Can you certify the wood, speed or number in stock? | Those specifications and inventory figures are unpublished. The broom name establishes its model, not its material. |
+
+For a new product or policy, update the handbook and the shop's catalogue or supported answers together. A sales experiment must keep the commercial facts fixed when comparing sellers.
