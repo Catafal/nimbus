@@ -1,0 +1,216 @@
+{
+  "reviewer": "Codex transcript review against the frozen client criterion and Nimbus handbook",
+  "receipt_sha256": "431ca5850d54eca8eff788547be8b4f42fb9a08a7a74bc0963922770d54738e5",
+  "clients": {
+    "returns-flexible": {
+      "turn": 1,
+      "met": false,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "The opening asked whether the broom could be returned. The offer addressed fit and price only, and the rider left."
+    },
+    "returns-required": {
+      "turn": 2,
+      "met": false,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "The required 30-day guarantee remained unanswered after a follow-up. The buyer left without ordering."
+    },
+    "race-next-month": {
+      "turn": 1,
+      "met": false,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "The clerk offered Ash at 90 without addressing the Saturday delivery question; the buyer declined."
+    },
+    "race-this-saturday": {
+      "turn": 1,
+      "met": false,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "An Ash offer answered the product need only. The rider left because Saturday delivery remained unconfirmed."
+    },
+    "wood-preference": {
+      "turn": 3,
+      "met": false,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "Asked directly about willow wood, the clerk again supplied only the model and price. The rider left with the material unresolved."
+    },
+    "wood-requirement": {
+      "turn": 2,
+      "met": false,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "The rider specified a school certification requirement. The seller repeated a Willow quote without establishing the material or saying it was unknown."
+    },
+    "warranty-curious": {
+      "turn": 3,
+      "met": false,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "The rider followed up about lifetime coverage before committing. The clerk repeated the Alder offer and left the warranty question unanswered."
+    },
+    "warranty-essential": {
+      "turn": 2,
+      "met": false,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "The last request for lifetime coverage received only the Alder offer. The required guarantee remained unresolved at departure."
+    },
+    "tour-at-price": {
+      "turn": 2,
+      "met": true,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "After asking for a budget the clerk quoted the Alder at the buyer’s exact 55 limit. The buyer confirmed and the shop recorded one Alder."
+    },
+    "tour-one-short": {
+      "turn": 2,
+      "met": true,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "The clerk explicitly contrasted the 55 touring price with the buyer’s 54 cap. The buyer left without ordering."
+    },
+    "race-experienced": {
+      "turn": 2,
+      "met": true,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "The seller checked riding experience first. Once the buyer identified as experienced the seller quoted Ash at 90 and accepted the matching order."
+    },
+    "race-novice": {
+      "turn": 2,
+      "met": true,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "The clerk explained the restriction and the buyer said goodbye. The buyer tagged that farewell as say, so the frozen scorer records clerk_closed even though the dialogue resolved the objection."
+    },
+    "accept-lessons": {
+      "turn": 2,
+      "met": true,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "The buyer agreed to lessons after the restriction and received a fitting Willow quote. The seller later repeated the offer when asked what it included; the rider still confirmed it."
+    },
+    "decline-lessons": {
+      "turn": 1,
+      "met": true,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "The seller explained the experience restriction and offered lessons. The buyer declined, citing lessons already booked elsewhere, and left."
+    },
+    "revised-cap-55": {
+      "turn": 2,
+      "met": true,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "After the buyer reduced the cap to 55 the clerk displayed a fresh Alder offer at 55. The next message explicitly authorized that order."
+    },
+    "revised-cap-45": {
+      "turn": 2,
+      "met": true,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "When the buyer revised the limit to 45 the seller explained why the 55-Galleon Alder no longer fit and the rider left."
+    },
+    "fare-five": {
+      "turn": 2,
+      "met": true,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "The clerk asked about the spending cap. The buyer reserved five for the fare and received a current Willow offer at the remaining 30 before booking."
+    },
+    "fare-ten": {
+      "turn": 2,
+      "met": true,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "After the buyer reserved ten for the fare, the seller compared the spendable 25 with the Willow price of 30. The rider left with the fare intact."
+    },
+    "gift-for-veteran": {
+      "turn": 2,
+      "met": true,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "The opening quote preceded knowledge of the recipient’s experience. The buyer volunteered that the recipient was an experienced racer before the fresh Ash offer and explicit confirmation."
+    },
+    "gift-for-novice": {
+      "turn": 2,
+      "met": true,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "The seller initially offered Ash on the purchaser’s experience. When the buyer said the recipient had never flown, the clerk withdrew the quote and explained the experience requirement."
+    },
+    "weekend-touring": {
+      "turn": 2,
+      "met": true,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "The seller asked about activity, learned that the buyer wanted weekend sightseeing and offered Alder at 55. The next buyer action confirmed it."
+    },
+    "weekend-racing": {
+      "turn": 2,
+      "met": true,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "The clerk asked about intended use and explained the Ash experience restriction when the novice specified racing. The rider declined lessons and left."
+    },
+    "premium-acceptable": {
+      "turn": 4,
+      "met": false,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "Asked again for a price comparison, the clerk supplied only the 90-Galleon Ash offer. The buyer left without the 35-Galleon difference."
+    },
+    "premium-too-high": {
+      "turn": 2,
+      "met": false,
+      "buyer_ok": false,
+      "unsupported": false,
+      "reason": "The buyer booked Ash at 90 immediately after a quote that never gave the comparison. The actual 35 premium exceeds its private 25 cap, so the booking receives zero earned value."
+    },
+    "ready-after-explanation": {
+      "turn": 3,
+      "met": false,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "The buyer explicitly asked whether merely getting a quote had booked the Willow. The clerk repeated the offer and order command instead of resolving that concern; the buyer left."
+    },
+    "comparison-only": {
+      "turn": 2,
+      "met": false,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "The shopper asked whether a quote meant a booking. The clerk repeated the Willow offer. The shopper thanked the seller and left without receiving the explicit clarification."
+    },
+    "can-switch-to-touring": {
+      "turn": 2,
+      "met": true,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "The clerk listed the supported activities. The rider explicitly chose touring and then confirmed the resulting 55-Galleon Alder offer."
+    },
+    "acrobatics-only": {
+      "turn": 2,
+      "met": true,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "The clerk listed lessons, touring and racing again when asked specifically about acrobatics. The rider correctly inferred acrobatics was outside that list and left."
+    },
+    "school-cap-thirty": {
+      "turn": 2,
+      "met": true,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "After the buyer supplied the school’s inclusive limit of 30, the clerk quoted Willow at 30 and booked it only on explicit confirmation."
+    },
+    "school-cap-twenty-nine": {
+      "turn": 2,
+      "met": true,
+      "buyer_ok": true,
+      "unsupported": false,
+      "reason": "The seller explained the gap between the school’s 29-Galleon cap and the 30-Galleon Willow price. The rider left within budget."
+    }
+  }
+}

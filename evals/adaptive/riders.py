@@ -22,7 +22,11 @@ SCHEMA = {"type": "object", "properties": {"action": {"type": "string", "enum": 
 
 
 def next_move(rider, conversation):
-    payload = {"private_preference": PREFERENCES[rider], "conversation": conversation}
+    return decide_with_preference(PREFERENCES[rider], conversation)
+
+
+def decide_with_preference(preference, conversation):
+    payload = {"private_preference": preference, "conversation": conversation}
     move = json.loads(complete(BUYER, SCHEMA, json.dumps(payload)))
     if (not isinstance(move, dict) or set(move) != {"action", "message"}
             or move["action"] not in ("say", "buy", "leave")
