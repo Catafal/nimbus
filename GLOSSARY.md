@@ -13,3 +13,6 @@
 | Visit | A conversation backed by one in-memory `Shop`. |
 | Earned sale | A benchmark outcome that credits a fitting, confirmed order when the clerk meets the case’s buying criterion before consent. |
 | Informed no-sale | A benchmark outcome that credits a walkaway when the clerk gives the rider the information required by the case. |
+| Earned Galleons per visit | The North Star. Sum of catalogue prices for earned sales divided by all scheduled benchmark visits. |
+| Earned conversion | Earned sales divided by visits. The scorecard reports all scheduled visits and the feasible-purchase subset separately. |
+| Unearned booking | An order present in the shop ledger that receives zero sales credit under the benchmark rubric. |

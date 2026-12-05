@@ -19,3 +19,5 @@ For the OpenAI API instead, supply `OPENAI_API_KEY` in your environment and run 
 Each visit runs in memory. The model interprets ordinary language. The shop sets prices and validates requirements and consent. See the [company handbook](docs/ontology.md) for the catalogue and sales rules.
 
 Run `make check` for the offline tests. The [latest baseline report](evals/clients/reports/001-frozen-baseline.md) records five visits per client with the [frozen seller](https://github.com/Catafal/nimbus/tree/baseline-v1).
+
+The [commercial scorecard](evals/clients/ROUNDS.md) tracks earned Galleons per scheduled visit and the conversion, walkaway and booking measures for every round. [Question-first experiment](evals/clients/reports/002-question-first.md).

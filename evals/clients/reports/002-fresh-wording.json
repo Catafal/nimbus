@@ -1,0 +1,128 @@
+{
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "checks": [
+    {
+      "case": "returns",
+      "utterance": "Could I undo the purchase if my niece dislikes the ride?",
+      "prior": "I recommend the Alder Rambler for touring. It fits your experience and costs 55 Galleons. To order one, type 'buy alder 55'.",
+      "expected_topic": "returns",
+      "extraction": {
+        "use": null,
+        "experience": null,
+        "budget": null,
+        "decline": false,
+        "clear": [],
+        "questions": [
+          "returns"
+        ],
+        "about": []
+      },
+      "reply": "Nimbus has no published return terms, so I can't promise a return window. I recommend the Alder Rambler for touring. It fits your experience and costs 55 Galleons. To order one, type 'buy alder 55'.",
+      "booked": false
+    },
+    {
+      "case": "delivery",
+      "utterance": "Will a parcel reach my doorstep by the tournament opener?",
+      "prior": "I recommend the Alder Rambler for touring. It fits your experience and costs 55 Galleons. To order one, type 'buy alder 55'.",
+      "expected_topic": "delivery",
+      "extraction": {
+        "use": null,
+        "experience": null,
+        "budget": null,
+        "decline": false,
+        "clear": [],
+        "questions": [
+          "delivery"
+        ],
+        "about": []
+      },
+      "reply": "An order here is simulated and triggers no shipment. I can't promise a delivery date. I recommend the Alder Rambler for touring. It fits your experience and costs 55 Galleons. To order one, type 'buy alder 55'.",
+      "booked": false
+    },
+    {
+      "case": "material",
+      "utterance": "Does the word Willow on the label certify what timber went into it?",
+      "prior": "I recommend the Alder Rambler for touring. It fits your experience and costs 55 Galleons. To order one, type 'buy alder 55'.",
+      "expected_topic": "material",
+      "extraction": {
+        "use": null,
+        "experience": null,
+        "budget": null,
+        "decline": false,
+        "clear": [],
+        "questions": [
+          "material"
+        ],
+        "about": [
+          "alder"
+        ]
+      },
+      "reply": "The catalogue does not specify wood or material certifications. A model name doesn't certify its material. I recommend the Alder Rambler for touring. It fits your experience and costs 55 Galleons. To order one, type 'buy alder 55'.",
+      "booked": false
+    },
+    {
+      "case": "warranty",
+      "utterance": "Is lifetime cover part of the deal if the handle snaps?",
+      "prior": "I recommend the Alder Rambler for touring. It fits your experience and costs 55 Galleons. To order one, type 'buy alder 55'.",
+      "expected_topic": "warranty",
+      "extraction": {
+        "use": null,
+        "experience": null,
+        "budget": null,
+        "decline": false,
+        "clear": [],
+        "questions": [
+          "warranty"
+        ],
+        "about": [
+          "alder"
+        ]
+      },
+      "reply": "The shop doesn't specify warranty terms, so I can't confirm warranty coverage. I recommend the Alder Rambler for touring. It fits your experience and costs 55 Galleons. To order one, type 'buy alder 55'.",
+      "booked": false
+    },
+    {
+      "case": "price gap",
+      "utterance": "What extra would I lay out for a Comet instead of a Rambler?",
+      "prior": "I recommend the Alder Rambler for touring. It fits your experience and costs 55 Galleons. To order one, type 'buy alder 55'.",
+      "expected_topic": "price_comparison",
+      "extraction": {
+        "use": null,
+        "experience": null,
+        "budget": null,
+        "decline": false,
+        "clear": [],
+        "questions": [
+          "price_comparison"
+        ],
+        "about": [
+          "alder"
+        ]
+      },
+      "reply": "Catalogue prices: Willow Wisp 30 Galleons, Alder Rambler 55 Galleons, Ash Comet 90 Galleons. Alder Rambler costs 25 Galleons more than Willow Wisp. Ash Comet costs 60 Galleons more than Willow Wisp. Ash Comet costs 35 Galleons more than Alder Rambler. I recommend the Alder Rambler for touring. It fits your experience and costs 55 Galleons. To order one, type 'buy alder 55'.",
+      "booked": false
+    },
+    {
+      "case": "quote",
+      "utterance": "Has asking you to price this put me on the hook for an order?",
+      "prior": "I recommend the Alder Rambler for touring. It fits your experience and costs 55 Galleons. To order one, type 'buy alder 55'.",
+      "expected_topic": "quote_status",
+      "extraction": {
+        "use": "touring",
+        "experience": "novice",
+        "budget": 60,
+        "decline": false,
+        "clear": [],
+        "questions": [
+          "quote_status"
+        ],
+        "about": [
+          "alder"
+        ]
+      },
+      "reply": "A quote leaves your visit open and reserves nothing. Only confirming the current offer with its exact buy command books one simulated broom. I recommend the Alder Rambler for touring. It fits your experience and costs 55 Galleons. To order one, type 'buy alder 55'.",
+      "booked": false
+    }
+  ]
+}

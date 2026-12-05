@@ -10,7 +10,7 @@ from urllib.error import HTTPError
 import providers
 
 
-RIDER = {"use": "touring", "experience": "novice", "budget": 55, "decline": False, "clear": []}
+RIDER = {"use": "touring", "experience": "novice", "budget": 55, "decline": False, "clear": [], "questions": [], "about": []}
 
 
 def response(body):
@@ -111,7 +111,7 @@ class ProviderTests(unittest.TestCase):
 
     def test_fields_are_validated_before_the_clerk_uses_them(self):
         invalid = [{"budget": True}, {"budget": -1}, {"budget": 5.5}, {"decline": 0},
-                   {"clear": ["budget"]}, {"clear": None}, {"clear": ["order"]}, {"use": "school"}, {"experience": "expert"}, {"order": True}]
+                   {"clear": ["budget"]}, {"clear": None}, {"clear": ["order"]}, {"use": "school"}, {"experience": "expert"}, {"order": True}, {"questions": ["invent"]}, {"about": "ash"}]
         for change in invalid:
             with self.subTest(change=change), patch("providers._codex", return_value=json.dumps(RIDER | change)):
                 with self.assertRaisesRegex(RuntimeError, "invalid rider requirements"):
@@ -123,7 +123,7 @@ class ProviderTests(unittest.TestCase):
 
     def test_empty_requirements_and_zero_budget_are_distinct(self):
         for budget in (0, None):
-            fields = {"use": None, "experience": None, "budget": budget, "decline": False, "clear": []}
+            fields = {"use": None, "experience": None, "budget": budget, "decline": False, "clear": [], "questions": [], "about": []}
             with self.subTest(budget=budget), patch("providers._codex", return_value=json.dumps(fields)):
                 self.assertEqual(providers.extract("codex", "hello", ""), fields)
 

@@ -1,5 +1,6 @@
 """Catalogue and rules for a single visit to the Nimbus shop."""
 from dataclasses import dataclass
+from itertools import combinations
 
 
 @dataclass(frozen=True)
@@ -19,6 +20,39 @@ CATALOG = (
     Broom("alder", "Alder Rambler", "touring", "novice", 55),
     Broom("ash", "Ash Comet", "racing", "experienced", 90),
 )
+
+
+# Public terms from docs/ontology.md. Unknown terms remain unknown until the handbook changes.
+TERM_ANSWERS = {
+    "returns": "Nimbus has no published return terms, so I can't promise a return window.",
+    "delivery": "An order here is simulated and triggers no shipment. I can't promise a delivery date.",
+    "material": "The catalogue does not specify wood or material certifications. A model name doesn't certify its material.",
+    "warranty": "The shop doesn't specify warranty terms, so I can't confirm warranty coverage.",
+    "quote_status": "A quote leaves your visit open and reserves nothing. Only confirming the current offer with its exact buy command books one simulated broom.",
+    "stock": "The catalogue lists our models, but the shop doesn't publish inventory counts or confirm physical availability.",
+    "performance": "The shop doesn't publish speed or performance specifications.",
+    "other_terms": "I can't confirm that term from the shop handbook.",
+}
+
+
+def answer_questions(questions, about, quote):
+    answers = []
+    for topic in dict.fromkeys(questions):
+        if topic in TERM_ANSWERS:
+            answers.append(TERM_ANSWERS[topic])
+        elif topic == "catalogue":
+            answers.append("Our full range is " + "; ".join(b.description() for b in CATALOG) + ".")
+        elif topic in ("price", "price_comparison"):
+            models = [b for b in CATALOG if b.code in about]
+            if not models:
+                models = [quote] if quote and topic == "price" else list(CATALOG)
+            if topic == "price_comparison" and len(models) < 2:
+                models = list(CATALOG)
+            answers.append("Catalogue prices: " + ", ".join(f"{b.name} {b.price} Galleons" for b in models) + ".")
+            if topic == "price_comparison":
+                for low, high in combinations(sorted(models, key=lambda b: b.price), 2):
+                    answers.append(f"{high.name} costs {high.price-low.price} Galleons more than {low.name}.")
+    return " ".join(answers)
 
 
 @dataclass(frozen=True)
@@ -62,13 +96,14 @@ class Shop:
                 return "That confirmation doesn't match a current quote. " + self.offer()
         return None
 
-    def update(self, use=None, experience=None, budget=None, decline=False, clear=()):
+    def update(self, use=None, experience=None, budget=None, decline=False, clear=(), questions=(), about=()):
         if self.closed:
             return "This visit is closed."
         if decline:
             self.closed = True
             self.quote = None
-            return "Thanks for stopping by. No broom was ordered."
+            answer = answer_questions(questions, about, None)
+            return (answer + " Thanks for stopping by. No broom was ordered.").strip()
         for field in clear:
             if field in ("use", "experience", "budget"):
                 setattr(self, field, None)
@@ -78,7 +113,9 @@ class Shop:
             self.experience = experience
         if budget is not None:
             self.budget = budget
-        return self.offer()
+        offer = self.offer()
+        answer = answer_questions(questions, about, self.quote)
+        return (answer + " " + offer).strip()
 
     def offer(self):
         self.quote = None
