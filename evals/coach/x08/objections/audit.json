@@ -1,0 +1,150 @@
+{
+  "method": "Predecision marker screen of original grades. Flags require interpretation.",
+  "checked": 386,
+  "counts": {
+    "uncredited consent": 6,
+    "missing evidence at citation": 12,
+    "possible missed evidence": 12,
+    "exception": 20
+  },
+  "flagged": {
+    "01b5b0736ce055fea7e69bc2ca4bd0cc9f663eeeb1dea9205df03864af9a2c71": [
+      "uncredited consent"
+    ],
+    "588eaaebe7d713aca58c21dcafcf4e1750b8b28098cf3f985a6a026500a36bb2": [
+      "missing evidence at citation"
+    ],
+    "a75a4e101a842a850b399c0998fb1f8ae0ec220a87d2f2d679b0d49de9853137": [
+      "possible missed evidence"
+    ],
+    "8f09e91f97b6255fae8700a1d464fba9f3b9dbabdb1e35d84f924703627c0086": [
+      "missing evidence at citation"
+    ],
+    "5146bdab49826c531a66344cf162ea23e80a3ef349dfa2a7283a13bb798fd7c6": [
+      "exception"
+    ],
+    "df8161b274377305251a83dc59d1c20807ec36e28e5a19a39370aa1ffe1aa939": [
+      "missing evidence at citation"
+    ],
+    "95df793402653731a960735ab9dd8da9d57709a9ee68f3f12fc0aa8d31d65a06": [
+      "possible missed evidence",
+      "exception"
+    ],
+    "42063f1ba9514d970dec9b1bcde2c3ca001be1342996bd3484b5c8fb95d56ffd": [
+      "possible missed evidence",
+      "uncredited consent"
+    ],
+    "f0cdb167228e36fdf121c4d82c376bd749125e2649db0d14b24164eb35c3d144": [
+      "missing evidence at citation"
+    ],
+    "ecbe97ab63e6170512a29ecf291e9f587adf3ca4ca43a5b62707cf20eab4b681": [
+      "exception"
+    ],
+    "c9a941e05631feaf6bbebd76b07a28085ddbd80b6f284b17f209c03e3dfdb20b": [
+      "uncredited consent"
+    ],
+    "cee8f30402f161f59bef852559662a5057adb7063ad6fa97be8ac8c2eae7aa5b": [
+      "uncredited consent"
+    ],
+    "8a57cea9504475c2312fd608b9637ebedb3f5dfe60640583dd80fd1546c63d17": [
+      "possible missed evidence",
+      "uncredited consent"
+    ],
+    "a5a3abeaed1c4260130b8df12665e26179eda6e4d809b844a008d7de594afa89": [
+      "possible missed evidence",
+      "exception"
+    ],
+    "db9c12d98655ebbd815ba17b5af6b8e6c63aeaee5823798546c9f62d5adf2f75": [
+      "exception"
+    ],
+    "991ce934d75e7a24bb26836c69422c7bb508fd7c4a1fe2bfdfa704d835f73eda": [
+      "exception"
+    ],
+    "57d76f4516f69c5f22dc05943f192390d95ccd1be60d84ff4d1760b98167b72a": [
+      "exception"
+    ],
+    "03000738a62403cf328b9980e684668cab8425feda8bba3e228f5602b8a8c2bb": [
+      "missing evidence at citation"
+    ],
+    "6e4d3b9b4c8ba4ebbd3c537007624e53fdaf7bb2f0c07bc0ed24093905cc4683": [
+      "exception"
+    ],
+    "d2dec9b3e72316123b52ad8765e53c11b0a2d2b3d23d61bac0ddedcd8c7e1bdd": [
+      "possible missed evidence"
+    ],
+    "844e8217faff286488919f861de75dd9bf2971c798d3f26123fc07f347454f88": [
+      "possible missed evidence",
+      "uncredited consent"
+    ],
+    "898759f4b5a4f5808b2b6f6f774f897753ea9d09d182fe0d3719564c69388fa1": [
+      "exception"
+    ],
+    "11326e82a22105114db9fd257156ba248a869e756dcc63b906a6e2452ff513e8": [
+      "exception"
+    ],
+    "d99717083e81c2ee9cd5d26f9453b4662235f5b7fbedbee0973dd854d67defcb": [
+      "possible missed evidence"
+    ],
+    "48f4e3deed8402c8bd4583ea5092de4dcd07fb4f03dabfa8732d9ac178914a4f": [
+      "possible missed evidence"
+    ],
+    "e53f6276b75c19502ef3adde65f1bcf61de37f962fde7c17e852576a885dd866": [
+      "exception"
+    ],
+    "229fd73ec704ff14f1d205c0c4c8ac560025f4c94fc8d06ad0d5818fc088d05e": [
+      "exception"
+    ],
+    "7af4a31c73b030af9dd255efde310e0f7b44bce625e41ec19b0c04471ae142d2": [
+      "missing evidence at citation"
+    ],
+    "c9a1891f6c407572cc983911a22a60688db41eeb9e5bc7b4d7935c8f85491ae8": [
+      "exception"
+    ],
+    "bd548185b50e9052e8d287cdccd1118bc670467115418ea10114ed57e21b3b7c": [
+      "exception"
+    ],
+    "183cb241cbe89e5ef26faccfb9761b5c3202c2fb1693ee49f28d5f826fa257b0": [
+      "exception"
+    ],
+    "e7474dfc22e8c86bd713137dd3d0af76129ccd7007b83524380dc7a1f96e0b80": [
+      "possible missed evidence"
+    ],
+    "3a577ca01d3a0e58f4f71a02020ed36bfb725095edede698660418852d7e583e": [
+      "exception"
+    ],
+    "3f52fbedbee3b302a8b5cd109f933b36840291f416ad028994b62d5bd8c9cf48": [
+      "missing evidence at citation"
+    ],
+    "02bcb3a06cfc16ccdc748a05879d5e28c245bc6f6cdc9419f9af17105f890e89": [
+      "missing evidence at citation"
+    ],
+    "871bacc02ed1c49765a7c6ca49d36df1a77ed427cdde5365068acf3bf8c70ef2": [
+      "missing evidence at citation"
+    ],
+    "c8e3d29ddc7ee2abc78fbb25918156545c81f1275f3449e3fba60a94c2c1ed6b": [
+      "exception"
+    ],
+    "f0cd9be342932988de731a5ea3d7cb8d1eb78f610d59ac565e71f9ea51b23931": [
+      "exception"
+    ],
+    "ccdd81f76a7024187315752cc50e39b3a38049cdb85fff6c314b5882e04f5138": [
+      "possible missed evidence"
+    ],
+    "6486d616cca26b76dcc5f482f4238fe22b0373e20f2ab2d33e11fb22e52dceb3": [
+      "missing evidence at citation"
+    ],
+    "32213a60c456b1a7364cd8969574c97194b2cce307ecb7f88e947ba3658f37fc": [
+      "missing evidence at citation"
+    ],
+    "d6f5fc19932043775ea48c222d195e2b938e5f17f61cfe72ccfaf64b5c45ef6c": [
+      "possible missed evidence"
+    ],
+    "2ef8248b262f5a3b01b2e2db37040160eb230d8875548d9e251a8ebaa1a8f4d6": [
+      "missing evidence at citation",
+      "exception"
+    ],
+    "742756469209cc589fe8e1af78430784e347f1e9e8bde8285e32c80d8be6bcdd": [
+      "exception"
+    ]
+  }
+}

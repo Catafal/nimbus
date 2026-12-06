@@ -102,8 +102,8 @@ def flags(row, note):
     return problems
 
 
-def screen(suite):
-    root = run.HERE / suite
+def screen(suite, study=run.HERE):
+    root = study / suite
     reviewer, _ = analyze.PROTOCOLS[suite]
     notes = reviewer.read_notes(root / "reviews.jsonl")
     records = {}

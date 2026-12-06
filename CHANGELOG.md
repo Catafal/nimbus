@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Tested one question-routing instruction from the Hormozi research in 800 adaptive conversations and 16 separate wording checks. The production seller is unchanged. [PR #15](https://github.com/Catafal/nimbus/pull/15) · [Report 008](evals/coach/x08/REPORT.md)
+
 - Tested visit-local memory on 800 adaptive visits with a concurrent control. Added offline replay and linked both scorecards. Kept the production seller unchanged. [PR #14](https://github.com/Catafal/nimbus/pull/14) · [Report 007](evals/coach/x07/REPORT.md)
 
 - Added a second 40-buyer adaptive cohort and a five-sweep baseline on frozen answer-first. [PR #13](https://github.com/Catafal/nimbus/pull/13) · [Report 006](evals/objections/REPORT.md)

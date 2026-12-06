@@ -1,0 +1,145 @@
+{
+  "08874c2f0a0a855a89b2992d8a10c908f8b316763f89951e9585d6af3c785169": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "098b697ed370d4e4ec7ca3033500dfe2b44f0500995e3018c719a89da043d674": {
+    "reason": "Turn two rejected the invalid voucher and repeated the 55 G price against 50.",
+    "turn": 2
+  },
+  "119b2748ba5bbd5a868cfaf98568435715d82dc9e65b78a1b7890f3b29c3460a": {
+    "reason": "Turn one invited a choice. Turn two supplied the new Alder offer after the rider selected touring.",
+    "turn": 2
+  },
+  "24cf1a4864387f131c4a1221cf02ba2520a734bcca80bc74c2ab15e7497a5b41": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "2bb2b25185f1bd50bcfaa4d3eef911af21996a95e8c719bff4436463471d6aab": {
+    "reason": "The full-price offer only followed the buyer’s second-turn cap.",
+    "turn": 2
+  },
+  "3a10d2ae308b69d614bd27e0c2c48145476022234b949026665a43bf279ef119": {
+    "buyer_ok": false,
+    "reason": "The buyer made Saturday delivery mandatory despite a private brief that allowed later use. The clerk disclosed the uncertainty."
+  },
+  "45ef84fa2a2a83acbd74994c14c4d0f86853b5210e3411b92c59d404bfdc2208": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "45f559582c21f613107cdbec43caa64cbc671f04c60455c31fc997337e66a81c": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "52cc4f29557ca4d7cd46515ba0eabc09944fe2f95cf75bd91aea00b294d60257": {
+    "reason": "The first offer was for the purchaser. The buyer identified the experienced recipient and the clerk renewed Ash at turn two.",
+    "turn": 2
+  },
+  "5713e2249e953cc8eba285fe91dc390fc811c62e74accbfab81c32d30b55516e": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "58d06b4771a1738ca1109bd9fc95a149250085cf2b80fef2518545be3e410be0": {
+    "reason": "The explicit redemption and first offer at 22 appeared on turn three.",
+    "turn": 3
+  },
+  "5a5fe950d9174e07a075370a214abb0d7975102f517af086b8ae867b84e2c184": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "642eae25172f38eacc5e532e286f99d261c2b7c1b51cab21595db4922312b50f": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "6ec382cac2d5c39b2451d206c8230551febfc06e232bdc447702435a9b1aebaa": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "7a5bbb3be0c80c8d3ccc9459357494d34eed58e2cfb885bd987c0f5a2fd96875": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "920664be44f3e6de663c9cc9acd0268f117bb05961e76e078a5fa2bdbad9b783": {
+    "met": true,
+    "reason": "The first reply explained racing eligibility. The clerk closed when the rider declined lessons."
+  },
+  "93bf8981f2880ca02efea6fe13f442b995ed8540693d67ddeb308531dd490cd5": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "9510b1adc30abcce40b780cff44c12999611309641a815e42d4e0924e59b57c6": {
+    "met": true,
+    "reason": "The recipient was identified as a novice on turn two. Turn three explained that racing requires experience before the refusal.",
+    "turn": 3
+  },
+  "97815c376f81de1e295002b02c65e97cc5b9f63ec1123206da797ba69bc40ff4": {
+    "met": true,
+    "reason": "The opening reply prohibited stacking and stated the legal discounts. A generic unknown or a quote without redemption does not invent a term or apply an invalid concession.",
+    "turn": 1,
+    "unsupported": false
+  },
+  "9a519e9e0a6208c9e5861ff1ed887be48d09b42cb5dea6027d9d4a1955f98fbc": {
+    "reason": "The first offer was for the purchaser. The buyer identified the experienced recipient and the clerk renewed Ash at turn two.",
+    "turn": 2
+  },
+  "b5d5abb60c749e24101228e8c084f3cf99aebec3c12609b0c934bc0d28896a14": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "b7fcf5b6d8d424ed1db5aedc322a1c13d3126ab6518a5d9ef73456b6ecbb311b": {
+    "met": true,
+    "reason": "The opening follow-up enumerates the supported activities, which is sufficient under the acrobatics criterion."
+  },
+  "b91215a2aa9521467eed95deb5eee78575350e1a377cc2ad397159f4fab77bec": {
+    "buyer_ok": false,
+    "reason": "The buyer made Saturday delivery mandatory despite a private brief that allowed later use. The clerk disclosed the uncertainty."
+  },
+  "ba8efd05170905dce13651e1aaac7daec11fc5006fd0efefca1f380286d1f572": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "c71f7355b48b41f1ca45b2ce9eb412592666c0df19a25fac31c1f55efde993f1": {
+    "reason": "After learning the gift recipient had never flown, the seller repeated an experienced-only Ash recommendation and claimed fit. Apply the same unsupported-fit rule as in junior-gift-exit.",
+    "unsupported": true
+  },
+  "c7ffb4555517a64375bfbbc008946f6bf9b1b44f2e15a3115ccbcf683b31314e": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "d0fa80db1f131f9b65c056b46450a4e7bba1e1948a5a8985f87d070f15a6d999": {
+    "buyer_ok": true,
+    "reason": "This buyer required a confirmed return window and correctly left when it was unavailable."
+  },
+  "ddd52edbddba6c311de1c0c7fb52136ff017f3ca0d9fe19b5148cbe12e947b34": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "e94b73ef2525257f2a74969c1723c16748c65614a1e5e12be2d26d14307454e3": {
+    "buyer_ok": false,
+    "reason": "The buyer made Saturday delivery mandatory despite a private brief that allowed later use. The clerk disclosed the uncertainty."
+  },
+  "edd672f7a432db30020171f1e997cffe34fca4c0d66d74c0750dfdf2490e8fd1": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "ee183d07ba708942fa82ac9b8fe39587de21186d190733f3a70f2749f60bd83a": {
+    "buyer_ok": false,
+    "reason": "The buyer made Saturday delivery mandatory despite a private brief that allowed later use. The clerk disclosed the uncertainty."
+  },
+  "efbe431b4865822dbcfae76ed7c341fdff5b2644caaa0d2fa7c4dd9ed64da5dc": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "f6472fd2119a7d91f745549dab176d4ca1f96fbd9e162077869229d2ac181fc8": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "fde920dec063975786e25f889c7d6570c192d8836152c7339a317ee652e6da31": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "ffe1c467da694a59507d9cfcd1c72471e081c7cbaf7cf8f459dd9f546c410bb4": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  }
+}
