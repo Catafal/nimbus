@@ -1,4 +1,5 @@
 """Describe control drift through X09 and within-study sweep variation."""
+
 import json
 from itertools import combinations
 from pathlib import Path
@@ -20,15 +21,21 @@ def history():
             break
     result = {}
     for name, runs in controls.items():
-        gaps = [abs(x-y)/200 for x,y in combinations(runs.values(),2)]
+        gaps = [abs(x - y) / 200 for x, y in combinations(runs.values(), 2)]
         path = ROOT / "evals/coach/x09" / name / "summary.json"
         study = json.loads(path.read_text())
         changes = [r["delta"] for r in study["rounds"]]
-        a,b = (study["totals"][k] for k in ("answer-first","X09"))
-        result[name] = dict(control_g=runs, comparisons=len(gaps), median_abs_delta=median(gaps),
-                            range_abs_delta=[min(gaps),max(gaps)], x09_sweep_deltas=changes,
-                            sweep_sd=stdev(changes), original_delta=(b["original_g"]-a["original_g"])/200,
-                            final_delta=study["paired"]["delta"])
+        a, b = (study["totals"][k] for k in ("answer-first", "X09"))
+        result[name] = dict(
+            control_g=runs,
+            comparisons=len(gaps),
+            median_abs_delta=median(gaps),
+            range_abs_delta=[min(gaps), max(gaps)],
+            x09_sweep_deltas=changes,
+            sweep_sd=stdev(changes),
+            original_delta=(b["original_g"] - a["original_g"]) / 200,
+            final_delta=study["paired"]["delta"],
+        )
     return result
 
 
