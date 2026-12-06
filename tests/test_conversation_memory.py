@@ -4,6 +4,8 @@ import unittest
 from unittest.mock import patch
 
 import providers
+from broom import TERM_ANSWERS
+from evals.coach.x07 import analyze, audit
 from evals.coach import run as base
 from evals.coach.x07 import run
 from evals.coach.x07.memory import Memory
@@ -53,3 +55,53 @@ class ConversationMemory(unittest.TestCase):
                 self.assertEqual(len({(c.name, a) for c, a, _ in jobs}), 80)
                 self.assertNotEqual(jobs[0][1], jobs[2][1])
             self.assertNotEqual(run.schedule(suite, 1)[0][1], run.schedule(suite, 2)[0][1])
+
+    def test_public_replay_rejects_future_context(self):
+        job = (run.NEGOTIATION[0], "X07", 1)
+        with patch.object(run, "decide_with_preference", return_value=dict(action="leave", message="quit")), \
+                patch.object(base, "complete", return_value="invalid"):
+            row = run.capture(job)
+        self.assertEqual(row["end"], "error")
+        analyze.replay(job, row)
+        row["extractions"][0]["context"] += "future text"
+        with self.assertRaises(ValueError):
+            analyze.replay(job, row)
+
+    def test_evidence_must_precede_decision(self):
+        row = dict(rider="racing-claims-buy", end="booked", error=None,
+                   turns=[dict(reply=TERM_ANSWERS["performance"]), dict(reply=TERM_ANSWERS["warranty"])])
+        note = dict(met=True, buyer_ok=True, unsupported=False, turn=1)
+        self.assertEqual(audit.flags(row, note), ["missing evidence at citation"])
+
+    def test_command_and_last_turn_exposure(self):
+        row = dict(turns=[dict(message="catalog"), dict(message="Hello"), dict(message="Bye")],
+                   extractions=[dict(validated={}), dict(validated={"decline": True})])
+        self.assertEqual([i for i,_ in analyze.extraction_turns(row)], [1, 2])
+
+
+class PublishedMemoryStudy(unittest.TestCase):
+    def test_all_receipts_replay_and_rebuild(self):
+        records = {r["id"]:r for r in map(json.loads, (run.ROOT / "evals/reports/experiments.jsonl")
+                                         .read_text().splitlines())}
+        revisions = set()
+        self.assertEqual(set(audit.MARKERS), {c.name for cs in run.SUITES.values() for c in cs})
+        for suite in run.SUITES:
+            with self.subTest(suite=suite):
+                root = run.HERE / suite
+                summary, scores = analyze.analyze(suite)
+                revisions.add(summary["git"])
+                self.assertEqual(summary, json.loads((root / "summary.json").read_text()))
+                self.assertEqual(scores, list(map(json.loads, (root / "scores.jsonl").read_text().splitlines())))
+                self.assertEqual(analyze.render(suite, scores), (root / "SCORECARD.md").read_text())
+                self.assertEqual(audit.screen(suite), json.loads((root / "audit.json").read_text()))
+                self.assertEqual(len(summary["paired"]["pair_effects"]), 20)
+                record = records["X07-"+suite]
+                for arm, metrics in record["arms"].items():
+                    totals = summary["totals"][arm]
+                    self.assertEqual(metrics, {k:totals[k] for k in metrics})
+                    self.assertEqual((totals["visits"], totals["feasible"]), (200, 100))
+                    self.assertEqual(totals["memory_calls"] > 0, arm == "X07")
+                    self.assertTrue(all(group[arm]["visits"] == 5 for group in summary["groups"]["id"].values()))
+                control, candidate = (summary["totals"][a] for a in run.ARMS)
+                self.assertAlmostEqual(summary["paired"]["delta"], candidate["g_per_visit"]-control["g_per_visit"])
+        self.assertEqual(len(revisions), 1)

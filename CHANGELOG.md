@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Tested visit-local memory on 800 adaptive visits with a concurrent control. Added offline replay and linked both scorecards. Kept the production seller unchanged. [PR #14](https://github.com/Catafal/nimbus/pull/14) · [Report 007](evals/coach/x07/REPORT.md)
+
 - Added a second 40-buyer adaptive cohort and a five-sweep baseline on frozen answer-first. [PR #13](https://github.com/Catafal/nimbus/pull/13) · [Report 006](evals/objections/REPORT.md)
 
 - Tested a field-revision instruction on 400 fresh visits and 32 wording probes. Recorded the loss, preserved the frozen seller and added checks for contradictory updates. [PR #12](https://github.com/Catafal/nimbus/pull/12) · [Report 005](evals/coach/x06/REPORT.md)

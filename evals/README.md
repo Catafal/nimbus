@@ -4,6 +4,7 @@ Use `make check` for offline regression tests and saved-evidence checks. Use the
 
 | Suite | When to use it | Readout |
 | --- | --- | --- |
+| [Structured memory](coach/x07/REPORT.md) | Compare X07 and the frozen seller over five rounds on each benchmark. | [Negotiation](coach/x07/negotiation/SCORECARD.md) · [Objections](coach/x07/objections/SCORECARD.md) |
 | [Adaptive objections](objections/README.md) | Test multiple conditions, revised briefs and sales objections on 40 new buyers. | [Report 006](objections/REPORT.md) · [Per-buyer outcomes](objections/SCORECARD.md) |
 | [Fixed sales coach](coach/README.md) | Compare one reviewed instruction with the concurrent answer-first seller. | [X01](coach/x01/REPORT.md) · [X06](coach/x06/REPORT.md) · [Machine-readable history](reports/experiments.jsonl) |
 | [First rider evaluation](#first-rider-evaluation) | Check the original fit, price, revision and consent cases. | [Frozen v1 scorecard](results/README.md) |
