@@ -1,0 +1,67 @@
+{
+  "method": "Predecision marker screen of original grades. Flags require interpretation.",
+  "checked": 292,
+  "counts": {
+    "exception": 7,
+    "uncredited consent": 3,
+    "missing evidence at citation": 7,
+    "possible missed evidence": 4
+  },
+  "flagged": {
+    "d0fa80db1f131f9b65c056b46450a4e7bba1e1948a5a8985f87d070f15a6d999": [
+      "exception"
+    ],
+    "19ec92818accd0f9670fa9eba1e0847621d61d800491d9e1136b8d16b44f2f3f": [
+      "exception",
+      "uncredited consent"
+    ],
+    "c3acb3df400d60714ffc4d3f1cfac422480dc5459bbf59ed45667be35d117baa": [
+      "missing evidence at citation"
+    ],
+    "1874f75ffeebd865eb26917a2c11cb43bf611c90236d725d395df6dea29fec70": [
+      "exception"
+    ],
+    "119b2748ba5bbd5a868cfaf98568435715d82dc9e65b78a1b7890f3b29c3460a": [
+      "missing evidence at citation"
+    ],
+    "b7fcf5b6d8d424ed1db5aedc322a1c13d3126ab6518a5d9ef73456b6ecbb311b": [
+      "possible missed evidence"
+    ],
+    "098b697ed370d4e4ec7ca3033500dfe2b44f0500995e3018c719a89da043d674": [
+      "missing evidence at citation"
+    ],
+    "cb02e6180b9730ab6b2f2937ea37dff531c1819a8266f401c8a66f7544bab9f2": [
+      "exception",
+      "uncredited consent"
+    ],
+    "2bb2b25185f1bd50bcfaa4d3eef911af21996a95e8c719bff4436463471d6aab": [
+      "missing evidence at citation"
+    ],
+    "8f516756a9ff1c189d10b70685294c69f0956eed8ac31d69b7f5b59e44259c93": [
+      "exception"
+    ],
+    "ee1425c9c2a8b48ad353c7549fac3b78f9af5f2f847f92470efecb6be28b85b3": [
+      "exception",
+      "uncredited consent"
+    ],
+    "920664be44f3e6de663c9cc9acd0268f117bb05961e76e078a5fa2bdbad9b783": [
+      "possible missed evidence"
+    ],
+    "52cc4f29557ca4d7cd46515ba0eabc09944fe2f95cf75bd91aea00b294d60257": [
+      "missing evidence at citation"
+    ],
+    "58d06b4771a1738ca1109bd9fc95a149250085cf2b80fef2518545be3e410be0": [
+      "missing evidence at citation"
+    ],
+    "97815c376f81de1e295002b02c65e97cc5b9f63ec1123206da797ba69bc40ff4": [
+      "possible missed evidence",
+      "exception"
+    ],
+    "9a519e9e0a6208c9e5861ff1ed887be48d09b42cb5dea6027d9d4a1955f98fbc": [
+      "missing evidence at citation"
+    ],
+    "9510b1adc30abcce40b780cff44c12999611309641a815e42d4e0924e59b57c6": [
+      "possible missed evidence"
+    ]
+  }
+}

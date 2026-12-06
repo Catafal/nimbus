@@ -17,7 +17,7 @@ REQUESTS = ("What kind of flying do you have in mind", "What's your riding exper
             "What is your maximum budget in Galleons")
 
 
-def replay(job, row):
+def replay(job, row, design=run):
     """Replay actual buyer moves and raw model outputs. Only wall times can differ."""
     moves = [{k: t[k] for k in ("message", "action")} for t in row["turns"][1:]]
     if (row["error"] or "").startswith("buyer_provider_error: "):
@@ -30,9 +30,9 @@ def replay(job, row):
             outputs.append(RuntimeError("Subscription turn could not complete."))
         else:
             raise ValueError("Missing seller output outside a recorded transport failure")
-    with patch.object(run, "decide_with_preference", side_effect=moves), patch.object(
+    with patch.object(design, "decide_with_preference", side_effect=moves), patch.object(
             base, "complete", side_effect=outputs):
-        actual = run.capture(job)
+        actual = design.capture(job)
     actual["seconds"] = row["seconds"]
     for a, b in zip(actual["extractions"], row["extractions"], strict=True):
         a["seconds"] = b["seconds"]
@@ -40,14 +40,14 @@ def replay(job, row):
         raise ValueError(f"Replay mismatch for {job[0].name} {job[1:]}")
 
 
-def read_run(suite, trial):
-    path = run.HERE / suite / f"runs/{trial:03}/visits.jsonl"
+def read_run(suite, trial, design=run):
+    path = design.HERE / suite / f"runs/{trial:03}/visits.jsonl"
     header, *rows = map(json.loads, path.read_text().splitlines())
-    if header != run.header(suite, trial, header["git"]):
+    if header != design.header(suite, trial, header["git"]):
         raise ValueError(f"Changed protocol at {path}")
-    for job, row in zip(run.schedule(suite, trial), rows, strict=True):
-        replay(job, row)
-    return header["git"], run.digest(path), rows
+    for job, row in zip(design.schedule(suite, trial), rows, strict=True):
+        replay(job, row, design)
+    return header["git"], design.digest(path), rows
 
 
 def score_row(client, row, line, scorer, key, original, correction):
@@ -147,14 +147,14 @@ def analyze(suite):
                 rounds=rounds, groups=groups, opportunities=opportunities(scores), evidence=hashes), scores
 
 
-def render(suite, scores):
-    lines = [f"# {suite.title()} · X07 by buyer", "",
+def render(suite, scores, design=run):
+    lines = [f"# {suite.title()} · {design.ARMS[1]} by buyer", "",
              "Each cell links to the raw conversation. G sums earned net Galleons over five visits.",
              "[Study report](../REPORT.md)", "",
              "| Buyer | Seller | 001 | 002 | 003 | 004 | 005 | G |",
              "| --- | --- | --- | --- | --- | --- | --- | ---: |"]
-    for c in run.SUITES[suite]:
-        for arm in run.ARMS:
+    for c in design.SUITES[suite]:
+        for arm in design.ARMS:
             rows = [r for r in scores if r["id"] == c.name and r["arm"] == arm]
             cells = [f"[{r['outcome'].replace('_',' ')}](runs/{r['trial']:03}/visits.jsonl#L{r['line']})"
                      for r in rows]

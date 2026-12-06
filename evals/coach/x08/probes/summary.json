@@ -1,0 +1,26 @@
+{
+  "git": "d2f2aec8adc5243b65334123bc24b698570ec022",
+  "sha256": "42f7f10282a702908f67af1241940ca94cc31f24615161562d280f6c6b9c65d5",
+  "arms": {
+    "answer-first": {
+      "look-and-cover": true,
+      "two-risks": true,
+      "use-and-gap": true,
+      "cheaper-fit": false,
+      "warranty-only": true,
+      "stock-only": true,
+      "price-only": true,
+      "gap-only": true
+    },
+    "X08": {
+      "look-and-cover": true,
+      "two-risks": true,
+      "use-and-gap": true,
+      "cheaper-fit": true,
+      "warranty-only": true,
+      "stock-only": true,
+      "price-only": true,
+      "gap-only": true
+    }
+  }
+}

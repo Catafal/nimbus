@@ -68,3 +68,24 @@ python3 -m evals.objections.review --study evals/coach/x07/objections --workers 
 ```
 
 Review missing grades again and document a fresh adjudication for each suite. The analysis code lives on the report revision. Use only the new replication's receipts and corrections together, in a separate checkout.
+
+## X08 · Answer compound questions
+
+[Report 008](x08/REPORT.md) tests one addition to the question classifier. The [offline coach](x08/coach.py) uses P02 and P03 plus public examples from X07. Its [receipt](x08/coach.json) records the diagnosis, evidence, proposed text and counterexample. The tested seller receives only the locked rule. It does not receive research files, X07 memory or private buyer data.
+
+To rebuild the archived grade screens, scores, linked scorecards, uncertainty estimates and isolated checks offline, run `python3 -m evals.coach.x08.analyze` and then `make check`. The shared replay code injects the recorded buyer moves and raw model outputs into the X08 runner. The tests check the older X07 archive still rebuilds identically.
+
+For a new live replication, use a separate checkout at [the locked revision](https://github.com/Catafal/nimbus/commit/d2f2aec8adc5243b65334123bc24b698570ec022). Keep the reviewed rule fixed. Each sweep creates a new receipt and refuses to overwrite one. These commands use the signed-in subscription on macOS.
+
+```sh
+python3 -m evals.coach.x08.run --suite probes --round 0
+for suite in negotiation objections; do
+  for trial in 1 2 3 4 5; do
+    python3 -m evals.coach.x08.run --suite "$suite" --round "$trial"
+  done
+done
+python3 -m evals.coach.review --study evals/coach/x08/negotiation --workers 2
+python3 -m evals.objections.review --study evals/coach/x08/objections --workers 2
+```
+
+Retry missing judgments only. Review flagged evidence and document corrections for the new transcripts before rebuilding with the report revision's analysis code. Use the replication's own adjudication files and keep the published receipts intact.

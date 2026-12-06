@@ -28,3 +28,5 @@ The [sales coach research](research/hormozi-sales-coach/experiments.md) ranks an
 Use both the [frozen 40-client benchmark](../evals/negotiation/README.md) and the [harder 40-client objections cohort](../evals/objections/README.md) for seller comparisons. Run five visits per buyer per arm, compare with a concurrent control and keep the two scorecards separate. Keep later unseen shoppers in a separate version so they can measure generalization.
 
 [X07](../evals/coach/x07/REPORT.md) tested structured memory on both cohorts. Keep answer-first. Before adding live coaching, isolate whether answering every part of a comparison or an inspection question helps. Preserve both frozen suites and report original and adjudicated outcomes.
+
+[X08](../evals/coach/x08/REPORT.md) improved coverage on the two targeted objections but failed promotion. Keep the candidate separate. Prioritize the existing X02 gift-qualification proposal before adding a live adviser. Test whose experience controls eligibility when purchaser and rider differ.
