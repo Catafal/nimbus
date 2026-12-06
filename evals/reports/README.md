@@ -2,6 +2,8 @@
 
 The [evaluation guide](../README.md) explains how to run the suites. The [roadmap](../../docs/roadmap.md) shows what to try next.
 
+**Retrospective through X08** · [Ranked opportunities](../analyst/REPORT.md) · [Loss ledger](../analyst/losses.jsonl) · [Archive coverage](../analyst/inventory.json) · [PR #16](https://github.com/Catafal/nimbus/pull/16). Reuses published scores without adding visits to the experiment ledger.
+
 | Report | What we tried | What happened and what we decided |
 | --- | --- | --- |
 | [First rider evaluation](../results/README.md) · [PR #2](https://github.com/Catafal/nimbus/pull/2) | Measured 12 handbook cases and one warranty case on the frozen seller. | All 36 handbook visits passed. The warranty question went unanswered in all three trials. Keep the handbook cases as regressions. |

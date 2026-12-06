@@ -2,6 +2,8 @@
 
 ## 2026-12-06
 
+- **Separate better disclosure from new orders.** In 17 direct comparison misses, 13 buyers already booked. All nine direct voucher misses ended without an order. Count both in earned value and show them separately when deciding what to test. [Loss analysis through X08](../evals/analyst/REPORT.md)
+
 - **Separate the buyers that inspired a rule from the rest.** X08 earned 365 G more on two target buyers and 17 G more across the other 38 objections profiles. Both sellers booked five cheaper-route orders, but only X08 established both intended uses and the price gap. [Report 008](../evals/coach/x08/REPORT.md)
 
 - **Check when context can affect a decision.** In 62 negotiation matches neither seller processed a follow-up before the last move. Those matches contributed 65 G of X07’s 137 G gain. Record timing of exposure and show the effect of grading corrections. [Report 007](../evals/coach/x07/REPORT.md)

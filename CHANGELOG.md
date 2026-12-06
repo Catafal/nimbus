@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a reproducible offline analysis of archived sales through X08. It separates missed orders from unearned bookings and links each feasible miss to an earned example. [PR #16](https://github.com/Catafal/nimbus/pull/16) · [Findings](evals/analyst/REPORT.md)
+
 - Tested one question-routing instruction from the Hormozi research in 800 adaptive conversations and 16 separate wording checks. The production seller is unchanged. [PR #15](https://github.com/Catafal/nimbus/pull/15) · [Report 008](evals/coach/x08/REPORT.md)
 
 - Tested visit-local memory on 800 adaptive visits with a concurrent control. Added offline replay and linked both scorecards. Kept the production seller unchanged. [PR #14](https://github.com/Catafal/nimbus/pull/14) · [Report 007](evals/coach/x07/REPORT.md)
