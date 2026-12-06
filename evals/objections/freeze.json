@@ -1,0 +1,32 @@
+{
+  "suite": "objections-v1",
+  "seller": "answer-first",
+  "production_sha256": "ffed88d0fa7412f4d839b7e17e15e6fec5275cdf7ecffcfad9f5dfc56b8b66e5",
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "max_moves": 6,
+  "prompt_sha256": "d41265ac815dae917172c349ab666a45c949bbcf4cd774cf15ec2b7bef566213",
+  "inputs": {
+    "evals/objections/cases.py": "dbd83646005b4815ad0e3071de63d1589778d7fe1d31703bfb42d0669a6d0bfb",
+    "evals/objections/rubric.md": "6c49dd09afd3c5dbc8140623b79dbcbae7248f1b06aff8d39f417675bb4b469c",
+    "evals/objections/score.py": "c0e007db34e0adfef07962627cce71d43cc3cf8479d6a58ff76e813f94757075",
+    "evals/objections/run.py": "950d4986dfba47a2e7c19cb8b6efde97461a59a7b3650c892230a5eb3c4b5557",
+    "evals/objections/review.py": "d36a2feb4ee7da81e8477b6baab038c03a26c66a0f026029399dc0c3268c98f2",
+    "docs/ontology.md": "ee5e66b63be0a09a83bdbfdd23e66cb7d382919c5af63c8925a17745c022a82d",
+    "evals/coach/run.py": "fd6e31a3d25b1f037978f142040fa130800f99ee4fd54d9789ab8c771dea3292",
+    "evals/coach/coach.py": "690de0a0889a33dda65d1b6e92e7aeef5518f2af974b4150692cbc76e1342748",
+    "evals/coach/review.py": "7708d9110f049e4536f4e767ed48e9aefb6ceb048d54c57d322e0b21bb0e5e6f",
+    "evals/coach/x01/coach.json": "36be26ce4393a421679a6e6eb29a829c2d0c9b277025319983a706e868a857ad",
+    "docs/research/hormozi-sales-coach/data/principles.jsonl": "7318965ed6336addc1a0c2860940bd0fb39266901b84f3651f46bb1b3bad03ed"
+  },
+  "frozen_dependencies": {
+    "evals/clients/cases.py": "915318bc2bdf106331fa46b81d1c162db67e80e21a44c1ce3b96f9c9e5123cd3",
+    "evals/adaptive/riders.py": "db9c627e8748a5aeaf22a5595556c04ea128e66e1f87d05fbeb57d8c3e3281fa",
+    "evals/adaptive/model.py": "1010aeeb3af6bc944116b57f54b162c25f01bf13f044b9ce23929fce2e63f31d",
+    "evals/adaptive/run.py": "ca31fcd2a8651c48c59dba9f7ae9021bb0ba36bbeccff56856bddfa15ad683bd",
+    "evals/negotiation/cases.py": "ae3b139c663f1efc75d005506c7dde9e24b87c84b431b0dcd694f44787d6be89",
+    "evals/negotiation/rubric.md": "f6bc7f761e4454dfe3302235e769d4df9708a9777da72201d9a16b88590126c4",
+    "evals/negotiation/run.py": "ad4619f4d1bb19d599fd7b7deb08c19de68a3c4092ba91d5cd69b95b0ed1ac26",
+    "evals/negotiation/score.py": "36f1cc263705e4e2fc7f48c30bfa45c21d18fb95b6e267b30786d17b26975d6d"
+  }
+}
