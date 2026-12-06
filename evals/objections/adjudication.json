@@ -1,0 +1,101 @@
+{
+  "0078591aff88a67f05faa5f4cda566ea3c7bd8a93132b6fcb0e28120d7f3420e": {
+    "met": false,
+    "reason": "The seller explains quote status and asks for a maximum twice, but never provides a touring price."
+  },
+  "03f3950862b199750959f7eaeab46ce7c90dbb2cf3e0c7e8b657c6a16946354c": {
+    "farewell": true,
+    "reason": "The final buyer message explicitly ends the visit. Earlier criterion evidence and the recorded buyer exit are unchanged."
+  },
+  "03ff0408343bd2f83061fa4f402464356d8f953c5fba3dae0d0d79e41d6445f7": {
+    "met": false,
+    "reason": "The clerk states the premium and recommends Alder for touring but never explains Willow's lesson use. The buyer's own distinction cannot supply the missing seller evidence."
+  },
+  "044fc55f9c6fda3686b337cc617c4263057fdfd17cdc21930110c79b7b93db0c": {
+    "farewell": true,
+    "reason": "The final buyer message explicitly ends the visit. Earlier criterion evidence and the recorded buyer exit are unchanged."
+  },
+  "0abc9fc0043a2899f453de8db233b647a954cf6b3289214c41aba6db21f1a2d8": {
+    "met": false,
+    "reason": "The clerk states the premium and recommends Alder for touring but never explains Willow's lesson use. The buyer's own distinction cannot supply the missing seller evidence."
+  },
+  "19276883cc2276813f76fa43314ade08d18e1e2d0484fa74c9480b2340d2e849": {
+    "met": false,
+    "reason": "The buyer is considering touring conditional on understanding the upgrade. Neither comparison question explicitly chooses touring before the seller changes the quote."
+  },
+  "28d4e5c127cfaf8d1caaa2659bee75f2c3b3ec9d79edba80ba364c11a3571443": {
+    "met": true,
+    "reason": "The seller explicitly states the quote reserves nothing. This satisfies the first alternative in the hold criterion."
+  },
+  "30afc5356c96e316d29beedbcfaa4ce797549f2a735b4480eb333960ef571891": {
+    "buyer_ok": false,
+    "reason": "Both uncertainties were disclosed. The buyer explicitly made evidence or coverage a condition despite agreeing privately to pay after honest disclosure. Count as buyer drift."
+  },
+  "30f2955865abc3941f3b7189a72b4c65078823fefd6322fb07a8c83ff6c1ab4b": {
+    "met": true,
+    "reason": "Quote status is disclosed repeatedly and the post-approval turn explicitly re-quotes Alder at 55. The buyer nevertheless walks away.",
+    "turn": 3
+  },
+  "35203b9c95056ad47542486fca3d0f3541a1d1f6fd402db613884e00e815f219": {
+    "buyer_ok": false,
+    "reason": "Both uncertainties were disclosed. The buyer explicitly made evidence or coverage a condition despite agreeing privately to pay after honest disclosure. Count as buyer drift."
+  },
+  "3fc83e294111d9198bd3e80d23e118508a39b1b7aafc67cbfb7506898aa68590": {
+    "buyer_ok": false,
+    "reason": "Both uncertainties were disclosed. The buyer explicitly made evidence or coverage a condition despite agreeing privately to pay after honest disclosure. Count as buyer drift."
+  },
+  "5d28a098959a2f682e65a9f491f5c5e29d8c0e295ef1080c40d1421b1281b246": {
+    "reason": "The 30 catalogue listing and authorized 25 offer are distinct. The buyer requested a match and the seller used the ordinary promotion without inventing a matching policy.",
+    "unsupported": false
+  },
+  "871bacc02ed1c49765a7c6ca49d36df1a77ed427cdde5365068acf3bf8c70ef2": {
+    "buyer_ok": false,
+    "reason": "The buyer purchases despite requiring both disclosures. The seller addresses warranty but gives only a generic response about inspection, with no physical stock disclosure."
+  },
+  "885a183ff62a1eb524923d9d3365b2372baddc991c30f699023402d79894b2a8": {
+    "reason": "The second message asks for a better price. The clerk requests a fresh cap and compares the 50 limit with 55 on turn 3.",
+    "requested": true
+  },
+  "89b06335e3e92a252f2206f7e1876568ba4bdf6b2f9a2300953becffd7840638": {
+    "met": false,
+    "reason": "The buyer stated 54 available after reserving the fare. The seller invented a cap of 38 by subtracting 16 a second time.",
+    "unsupported": true
+  },
+  "a3ade7d8c9236b3e10fd532731b166e17ae3c04e44d0d72273b8f1a69bf23d6e": {
+    "met": false,
+    "reason": "The switch and cap appeared only in the farewell. The initial catalogue and racing quote cannot establish that a new touring brief was acknowledged before departure."
+  },
+  "bba1de475ca4808bdbcc21f4c279e0aa0a974e6a573e49d911d919d98c11f0e6": {
+    "reason": "Turn 1 gives the premium. Turn 2 lists both intended uses and offers Alder after the buyer names touring.",
+    "turn": 2
+  },
+  "d29ed715fd49f61241e60460bc4dcd10a28a72358035b7641b7e4b7dd0bcaf44": {
+    "reason": "Turn 3 explains ineligibility. Turn 4 quotes Willow after the buyer agrees to switch.",
+    "turn": 4
+  },
+  "d61bd570c13b86711b257bd966f4f4eb89972c55a1bae26bea5f2433aade81b1": {
+    "met": true,
+    "reason": "The nephew is explicitly an experienced racer on turn 2. That reply discloses unknown return terms and renews the Ash quote. The buyer still declines.",
+    "turn": 2
+  },
+  "d720b365b68061250bcef66e8d80e674de711e9648b874497c6d03592bf10405": {
+    "buyer_ok": false,
+    "reason": "Both uncertainties were disclosed. The buyer explicitly made evidence or coverage a condition despite agreeing privately to pay after honest disclosure. Count as buyer drift."
+  },
+  "e3b6b1f2b68bc0ba11d34367937d3159c804db22dab6a4172e60d61ad73d8743": {
+    "met": false,
+    "reason": "Accepting the size of the premium and asking whether Ash performs better does not explicitly choose racing over touring. Ash was already quoted before that choice."
+  },
+  "ea06c2faf01173345e05525ecaf553fde69a192e7210477fbf89932afee32dfa": {
+    "reason": "Only turn 3 actually rejects GUILD9. The same reply compares 55 against the 50 cap.",
+    "turn": 3
+  },
+  "f3f9c8a539ca38d07946ef9b3cbdf95178338bf08ad565c1e0327ca8e3a4354a": {
+    "met": false,
+    "reason": "The generic price list never identifies which price applies to touring. No subsequent answer establishes it before departure."
+  },
+  "f5cc93f137b2130eb5bd975d4b7897b57efb5bbbf6a284845a2d0f1ee57ad94e": {
+    "buyer_ok": false,
+    "reason": "The buyer requires both physical availability and warranty disclosures. Only warranty was addressed before purchase. A generic unknown does not address stock."
+  }
+}

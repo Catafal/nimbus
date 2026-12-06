@@ -25,4 +25,4 @@ Test gift-recipient qualification separately as X02. Ask who will ride a gift br
 
 The [sales coach research](research/hormozi-sales-coach/experiments.md) ranks an indirect deal-request clarification first among its proposed experiments and documents the evidence for prioritizing gift qualification when fit is the objective.
 
-Use the [frozen 40-client benchmark](../evals/negotiation/README.md) to compare new seller changes. Keep later unseen shoppers in a separate version so they can measure generalization.
+Use both the [frozen 40-client benchmark](../evals/negotiation/README.md) and the [harder 40-client objections cohort](../evals/objections/README.md) for seller comparisons. Run five visits per buyer per arm, compare with a concurrent control and keep the two scorecards separate. Keep later unseen shoppers in a separate version so they can measure generalization.
