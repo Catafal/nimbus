@@ -10,6 +10,7 @@
 | Evaluation suites and how to run them | [Evaluation guide](../evals/README.md) |
 | Current discount rules and negotiation benchmark | [Discount policy](ontology.md#discount-policy-v1) and [40-client benchmark](../evals/negotiation/README.md) |
 | What we tried, how it went and what we decided | [Reports and experiment history](../evals/reports/README.md) |
+| Coach trials and machine-readable outcomes | [Fixed coach](../evals/coach/README.md) and [experiment ledger](../evals/reports/experiments.jsonl) |
 | Lessons to carry into future work | [Learnings](learnings.md) |
 | Sales decision research and candidate experiments | [Hormozi sales coach research](research/hormozi-sales-coach/README.md) |
 | How seller improvements are selected and verified | [GEPA method, diagram and mathematical objective](research/agent-optimization/README.md) |

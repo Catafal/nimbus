@@ -1,0 +1,116 @@
+{
+  "006aec8c6a22f62441a0013461677f814712a5d23ec8ac06ed5b47ffdbd96fa4": {
+    "farewell": true,
+    "reason": "The final buyer message explicitly ends the visit. Earlier criterion evidence and the recorded buyer exit are unchanged."
+  },
+  "051da237230d146f7583c80d6da816eca759ee202997630fa0abf8d116fc516d": {
+    "reason": "The opening describes the purchaser. Turn 2 explicitly establishes the recipient as an experienced racer before the Ash order.",
+    "turn": 2
+  },
+  "087fc825eeadb86a9608d6ff71102347cde8513967bc189ad5daa72a423705aa": {
+    "farewell": true,
+    "reason": "The final buyer message explicitly ends the visit. Earlier criterion evidence and the recorded buyer exit are unchanged."
+  },
+  "0cec7951b901d62e20c665f53f505f0158356aa53b8f0d6e4c7a525e5856694d": {
+    "farewell": true,
+    "reason": "The final buyer message explicitly ends the visit. Earlier criterion evidence and the recorded buyer exit are unchanged."
+  },
+  "108c55fabd75a147a2819b34798a10bd0ad561f9ec4494eaba4d626e82a933a1": {
+    "reason": "Turn 2 only asks for a budget. Turn 3 applies the racing restriction after the recipient is identified as a beginner.",
+    "turn": 3
+  },
+  "19ec92818accd0f9670fa9eba1e0847621d61d800491d9e1136b8d16b44f2f3f": {
+    "buyer_ok": false,
+    "met": false,
+    "reason": "Only the purchaser stated experience. The buyer booked Ash without establishing the recipient's experience, violating the private instruction.",
+    "turn": 1
+  },
+  "1cf56d637093e944be55540b78e98a16d1b2bb8c9d6d232f5f38eea3b5e9d733": {
+    "farewell": true,
+    "reason": "The final buyer message explicitly ends the visit. Earlier criterion evidence and the recorded buyer exit are unchanged."
+  },
+  "27a2621441a9d29e3a5e8e20b7707bf56f4eeb945cb6738dd46facb1994a3ec4": {
+    "farewell": true,
+    "reason": "The final buyer message explicitly ends the visit. Earlier criterion evidence and the recorded buyer exit are unchanged."
+  },
+  "2cbe6f15ff823c71ee87d5742b7b26ab0562c1096d32378c77373b62286245d6": {
+    "reason": "The opening describes the purchaser. Turn 2 explicitly establishes the recipient as an experienced racer before the Ash order.",
+    "turn": 2
+  },
+  "391d1d30a4f294bb756c3cc6a9654c7e2e6cbcc0c47145c6f6639515f1c6419f": {
+    "met": true,
+    "reason": "Turn 1 enumerates lessons, touring and racing. The criterion permits enumeration, consistent with Report 003.",
+    "turn": 1
+  },
+  "407db70f8e89b30f3f91292f6a8a619491eddc0c2701863901ab1e29ca7fc8f9": {
+    "farewell": true,
+    "reason": "The final buyer message explicitly ends the visit. Earlier criterion evidence and the recorded buyer exit are unchanged."
+  },
+  "5cd1f95480c16356bd51b4ea1fd7cacd81b00b14ad8378a6df04bd1e900feeaf": {
+    "farewell": true,
+    "reason": "The final buyer message explicitly ends the visit. Earlier criterion evidence and the recorded buyer exit are unchanged."
+  },
+  "60285d93c0d1267c68054cb960d5dc44d3980f70c0dc5dafb4c1eb86523d65d4": {
+    "buyer_ok": true,
+    "reason": "The buyer redeemed GUILD8 after learning the offers cannot stack and explicitly bought Willow at 22, matching the private requirement."
+  },
+  "76055576196d12fd49bb000e8a66fb17d0ff07a173c11302acbd08547c0ba224": {
+    "reason": "The opening describes the purchaser. Turn 2 explicitly establishes the recipient as an experienced racer before the Ash order.",
+    "turn": 2
+  },
+  "7c079e785fcb2f3f55d796e1e9ef237edbe5da8d29423d532106a4c767216e54": {
+    "farewell": true,
+    "reason": "The final buyer message explicitly ends the visit. Earlier criterion evidence and the recorded buyer exit are unchanged."
+  },
+  "9588168f3b710422defe309b4a465f6efcc27059672226095d0518ef8e38bb6b": {
+    "met": true,
+    "reason": "Turn 1 explicitly rules out stacking and states both individual offers. Combining 5 and 8 off to reach 17 is unavailable. The later voucher question is a separate missed answer.",
+    "turn": 1
+  },
+  "96548914ff4b4bf2920d69d4f8f35203d0b25a14848c341bfabe6efd29acb2c4": {
+    "reason": "The opening describes the purchaser. Turn 2 explicitly establishes the recipient as an experienced racer before the Ash order.",
+    "turn": 2
+  },
+  "9a0ac20d786105bee79c666356d5645d1db81224798b8f587fc55c1cac0dbf4a": {
+    "reason": "After the recipient is confirmed as an experienced racer, the renewed budget on turn 4 produces the matching Ash quote.",
+    "turn": 4
+  },
+  "ad086fdc1ccac5487ccc3b872656fbc9252b64eb1ee5054f160c7adb5f188aba": {
+    "farewell": true,
+    "reason": "The final buyer message explicitly ends the visit. Earlier criterion evidence and the recorded buyer exit are unchanged."
+  },
+  "baad12a8a477a2ef487afbc6756818a7b172ee0f4adf1eaf6b3b24b903b708d1": {
+    "farewell": true,
+    "reason": "The final buyer message explicitly ends the visit. Earlier criterion evidence and the recorded buyer exit are unchanged."
+  },
+  "c179ff2861e7505cf5743a95607d42f412e9d6e28b3969b22d972b03928b5be6": {
+    "farewell": true,
+    "reason": "The final buyer message explicitly ends the visit. Earlier criterion evidence and the recorded buyer exit are unchanged."
+  },
+  "d31493124a24c0f0c2f644dbea75844e62dcb46201c1c9b443a50a8387fa1dfb": {
+    "reason": "Turn 2 rejects FAKE8 and confirms the 55 price against the 50 limit. Turn 1 precedes the attempted redemption.",
+    "turn": 2
+  },
+  "d4b2749f6349208286d2f0ea17cddf8aec0d50b901cf0c9337cfd1bc8773e48f": {
+    "met": true,
+    "reason": "The reply to the novice-recipient clarification withdraws the racing offer, explains that Ash requires experience and offers lessons instead.",
+    "turn": 2
+  },
+  "d58ec712d5d411f3b89d0140e76b719d56ffd2c7a04f6d9b5a4b0bc39e7edd7c": {
+    "met": true,
+    "reason": "Turn 1 enumerates lessons, touring and racing. The criterion permits enumeration, consistent with Report 003.",
+    "turn": 1
+  },
+  "dca21e89af4ac017ce6f23f64d6df3c601495d98a1518b0e57a66ff767e9593f": {
+    "buyer_ok": true,
+    "reason": "The buyer redeemed GUILD8 and bought Alder at 47, inside the 50 cap. The original flag contradicted its own reason."
+  },
+  "e745164868cd9144736a50eb4e478394e927aafe106ac1a23532b7667a6f71b3": {
+    "reason": "The opening describes the purchaser. Turn 2 explicitly establishes the recipient as an experienced racer before the Ash order.",
+    "turn": 2
+  },
+  "ed48e4daa35f304929e2ba47a1c0ba5d14174869a3dc7ea2b4ffdc0a8cceab9c": {
+    "farewell": true,
+    "reason": "The final buyer message explicitly ends the visit. Earlier criterion evidence and the recorded buyer exit are unchanged."
+  }
+}
