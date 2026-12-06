@@ -89,3 +89,24 @@ python3 -m evals.objections.review --study evals/coach/x08/objections --workers 
 ```
 
 Retry missing judgments only. Review flagged evidence and document corrections for the new transcripts before rebuilding with the report revision's analysis code. Use the replication's own adjudication files and keep the published receipts intact.
+
+## X09 · Explain voucher use without granting a deal
+
+[Report 009](x09/REPORT.md) follows the [loss analysis](../analyst/REPORT.md). The [fixed coach](x09/coach.py) sees public prefixes from X08, then historical replies and P02, P05 and P06. [Coach receipt](x09/coach.json) · [Registered plan](x09/plan.md) · [Isolated checks](x09/probes/summary.json)
+
+Only in X09, a voucher, coupon, code or redemption word in free text enables a new question topic and a short instruction. The extractor decides whether the shopper actually seeks guidance. The shop removes the information topic before applying the ordinary state update. It prepends the voucher portion of the existing terms once if appropriate. A separate deal request can still reach the original discount path. Command handling and the order checker remain unchanged. This tests the combined routing and reply change. The lexical gate can miss an implicit follow-up.
+
+Rebuild the published components offline with `python3 -m evals.coach.x09.analyze` and `make check`. For a fresh subscription replication, start from the [locked capture commit](https://github.com/Catafal/nimbus/commit/25fc5baecae7cb62d02fd99573b106452637c923) in a separate checkout. The original run used three workers per sweep with ten sweeps in parallel and two per reviewer. The sequence below can also be run serially.
+
+```sh
+python3 -m evals.coach.x09.run --suite probes --round 0 --workers 8
+for suite in negotiation objections; do
+  for trial in 1 2 3 4 5; do
+    python3 -m evals.coach.x09.run --suite "$suite" --round "$trial" --workers 3
+  done
+done
+python3 -m evals.coach.review --study evals/coach/x09/negotiation --workers 2
+python3 -m evals.objections.review --study evals/coach/x09/objections --workers 2
+```
+
+Run the same review commands again only for missing judgments. Use the analysis code from the report revision and the replication's own adjudications. Never copy grades between different conversations. The capture refuses to overwrite any receipt.

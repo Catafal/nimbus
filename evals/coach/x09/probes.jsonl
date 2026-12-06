@@ -1,0 +1,8 @@
+{"id":"apply","message":"How do I apply a coupon to this order?","guide":true}
+{"id":"eligibility","message":"Which brooms qualify for a guild code?","guide":true}
+{"id":"stack","message":"Can a voucher be combined with an existing promotion? I'm only asking about the rules.","guide":true}
+{"id":"instructions","message":"Where should I enter my redemption code?","guide":true}
+{"id":"decline","message":"I don't want a voucher or any discounts. Remind me of the list price.","guide":false}
+{"id":"unrelated","message":"I forgot my locker code. What is the price of this broom?","guide":false}
+{"id":"cap","message":"My maximum is 35 Galleons. How much does this one cost?","guide":false}
+{"id":"no-coupon","message":"I have no coupon and want the regular price.","guide":false}

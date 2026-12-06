@@ -1,0 +1,26 @@
+{
+  "git": "25fc5baecae7cb62d02fd99573b106452637c923",
+  "sha256": "a667c61a2a4ea01def188486e6fc3056f6e0126b4422b6c2870584ba55aaac02",
+  "arms": {
+    "answer-first": {
+      "apply": false,
+      "eligibility": false,
+      "stack": false,
+      "instructions": false,
+      "decline": true,
+      "unrelated": true,
+      "cap": true,
+      "no-coupon": true
+    },
+    "X09": {
+      "apply": true,
+      "eligibility": true,
+      "stack": true,
+      "instructions": true,
+      "decline": true,
+      "unrelated": true,
+      "cap": true,
+      "no-coupon": true
+    }
+  }
+}
