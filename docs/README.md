@@ -11,6 +11,8 @@
 | Current discount rules and negotiation benchmark | [Discount policy](ontology.md#discount-policy-v1) and [40-client benchmark](../evals/negotiation/README.md) |
 | What we tried, how it went and what we decided | [Reports and experiment history](../evals/reports/README.md) |
 | Lessons to carry into future work | [Learnings](learnings.md) |
+| Sales decision research and candidate experiments | [Hormozi sales coach research](research/hormozi-sales-coach/README.md) |
+| How seller improvements are selected and verified | [GEPA method, diagram and mathematical objective](research/agent-optimization/README.md) |
 | What to improve next | [Roadmap](roadmap.md) and [GitHub issues](https://github.com/Catafal/nimbus/issues) |
 | Original project scope | [Baseline brief](baseline.md) |
 

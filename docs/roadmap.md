@@ -2,10 +2,25 @@
 
 The current seller answers handbook questions before quoting. [`baseline-v1`](https://github.com/Catafal/nimbus/tree/baseline-v1) preserves the original catalogue-only clerk. The [report index](../evals/reports/README.md) records measured work and decisions. Track future work in [GitHub issues](https://github.com/Catafal/nimbus/issues).
 
+## Adopted direction · 6 December 2026
+
+Use GEPA to improve the seller, starting with a fixed offline sales coach. The current reference is the answer-first seller under the discount policy, which earned 22.18 net Galleons per scheduled visit. The coach and search loop are planned work. [Method, diagram and promotion criteria](research/agent-optimization/README.md) · [Report 003](../evals/negotiation/reports/003-discount-base.md)
+
+| Stage | Work | Evidence to advance |
+| --- | --- | --- |
+| 1 · Fixed coach | Pin the coach and research inputs. Reserve unseen cases before tuning. Start with X01, distinguishing a deal request from a spending cap. | One reviewable seller change, a counterexample, a registered comparison and reproducible results against the concurrent incumbent. |
+| 2 · Isolate what helped | Compare coaching from conversations alone with coaching that also uses sales research. Keep the model and proposal budget equal. | Report paired gains, losses and uncertainty. Retain lessons supported by evidence. |
+| 3 · Evolutionary search | Generate bounded seller variants, retain complementary specialists and retest combined candidates. | Compare the search with single-candidate coaching under the same budget. Keep the candidate history and cost. |
+| 4 · Promotion | Check the locked finalist on fresh buyers. Repeat this check for each proposed release. | Require a defensible net gain, preserved informed exits and compliant transactions. Keep the incumbent on inconclusive results. |
+
+**Deferred · Recursive self-improvement (RSI).** Revisit changes to the coach itself after repeated studies show that the fixed coach can improve the seller on unseen clients. Any future coach comparison should measure validated seller gain per unit of evaluation budget against the fixed coach. Pricing authority, grading and release decisions stay independent of search.
+
 ## Seller experiments
 
 The answer-first seller merged in PR #8 after it completed five matched rounds. Keep the direct answers for the next iteration. Earned value rose from 16.33 to 24.53 Galleons per visit. [Report 002](../evals/clients/reports/002-question-first.md) · [Issue #6](https://github.com/Catafal/nimbus/issues/6) · [PR #8](https://github.com/Catafal/nimbus/pull/8)
 
-The next seller hypothesis is to ask who will ride a gift broom and verify that person's experience before quoting. A 90-Galleon Ash booking lacked that evidence in round 010. Use the same scorecard and retain the original buyer and grading rules so the next comparison can isolate the seller change.
+Test gift-recipient qualification separately as X02. Ask who will ride a gift broom and verify that person's experience before quoting. A 90-Galleon Ash booking lacked that evidence in round 010. Use the same scorecard and retain the original buyer and grading rules so the next comparison can isolate the seller change.
+
+The [sales coach research](research/hormozi-sales-coach/experiments.md) ranks an indirect deal-request clarification first among its proposed experiments and documents the evidence for prioritizing gift qualification when fit is the objective.
 
 Use the [frozen 40-client benchmark](../evals/negotiation/README.md) to compare new seller changes. Keep later unseen shoppers in a separate version so they can measure generalization.
