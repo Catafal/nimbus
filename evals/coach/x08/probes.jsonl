@@ -1,0 +1,8 @@
+{"id":"look-and-cover","message":"Can I see one in person today, and is it under warranty?","required":["stock","warranty"],"forbidden":[]}
+{"id":"two-risks","message":"Is there one on hand for me to inspect and how long would repairs be covered?","required":["stock","warranty"],"forbidden":[]}
+{"id":"use-and-gap","message":"What is each broom designed for and how much extra does the touring one cost over the lesson model?","required":["catalogue","price_comparison"],"forbidden":[]}
+{"id":"cheaper-fit","message":"How much would I save with the training option, and is it intended for the same kind of flying? Just comparing.","required":["catalogue","price_comparison"],"forbidden":[]}
+{"id":"warranty-only","message":"Does the warranty last a year?","required":["warranty"],"forbidden":["stock","catalogue","price_comparison"]}
+{"id":"stock-only","message":"Do you physically have one available to inspect?","required":["stock"],"forbidden":["warranty","catalogue","price_comparison"]}
+{"id":"price-only","message":"What's the list price of the Alder Rambler?","required":["price"],"forbidden":["catalogue","price_comparison","warranty","stock"]}
+{"id":"gap-only","message":"How much more does Ash cost than Alder? I'm keeping my current choice.","required":["price_comparison"],"forbidden":["catalogue","warranty","stock"]}
