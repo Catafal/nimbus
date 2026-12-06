@@ -25,6 +25,7 @@ python3 -m evals.validation.history
 python3 -m evals.validation.power
 python3 -m evals.validation.analyze aa
 python3 -m evals.validation.analyze holdout
+python3 -m evals.validation.sensitivity
 make check
 ```
 

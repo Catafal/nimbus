@@ -2,6 +2,7 @@
 
 | What you’re looking for | Where it lives |
 | --- | --- |
+| Reproduce paired calibration and unseen-buyer validation | [V01 methods](../evals/validation/README.md) · [Results](../evals/validation/REPORT.md) |
 | Diagnose missed sales and compare potential recoveries | [Offline sales analyst](../evals/analyst/README.md) · [Findings](../evals/analyst/REPORT.md) |
 | Run the shop or the offline tests | [Root README](../README.md) |
 | Shipped changes | [Changelog](../CHANGELOG.md) with PRs and report links |

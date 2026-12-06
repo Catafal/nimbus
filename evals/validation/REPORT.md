@@ -58,6 +58,8 @@ Five openings gained value and one lost value. Fourteen tied. In [old lanyard](h
 
 ## 3 · How sensitive is that conclusion?
 
+[Reconstructed intervals and booking breakdown](sensitivity.json) · [Reproduction code](sensitivity.py)
+
 The [paired bootstrap](../coach/analyze.py) resampled 20 opening pairs 10,000 times with seed 101. Each cluster retains both sellers, both private preferences and all five repeats. Removing one opening at a time left gains from 3.353 to 4.837 G/visit. These are synthetic shoppers. The interval is conditional on the chosen mix, model and grades.
 
 | Grading stage | Control G | X09 G | G/visit change | Paired 95% interval |

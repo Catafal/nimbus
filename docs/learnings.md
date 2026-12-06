@@ -1,5 +1,10 @@
 # Nimbus learnings
 
+## 2026-12-07
+
+- **Count only independent branches as new trajectories.** Of 200 matched holdout visits, 78 never activated the voucher path. Keep them as ties in scheduled value. The 872 G gain included 402 G on orders booked by both arms. [V01](../evals/validation/REPORT.md)
+- **Test the words that activate a rule.** A guild benefit described without the familiar voucher terms never reached X09. X10 handled six new positive phrasings and six negatives. These probes measure routing only. [Pilot](../evals/coach/x10/REPORT.md)
+
 ## 2026-12-06
 
 - **Trace where the change could act.** X09 earned 185 G more across six voucher-opening profiles in objections and 325 G less elsewhere. The new topic never fired in the latter group. Track exposure alongside full-cohort results and preserve original grades because adjudication changed the overall direction. [Report 009](../evals/coach/x09/REPORT.md)

@@ -1,0 +1,43 @@
+{
+  "contrasts": {
+    "original_value": {
+      "delta": 3.67,
+      "interval95": [
+        0.45499999999999996,
+        7.35
+      ]
+    },
+    "machine_value": {
+      "delta": 3.9050000000000002,
+      "interval95": [
+        0.51,
+        7.765000000000001
+      ]
+    },
+    "value": {
+      "delta": 4.36,
+      "interval95": [
+        0.91,
+        8.395
+      ]
+    }
+  },
+  "bookings": {
+    "both": 80,
+    "neither": 107,
+    "candidate": 12,
+    "control": 1
+  },
+  "delta_g": {
+    "both": 402,
+    "neither": 0,
+    "candidate": 517,
+    "control": -47
+  },
+  "split_turn": {
+    "None": 78,
+    "2": 19,
+    "1": 100,
+    "3": 3
+  }
+}

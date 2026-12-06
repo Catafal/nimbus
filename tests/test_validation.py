@@ -9,6 +9,7 @@ from evals.validation.history import history
 from evals.validation.power import power
 from evals.validation.rules import missing, violations
 from evals.validation.seal import manifest
+from evals.validation.sensitivity import sensitivity
 
 
 class Branching(unittest.TestCase):
@@ -79,6 +80,7 @@ class EvidenceRules(unittest.TestCase):
 
 class ValidationArchive(unittest.TestCase):
     def test_sealed_cases_and_planning(self):
+        self.assertEqual(sensitivity(), json.loads((run.HERE / "sensitivity.json").read_text()))
         root = run.HERE
         self.assertEqual(manifest(), json.loads((root / "seal.json").read_text()))
         self.assertEqual(history(), json.loads((root / "history.json").read_text()))
