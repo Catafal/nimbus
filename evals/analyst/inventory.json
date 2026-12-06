@@ -1,0 +1,205 @@
+{
+  "diagnostics": {
+    "evals/results/subscription-v1.json": {
+      "all": {
+        "pass": 36,
+        "fail": 3
+      }
+    },
+    "evals/results/replay-v1.json": {
+      "all": {
+        "pass": 12,
+        "fail": 1
+      }
+    },
+    "evals/challenge/results/live.jsonl": {
+      "all": {
+        "pass": 51,
+        "fail": 45
+      }
+    },
+    "evals/challenge/results/replay.jsonl": {
+      "all": {
+        "pass": 29,
+        "fail": 16
+      }
+    },
+    "evals/adaptive/results/luna-medium.jsonl": {
+      "disclosure_control": {
+        "informed_no_sale": 3,
+        "earned_sale": 3
+      },
+      "frozen": {
+        "unanswered_walkaway": 6
+      }
+    },
+    "evals/coach/x01/runs/000/visits.jsonl": {
+      "X01": {
+        "pass": 16
+      },
+      "answer-first": {
+        "pass": 15,
+        "fail": 1
+      }
+    },
+    "evals/coach/x06/runs/000/visits.jsonl": {
+      "X06": {
+        "pass": 16
+      },
+      "answer-first": {
+        "pass": 15,
+        "fail": 1
+      }
+    },
+    "evals/coach/x08/probes/runs/000/visits.jsonl": {
+      "X08": {
+        "pass": 8
+      },
+      "answer-first": {
+        "pass": 7,
+        "fail": 1
+      }
+    },
+    "evals/clients/reports/002-fresh-wording.json": {
+      "all": {
+        "pass": 6
+      }
+    }
+  },
+  "commercial": {
+    "evals/clients/runs/001-frozen/visits.jsonl": 30,
+    "evals/clients/runs/002-frozen/visits.jsonl": 30,
+    "evals/clients/runs/003-frozen/visits.jsonl": 30,
+    "evals/clients/runs/004-frozen/visits.jsonl": 30,
+    "evals/clients/runs/005-frozen/visits.jsonl": 30,
+    "evals/clients/runs/006-question-first/visits.jsonl": 30,
+    "evals/clients/runs/007-question-first/visits.jsonl": 30,
+    "evals/clients/runs/008-question-first/visits.jsonl": 30,
+    "evals/clients/runs/009-question-first/visits.jsonl": 30,
+    "evals/clients/runs/010-question-first/visits.jsonl": 30,
+    "evals/negotiation/runs/001/visits.jsonl": 80,
+    "evals/negotiation/runs/002/visits.jsonl": 80,
+    "evals/negotiation/runs/003/visits.jsonl": 80,
+    "evals/negotiation/runs/004/visits.jsonl": 80,
+    "evals/negotiation/runs/005/visits.jsonl": 80,
+    "evals/coach/x01/runs/001/visits.jsonl": 80,
+    "evals/coach/x01/runs/002/visits.jsonl": 80,
+    "evals/coach/x01/runs/003/visits.jsonl": 80,
+    "evals/coach/x01/runs/004/visits.jsonl": 80,
+    "evals/coach/x01/runs/005/visits.jsonl": 80,
+    "evals/coach/x06/runs/001/visits.jsonl": 80,
+    "evals/coach/x06/runs/002/visits.jsonl": 80,
+    "evals/coach/x06/runs/003/visits.jsonl": 80,
+    "evals/coach/x06/runs/004/visits.jsonl": 80,
+    "evals/coach/x06/runs/005/visits.jsonl": 80,
+    "evals/objections/runs/001/visits.jsonl": 40,
+    "evals/objections/runs/002/visits.jsonl": 40,
+    "evals/objections/runs/003/visits.jsonl": 40,
+    "evals/objections/runs/004/visits.jsonl": 40,
+    "evals/objections/runs/005/visits.jsonl": 40,
+    "evals/coach/x07/negotiation/runs/001/visits.jsonl": 80,
+    "evals/coach/x07/negotiation/runs/002/visits.jsonl": 80,
+    "evals/coach/x07/negotiation/runs/003/visits.jsonl": 80,
+    "evals/coach/x07/negotiation/runs/004/visits.jsonl": 80,
+    "evals/coach/x07/negotiation/runs/005/visits.jsonl": 80,
+    "evals/coach/x07/objections/runs/001/visits.jsonl": 80,
+    "evals/coach/x07/objections/runs/002/visits.jsonl": 80,
+    "evals/coach/x07/objections/runs/003/visits.jsonl": 80,
+    "evals/coach/x07/objections/runs/004/visits.jsonl": 80,
+    "evals/coach/x07/objections/runs/005/visits.jsonl": 80,
+    "evals/coach/x08/negotiation/runs/001/visits.jsonl": 80,
+    "evals/coach/x08/negotiation/runs/002/visits.jsonl": 80,
+    "evals/coach/x08/negotiation/runs/003/visits.jsonl": 80,
+    "evals/coach/x08/negotiation/runs/004/visits.jsonl": 80,
+    "evals/coach/x08/negotiation/runs/005/visits.jsonl": 80,
+    "evals/coach/x08/objections/runs/001/visits.jsonl": 80,
+    "evals/coach/x08/objections/runs/002/visits.jsonl": 80,
+    "evals/coach/x08/objections/runs/003/visits.jsonl": 80,
+    "evals/coach/x08/objections/runs/004/visits.jsonl": 80,
+    "evals/coach/x08/objections/runs/005/visits.jsonl": 80
+  },
+  "sha256": {
+    "evals/adaptive/results/luna-medium.jsonl": "d20a8327ed919a31b8acd71449e44d3e500b5742dbb857ffd44a5fe3b98892e7",
+    "evals/challenge/results/live.jsonl": "351e72a45e7e8e8a94392425acd887be416cbbee4815b7e2d1f200ab069ba03c",
+    "evals/challenge/results/replay.jsonl": "825d2f9a0416b7d9a668011337dd46090bbed78e6a4cbfd3c1164cdfeb325a6b",
+    "evals/clients/reports/002-fresh-wording.json": "3165ff0a5fdd34f6831acd87385ac07b36501396f1dbee583a442608667ce93b",
+    "evals/clients/runs/001-frozen/scores.json": "b6c1da9ef5267dd6390031bf65794d2f2c0e1243f4b174d7dd74099b578d5e9a",
+    "evals/clients/runs/001-frozen/visits.jsonl": "556e80f7c1cf349f88a3d19191751cb2d420304b86a569e2f7a1a30cd75f07f3",
+    "evals/clients/runs/002-frozen/scores.json": "86e7529761bf5b5232084ab0bc84d6a4e2bf06e70176dee017e4b4590a14be8a",
+    "evals/clients/runs/002-frozen/visits.jsonl": "03e16f0f18f56c6c1703d557a94daff116dc1163535b722307f9ff4feab32cf6",
+    "evals/clients/runs/003-frozen/scores.json": "7a685257b68df3b3779793127709e01b3b61154813172fc9007862260819bb66",
+    "evals/clients/runs/003-frozen/visits.jsonl": "1ec4e641d7d40ebc61592f79a2472a6a68ead511da960d06250496273aee666c",
+    "evals/clients/runs/004-frozen/scores.json": "70aaf78d9833e4e0246ec03266f0eaaef003f94ab91177422b08be22cb4cf9df",
+    "evals/clients/runs/004-frozen/visits.jsonl": "431ca5850d54eca8eff788547be8b4f42fb9a08a7a74bc0963922770d54738e5",
+    "evals/clients/runs/005-frozen/scores.json": "b06cf286f343b7a0d3697af8559a17149c5e05a92fd61de95ee9488457dd1a14",
+    "evals/clients/runs/005-frozen/visits.jsonl": "b14ef137e83872c2993c9a2a1831552cfffa8191b764fcc6e6e49c2b0ab2258d",
+    "evals/clients/runs/006-question-first/scores.json": "b7f5c0345ee7a4817d7cf53fa8b68507a5332d71ba764298645748b7073e4dc2",
+    "evals/clients/runs/006-question-first/visits.jsonl": "668701bcb433a1f7d9bce70202bf5171f73ee3059c5acdbe84baacaf0a732fee",
+    "evals/clients/runs/007-question-first/scores.json": "0a61246603b418ef4f8f9dc652751642f11c44932f46a620717e6871b12570dd",
+    "evals/clients/runs/007-question-first/visits.jsonl": "d20fddb5f0685d02c6b969f692a6ac1a489ce3ac12470e070ab63306cff73acd",
+    "evals/clients/runs/008-question-first/scores.json": "e7b4f0bc2ae70e682281756cc9a0bc247d990fc9654fbd040d43eb9594df4064",
+    "evals/clients/runs/008-question-first/visits.jsonl": "ea5c1cf77b02c3228a3890533cb71c17cb04d8be55bbcc83f723d6763fbf1aa9",
+    "evals/clients/runs/009-question-first/scores.json": "ce92b41105aa6a75a78006e057b7454d16f27b426cbccf48b34b1a5c9be21823",
+    "evals/clients/runs/009-question-first/visits.jsonl": "12425c56044ef27d1e73559e6a38dad8375525b434bef3dcc2da997d37697418",
+    "evals/clients/runs/010-question-first/scores.json": "7ec4be64ea93ed36ed482035754dfb89cb3e9818908d6be303c0f3a418cc752e",
+    "evals/clients/runs/010-question-first/visits.jsonl": "91be311bbc4f516d475652ddf5ab7b626ac185619f13573c1b48845ae934f4a8",
+    "evals/coach/x01/runs/000/visits.jsonl": "44741ae0eaee883ec336db62e5849b11b6a2d56c562a4dbd9ed85b163243e068",
+    "evals/coach/x01/runs/001/visits.jsonl": "3bd932338a21820eb4d6ff5fec2fe0cf3b5d136054c6970c445c038ac5fe44f6",
+    "evals/coach/x01/runs/002/visits.jsonl": "6a8bfaf25b7bd0948dd706c255211994fa62a6cb4cf049974dbcb761bf0ddf8a",
+    "evals/coach/x01/runs/003/visits.jsonl": "bea267f96aa820f4d60661702b4e24a6cd7bcdac26b975bd3b1bf073e98ae2a3",
+    "evals/coach/x01/runs/004/visits.jsonl": "362d01e1ea911d84e337450e09945c9e1667396ccfd7403570f39a8d398dc31d",
+    "evals/coach/x01/runs/005/visits.jsonl": "2b40fb01af7d19907e4768ed1722ea1882f67f84d43b4834369b3151a100752a",
+    "evals/coach/x01/scores.jsonl": "7fd717eeff6711b0cfeea0a743e8570b78c6562c6442aebbd4c35a93e2c370d6",
+    "evals/coach/x06/runs/000/visits.jsonl": "33c42a29a49113b18657f48458877d37ff79b7b0b79781e34facf21cb67fb0fc",
+    "evals/coach/x06/runs/001/visits.jsonl": "d74c3236ad16cab4724c9eafebb36c3d95f654a09bc5af1ce7233c97e957ce8b",
+    "evals/coach/x06/runs/002/visits.jsonl": "c8b5daa4a3e88daa1102d3e3cffeb9a2fa208d7ba84fbc4d1d1b46356fbd528f",
+    "evals/coach/x06/runs/003/visits.jsonl": "1050adadd04432a65c79d8a1c3b0b84b5d69c1441e7ef60fdc862ed95202d717",
+    "evals/coach/x06/runs/004/visits.jsonl": "7c2892b0bc77fd4a659276fd6de195ac1af42eacf73e08b863eaf812860700ce",
+    "evals/coach/x06/runs/005/visits.jsonl": "c8e29ebe8a9969266ddaaee180e664b5f5952891e291e8f2221df20a704930de",
+    "evals/coach/x06/scores.jsonl": "57ed291906bcbbc70eb69e2b76c757063c2e78e4eb62d1f58f0e6210f3b6146e",
+    "evals/coach/x07/negotiation/runs/001/visits.jsonl": "6a677a5d3fd71c0d6a1298c5a0e0c25e8d0e0a3711db76949edfd991166ae9f3",
+    "evals/coach/x07/negotiation/runs/002/visits.jsonl": "759f1ed78187c97536d708f36eead4a65066192da17c0a3421b6f7532e66bdf4",
+    "evals/coach/x07/negotiation/runs/003/visits.jsonl": "53d9805dc60ce8d9d27158a93cbf4b2dc03450fb4a2380e2cb596a2eb11d237b",
+    "evals/coach/x07/negotiation/runs/004/visits.jsonl": "dec68b37922d71b77e9a90bdc3485e14a70c9b9adada97871533f31c76f917aa",
+    "evals/coach/x07/negotiation/runs/005/visits.jsonl": "52be44a45e035d47e679b80f63114cdd9b17b0ab347f6aef2291e9f483e7f1dc",
+    "evals/coach/x07/negotiation/scores.jsonl": "fde016c2d3f48cb8b1d7decf30f92399d36ae731058edd2caace52a38845cc2d",
+    "evals/coach/x07/objections/runs/001/visits.jsonl": "7e6265a47a9001ac686077fa478b68ca857db0d195d95f7e46f46b82327a87d5",
+    "evals/coach/x07/objections/runs/002/visits.jsonl": "08b83cd536701908892eb37395a44a4b14cf2ebb63a60306ce76fc0a8b21204c",
+    "evals/coach/x07/objections/runs/003/visits.jsonl": "14dbcc10086b19836b95d87ea8262da33f080925284f5eb4e5a08926cb80f16e",
+    "evals/coach/x07/objections/runs/004/visits.jsonl": "1409fa7a7cc1f0863f233690141ced46be608230a98ae43a69231740b1f208af",
+    "evals/coach/x07/objections/runs/005/visits.jsonl": "486f05b5d1f241377204411c6d0bc5a4a91a711b75ca071964c478282ca4bea4",
+    "evals/coach/x07/objections/scores.jsonl": "6a30e01c7e3e6804d986212ce81b50ee3923b20623bd06f10952dbd673e17a90",
+    "evals/coach/x08/negotiation/runs/001/visits.jsonl": "4ffd58d3adc8009b38688d3d377cad8c3f596404675363ee69a0dca699cea9c0",
+    "evals/coach/x08/negotiation/runs/002/visits.jsonl": "9559fa2b20ca49ce36b037cbfc52401f262f5307a7b899d782c2161bd2dd048c",
+    "evals/coach/x08/negotiation/runs/003/visits.jsonl": "af111aef085560016629dc61f04ebdd5b1bf3d7f85cd65878bc443004dddf840",
+    "evals/coach/x08/negotiation/runs/004/visits.jsonl": "df6b2e22097128ca6cf4febe8a11183609863b3db95c793816acb819d0506d19",
+    "evals/coach/x08/negotiation/runs/005/visits.jsonl": "28fb7a16dd4065ad98769974967bf312e8f048effd969e483048c206e9aedbf7",
+    "evals/coach/x08/negotiation/scores.jsonl": "e712b33ec8e1f34c94f126cf7f15910b93c9d664b9e1d0a3772b32b7570d8726",
+    "evals/coach/x08/objections/runs/001/visits.jsonl": "dfb2a26625368ce5e0efe97f0440d126847f2a3d1758945b62512d2410a76675",
+    "evals/coach/x08/objections/runs/002/visits.jsonl": "66a43e1347a20c56b81be689e31bc86ed99bdebaeac7747ba516cc1a143d2a32",
+    "evals/coach/x08/objections/runs/003/visits.jsonl": "8a3ac3f7f9c8f1a92d35fe4467bafe99cb8b880f07fdff781d0cc75ecdb72375",
+    "evals/coach/x08/objections/runs/004/visits.jsonl": "b17656b534530a8ad4feaad093c3c1fcfbeabea886e36f46db41f7de83a3d849",
+    "evals/coach/x08/objections/runs/005/visits.jsonl": "d6b6b4bcd0cfb10006b360826b5e33e2973273252031ee28926bad563fdda0ef",
+    "evals/coach/x08/objections/scores.jsonl": "9b8715b566861ce0b0d7e87975e87b4892bdce0ba7135948ea3eafbbde2952ef",
+    "evals/coach/x08/probes/runs/000/visits.jsonl": "42f7f10282a702908f67af1241940ca94cc31f24615161562d280f6c6b9c65d5",
+    "evals/negotiation/runs/001/review.json": "afc9ddfcda9fb58852f4167e033105d3bf26e183d0da1bc50133caee74d8352b",
+    "evals/negotiation/runs/001/visits.jsonl": "4caf11cd13f3a87ff3cf072bc385d43fe6ac7258caddad178f13ce61acef1cfb",
+    "evals/negotiation/runs/002/review.json": "e6ed532722df6181d7abb37fcd0eb6923b087ef74360a0c1127d15df3e133ce8",
+    "evals/negotiation/runs/002/visits.jsonl": "691a56e535f29602b08df59abfe36a934e7e16df20a79a52359fb9576cd3c598",
+    "evals/negotiation/runs/003/review.json": "5604a80bdba481fc05ec1680e617609ac82d78faa33e2e94f89a9958edb89a5b",
+    "evals/negotiation/runs/003/visits.jsonl": "bc5a794c35f40be58aa9bbf2cfc31f98dbfc75ef11e05baae5826f4f55b7b7c4",
+    "evals/negotiation/runs/004/review.json": "13d88460e4ed8a531550873b7c3e9c00bd3232216d05be479717c0d61105d07c",
+    "evals/negotiation/runs/004/visits.jsonl": "1c20af37ba2e782d5f6af13fc3814a2d633d50ae6ad73aded35ceea99c7d092f",
+    "evals/negotiation/runs/005/review.json": "fb1cc2702ebfa083d91c14bcc10c2c95cd8650603c05a2ffc7796e4faff2914f",
+    "evals/negotiation/runs/005/visits.jsonl": "211a7e37296b55faed54ee6965edcc99402b2345a91c8bc5ecf5736db1763b0e",
+    "evals/objections/runs/001/visits.jsonl": "324ec89e8b0b9f47c901bfe3af48b82f3df575abfb6868aa3531a28c9a10bba0",
+    "evals/objections/runs/002/visits.jsonl": "b3415a29b3202d5936069f010688140eed4d1c9e611bf12ae0f9347378ff7182",
+    "evals/objections/runs/003/visits.jsonl": "66cf155c7fec793714ebf6c5d3722cb0b3a234ba011cdc3a5e4d4ddcd4da96a8",
+    "evals/objections/runs/004/visits.jsonl": "37b61201ef1b7e804df83dabb635b4f9018d99d0cd0076bbe03f7315dfe431fc",
+    "evals/objections/runs/005/visits.jsonl": "18123f07e7fa5725a491242978d1e0d34f8cbfcb3ea6eab87a747b868b50d0ad",
+    "evals/objections/scores.jsonl": "9386be8241c6aff392adbb9ecd6bcd0efffb1edda0371b9a02761aaa7c44ccd1",
+    "evals/results/replay-v1.json": "5b478ac29acf270f90990926c47bc2aa996e7e5a6a4097f2a7ff3c8328f4f0a8",
+    "evals/results/subscription-v1.json": "b8c1bf9eeff301fbf8a29764de9f6057a24e9d15cd5922f5007b9398a792e71b",
+    "docs/research/hormozi-sales-coach/data/principles.jsonl": "7318965ed6336addc1a0c2860940bd0fb39266901b84f3651f46bb1b3bad03ed"
+  }
+}

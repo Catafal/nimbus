@@ -30,3 +30,5 @@ Use both the [frozen 40-client benchmark](../evals/negotiation/README.md) and th
 [X07](../evals/coach/x07/REPORT.md) tested structured memory on both cohorts. Keep answer-first. Before adding live coaching, isolate whether answering every part of a comparison or an inspection question helps. Preserve both frozen suites and report original and adjudicated outcomes.
 
 [X08](../evals/coach/x08/REPORT.md) improved coverage on the two targeted objections but failed promotion. Keep the candidate separate. Prioritize the existing X02 gift-qualification proposal before adding a live adviser. Test whose experience controls eligibility when purchaser and rider differ.
+
+The [offline retrospective](../evals/analyst/REPORT.md) separates that safety question from commercial upside. Comparisons lead on total earned value at stake, while voucher guidance leads on unbooked value and strict same-seller contrasts. X09 remains undecided. Before choosing, distinguish new orders from disclosure on existing bookings and account for X08’s exposed profiles.

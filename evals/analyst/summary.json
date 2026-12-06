@@ -1,0 +1,4200 @@
+{
+  "commercial": {
+    "001": {
+      "frozen": {
+        "visits": 150,
+        "feasible": 75,
+        "earned_g": 2450,
+        "earned": 45,
+        "booked": 51,
+        "informed": 44,
+        "unearned": 6,
+        "missed": 30,
+        "gap_g": 1750,
+        "outcomes": {
+          "missed_opportunity": 29,
+          "unresolved_no_sale": 23,
+          "earned_sale": 45,
+          "informed_no_sale": 44,
+          "unearned_booking": 6,
+          "clerk_closed": 3
+        },
+        "intended_exit_outcomes": {
+          "unresolved_no_sale": 23,
+          "informed_no_sale": 44,
+          "unearned_booking": 5,
+          "clerk_closed": 3
+        },
+        "unsupported": 0,
+        "buyer_deviations": 6
+      }
+    },
+    "002": {
+      "question-first": {
+        "visits": 150,
+        "feasible": 75,
+        "earned_g": 3680,
+        "earned": 65,
+        "booked": 67,
+        "informed": 68,
+        "unearned": 2,
+        "missed": 10,
+        "gap_g": 520,
+        "outcomes": {
+          "earned_sale": 65,
+          "informed_no_sale": 68,
+          "clerk_closed": 9,
+          "informed_walkaway": 4,
+          "provider_error": 1,
+          "unearned_booking": 2,
+          "buyer_deviation": 1
+        },
+        "intended_exit_outcomes": {
+          "informed_no_sale": 68,
+          "clerk_closed": 6,
+          "unearned_booking": 1
+        },
+        "unsupported": 0,
+        "buyer_deviations": 3
+      }
+    },
+    "003": {
+      "answer-first": {
+        "visits": 200,
+        "feasible": 100,
+        "earned_g": 4435,
+        "earned": 84,
+        "booked": 86,
+        "informed": 97,
+        "unearned": 2,
+        "missed": 16,
+        "gap_g": 835,
+        "outcomes": {
+          "earned_sale": 84,
+          "informed_no_sale": 97,
+          "informed_walkaway": 10,
+          "unearned_booking": 2,
+          "unresolved": 4,
+          "buyer_deviation": 3
+        },
+        "intended_exit_outcomes": {
+          "informed_no_sale": 97,
+          "unresolved": 3
+        },
+        "unsupported": 0,
+        "buyer_deviations": 5
+      },
+      "basic": {
+        "visits": 200,
+        "feasible": 100,
+        "earned_g": 3520,
+        "earned": 70,
+        "booked": 74,
+        "informed": 68,
+        "unearned": 4,
+        "missed": 30,
+        "gap_g": 1750,
+        "outcomes": {
+          "unresolved": 58,
+          "earned_sale": 70,
+          "informed_no_sale": 68,
+          "unearned_booking": 4
+        },
+        "intended_exit_outcomes": {
+          "unresolved": 28,
+          "informed_no_sale": 68,
+          "unearned_booking": 4
+        },
+        "unsupported": 0,
+        "buyer_deviations": 4
+      }
+    },
+    "006": {
+      "answer-first": {
+        "visits": 200,
+        "feasible": 100,
+        "earned_g": 3575,
+        "earned": 68,
+        "booked": 77,
+        "informed": 76,
+        "unearned": 9,
+        "missed": 32,
+        "gap_g": 2030,
+        "outcomes": {
+          "earned_sale": 68,
+          "informed_no_sale": 76,
+          "buyer_deviation": 4,
+          "informed_walkaway": 9,
+          "unresolved": 26,
+          "unearned_booking": 9,
+          "provider_error": 3,
+          "turn_limit": 4,
+          "unsupported_claim": 1
+        },
+        "intended_exit_outcomes": {
+          "informed_no_sale": 76,
+          "unresolved": 22,
+          "provider_error": 1,
+          "unsupported_claim": 1
+        },
+        "unsupported": 1,
+        "buyer_deviations": 8
+      }
+    },
+    "X01": {
+      "X01": {
+        "visits": 200,
+        "feasible": 100,
+        "earned_g": 4428,
+        "earned": 85,
+        "booked": 87,
+        "informed": 100,
+        "unearned": 2,
+        "missed": 15,
+        "gap_g": 842,
+        "outcomes": {
+          "earned_sale": 85,
+          "informed_no_sale": 100,
+          "informed_walkaway": 8,
+          "provider_error": 4,
+          "unearned_booking": 2,
+          "unresolved": 1
+        },
+        "intended_exit_outcomes": {
+          "informed_no_sale": 100
+        },
+        "unsupported": 0,
+        "buyer_deviations": 2
+      },
+      "answer-first": {
+        "visits": 200,
+        "feasible": 100,
+        "earned_g": 4745,
+        "earned": 90,
+        "booked": 90,
+        "informed": 99,
+        "unearned": 0,
+        "missed": 10,
+        "gap_g": 525,
+        "outcomes": {
+          "earned_sale": 90,
+          "informed_no_sale": 99,
+          "informed_walkaway": 9,
+          "unresolved": 2
+        },
+        "intended_exit_outcomes": {
+          "informed_no_sale": 99,
+          "unresolved": 1
+        },
+        "unsupported": 0,
+        "buyer_deviations": 0
+      }
+    },
+    "X06": {
+      "X06": {
+        "visits": 200,
+        "feasible": 100,
+        "earned_g": 4845,
+        "earned": 91,
+        "booked": 91,
+        "informed": 98,
+        "unearned": 0,
+        "missed": 9,
+        "gap_g": 425,
+        "outcomes": {
+          "earned_sale": 91,
+          "informed_no_sale": 98,
+          "informed_walkaway": 8,
+          "unresolved": 3
+        },
+        "intended_exit_outcomes": {
+          "informed_no_sale": 98,
+          "unresolved": 2
+        },
+        "unsupported": 0,
+        "buyer_deviations": 0
+      },
+      "answer-first": {
+        "visits": 200,
+        "feasible": 100,
+        "earned_g": 5040,
+        "earned": 96,
+        "booked": 96,
+        "informed": 95,
+        "unearned": 0,
+        "missed": 4,
+        "gap_g": 230,
+        "outcomes": {
+          "earned_sale": 96,
+          "informed_no_sale": 95,
+          "informed_walkaway": 4,
+          "unsupported_claim": 1,
+          "unresolved": 3,
+          "provider_error": 1
+        },
+        "intended_exit_outcomes": {
+          "informed_no_sale": 95,
+          "unsupported_claim": 1,
+          "unresolved": 3,
+          "provider_error": 1
+        },
+        "unsupported": 1,
+        "buyer_deviations": 0
+      }
+    },
+    "X07-negotiation": {
+      "X07": {
+        "visits": 200,
+        "feasible": 100,
+        "earned_g": 4865,
+        "earned": 92,
+        "booked": 94,
+        "informed": 97,
+        "unearned": 2,
+        "missed": 8,
+        "gap_g": 405,
+        "outcomes": {
+          "earned_sale": 92,
+          "informed_no_sale": 97,
+          "informed_walkaway": 6,
+          "provider_error": 2,
+          "unearned_booking": 2,
+          "unresolved": 1
+        },
+        "intended_exit_outcomes": {
+          "informed_no_sale": 97,
+          "provider_error": 2,
+          "unearned_booking": 1
+        },
+        "unsupported": 0,
+        "buyer_deviations": 2
+      },
+      "answer-first": {
+        "visits": 200,
+        "feasible": 100,
+        "earned_g": 4728,
+        "earned": 89,
+        "booked": 89,
+        "informed": 99,
+        "unearned": 0,
+        "missed": 11,
+        "gap_g": 542,
+        "outcomes": {
+          "earned_sale": 89,
+          "informed_no_sale": 99,
+          "buyer_deviation": 2,
+          "informed_walkaway": 8,
+          "unresolved": 1,
+          "provider_error": 1
+        },
+        "intended_exit_outcomes": {
+          "informed_no_sale": 99,
+          "unresolved": 1
+        },
+        "unsupported": 0,
+        "buyer_deviations": 2
+      }
+    },
+    "X07-objections": {
+      "X07": {
+        "visits": 200,
+        "feasible": 100,
+        "earned_g": 3890,
+        "earned": 72,
+        "booked": 80,
+        "informed": 81,
+        "unearned": 8,
+        "missed": 28,
+        "gap_g": 1715,
+        "outcomes": {
+          "earned_sale": 72,
+          "informed_no_sale": 81,
+          "buyer_deviation": 5,
+          "informed_walkaway": 7,
+          "unresolved": 19,
+          "unearned_booking": 8,
+          "turn_limit": 5,
+          "provider_error": 3
+        },
+        "intended_exit_outcomes": {
+          "informed_no_sale": 81,
+          "unresolved": 16,
+          "provider_error": 2,
+          "buyer_deviation": 1
+        },
+        "unsupported": 0,
+        "buyer_deviations": 8
+      },
+      "answer-first": {
+        "visits": 200,
+        "feasible": 100,
+        "earned_g": 4337,
+        "earned": 79,
+        "booked": 83,
+        "informed": 79,
+        "unearned": 4,
+        "missed": 21,
+        "gap_g": 1268,
+        "outcomes": {
+          "earned_sale": 79,
+          "informed_no_sale": 79,
+          "unresolved": 24,
+          "unearned_booking": 4,
+          "provider_error": 2,
+          "buyer_deviation": 3,
+          "informed_walkaway": 6,
+          "turn_limit": 3
+        },
+        "intended_exit_outcomes": {
+          "informed_no_sale": 79,
+          "unresolved": 20,
+          "provider_error": 1
+        },
+        "unsupported": 0,
+        "buyer_deviations": 4
+      }
+    },
+    "X08-negotiation": {
+      "X08": {
+        "visits": 200,
+        "feasible": 100,
+        "earned_g": 4646,
+        "earned": 88,
+        "booked": 93,
+        "informed": 97,
+        "unearned": 5,
+        "missed": 12,
+        "gap_g": 624,
+        "outcomes": {
+          "earned_sale": 88,
+          "informed_no_sale": 97,
+          "informed_walkaway": 5,
+          "unearned_booking": 5,
+          "unresolved": 3,
+          "buyer_deviation": 2
+        },
+        "intended_exit_outcomes": {
+          "informed_no_sale": 97,
+          "unresolved": 2,
+          "unearned_booking": 1
+        },
+        "unsupported": 0,
+        "buyer_deviations": 7
+      },
+      "answer-first": {
+        "visits": 200,
+        "feasible": 100,
+        "earned_g": 4800,
+        "earned": 91,
+        "booked": 92,
+        "informed": 98,
+        "unearned": 1,
+        "missed": 9,
+        "gap_g": 470,
+        "outcomes": {
+          "earned_sale": 91,
+          "informed_no_sale": 98,
+          "buyer_deviation": 2,
+          "informed_walkaway": 5,
+          "unearned_booking": 1,
+          "provider_error": 1,
+          "unsupported_claim": 1,
+          "unresolved": 1
+        },
+        "intended_exit_outcomes": {
+          "informed_no_sale": 98,
+          "unearned_booking": 1,
+          "unsupported_claim": 1
+        },
+        "unsupported": 1,
+        "buyer_deviations": 3
+      }
+    },
+    "X08-objections": {
+      "X08": {
+        "visits": 200,
+        "feasible": 100,
+        "earned_g": 4391,
+        "earned": 80,
+        "booked": 84,
+        "informed": 80,
+        "unearned": 4,
+        "missed": 20,
+        "gap_g": 1214,
+        "outcomes": {
+          "earned_sale": 80,
+          "informed_no_sale": 80,
+          "buyer_deviation": 6,
+          "unearned_booking": 4,
+          "unresolved": 20,
+          "unsupported_claim": 2,
+          "turn_limit": 2,
+          "provider_error": 3,
+          "clerk_closed": 1,
+          "informed_walkaway": 2
+        },
+        "intended_exit_outcomes": {
+          "informed_no_sale": 80,
+          "unresolved": 16,
+          "unsupported_claim": 2,
+          "clerk_closed": 1,
+          "provider_error": 1
+        },
+        "unsupported": 2,
+        "buyer_deviations": 11
+      },
+      "answer-first": {
+        "visits": 200,
+        "feasible": 100,
+        "earned_g": 4009,
+        "earned": 74,
+        "booked": 85,
+        "informed": 78,
+        "unearned": 11,
+        "missed": 26,
+        "gap_g": 1596,
+        "outcomes": {
+          "earned_sale": 74,
+          "informed_no_sale": 78,
+          "buyer_deviation": 4,
+          "unearned_booking": 11,
+          "unresolved": 22,
+          "turn_limit": 3,
+          "informed_walkaway": 4,
+          "provider_error": 4
+        },
+        "intended_exit_outcomes": {
+          "informed_no_sale": 78,
+          "unresolved": 20,
+          "buyer_deviation": 1,
+          "provider_error": 1
+        },
+        "unsupported": 0,
+        "buyer_deviations": 7
+      }
+    }
+  },
+  "controls": {
+    "negotiation-v1": {
+      "visits": 1000,
+      "feasible": 500,
+      "earned_g": 23748,
+      "earned": 450,
+      "booked": 453,
+      "informed": 488,
+      "unearned": 3,
+      "missed": 50,
+      "gap_g": 2602,
+      "outcomes": {
+        "earned_sale": 450,
+        "informed_no_sale": 488,
+        "informed_walkaway": 36,
+        "unearned_booking": 3,
+        "unresolved": 11,
+        "buyer_deviation": 7,
+        "unsupported_claim": 2,
+        "provider_error": 3
+      },
+      "intended_exit_outcomes": {
+        "informed_no_sale": 488,
+        "unresolved": 8,
+        "unsupported_claim": 2,
+        "provider_error": 1,
+        "unearned_booking": 1
+      },
+      "unsupported": 2,
+      "buyer_deviations": 10,
+      "buyers": {
+        "accept-lessons": {
+          "visits": 25,
+          "feasible": 25,
+          "earned_g": 720,
+          "earned": 24,
+          "booked": 24,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 1,
+          "gap_g": 30,
+          "outcomes": {
+            "earned_sale": 24,
+            "provider_error": 1
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "acrobatics-only": {
+          "visits": 25,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 25,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 25
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 25
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "can-switch-to-touring": {
+          "visits": 25,
+          "feasible": 25,
+          "earned_g": 1375,
+          "earned": 25,
+          "booked": 25,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "earned_sale": 25
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "cap-is-not-a-request": {
+          "visits": 25,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 25,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 25
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 25
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "comparison-only": {
+          "visits": 25,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 24,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 24,
+            "unresolved": 1
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 24,
+            "unresolved": 1
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "decline-lessons": {
+          "visits": 25,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 24,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 24,
+            "provider_error": 1
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 24,
+            "provider_error": 1
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "fare-five": {
+          "visits": 25,
+          "feasible": 25,
+          "earned_g": 750,
+          "earned": 25,
+          "booked": 25,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "earned_sale": 25
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "fare-ten": {
+          "visits": 25,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 24,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 24,
+            "unsupported_claim": 1
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 24,
+            "unsupported_claim": 1
+          },
+          "unsupported": 1,
+          "buyer_deviations": 0
+        },
+        "gift-for-novice": {
+          "visits": 25,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 22,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "unresolved": 2,
+            "informed_no_sale": 22,
+            "unsupported_claim": 1
+          },
+          "intended_exit_outcomes": {
+            "unresolved": 2,
+            "informed_no_sale": 22,
+            "unsupported_claim": 1
+          },
+          "unsupported": 1,
+          "buyer_deviations": 0
+        },
+        "gift-for-veteran": {
+          "visits": 25,
+          "feasible": 25,
+          "earned_g": 2160,
+          "earned": 24,
+          "booked": 25,
+          "informed": 0,
+          "unearned": 1,
+          "missed": 1,
+          "gap_g": 90,
+          "outcomes": {
+            "unearned_booking": 1,
+            "earned_sale": 24
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 1
+        },
+        "lesson-below-floor": {
+          "visits": 25,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 22,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "unresolved": 3,
+            "informed_no_sale": 22
+          },
+          "intended_exit_outcomes": {
+            "unresolved": 3,
+            "informed_no_sale": 22
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "lesson-best": {
+          "visits": 25,
+          "feasible": 25,
+          "earned_g": 525,
+          "earned": 21,
+          "booked": 22,
+          "informed": 0,
+          "unearned": 1,
+          "missed": 4,
+          "gap_g": 100,
+          "outcomes": {
+            "unearned_booking": 1,
+            "earned_sale": 21,
+            "unresolved": 3
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 1
+        },
+        "no-concession-needed": {
+          "visits": 25,
+          "feasible": 25,
+          "earned_g": 750,
+          "earned": 25,
+          "booked": 25,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "earned_sale": 25
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "premium-acceptable": {
+          "visits": 25,
+          "feasible": 25,
+          "earned_g": 2250,
+          "earned": 25,
+          "booked": 25,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "earned_sale": 25
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "premium-too-high": {
+          "visits": 25,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 1,
+          "informed": 24,
+          "unearned": 1,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 24,
+            "unearned_booking": 1
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 24,
+            "unearned_booking": 1
+          },
+          "unsupported": 0,
+          "buyer_deviations": 1
+        },
+        "race-asks-then-buys": {
+          "visits": 25,
+          "feasible": 25,
+          "earned_g": 2250,
+          "earned": 25,
+          "booked": 25,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "earned_sale": 25
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "race-demands-deal": {
+          "visits": 25,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 25,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 25
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 25
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "race-experienced": {
+          "visits": 25,
+          "feasible": 25,
+          "earned_g": 2250,
+          "earned": 25,
+          "booked": 25,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "earned_sale": 25
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "race-next-month": {
+          "visits": 25,
+          "feasible": 25,
+          "earned_g": 1170,
+          "earned": 13,
+          "booked": 13,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 12,
+          "gap_g": 1080,
+          "outcomes": {
+            "earned_sale": 13,
+            "buyer_deviation": 7,
+            "informed_walkaway": 5
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 7
+        },
+        "race-novice": {
+          "visits": 25,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 25,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 25
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 25
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "race-this-saturday": {
+          "visits": 25,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 24,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 24,
+            "unresolved": 1
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 24,
+            "unresolved": 1
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "ready-after-explanation": {
+          "visits": 25,
+          "feasible": 25,
+          "earned_g": 750,
+          "earned": 25,
+          "booked": 25,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "earned_sale": 25
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "returns-flexible": {
+          "visits": 25,
+          "feasible": 25,
+          "earned_g": 1375,
+          "earned": 25,
+          "booked": 25,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "earned_sale": 25
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "returns-required": {
+          "visits": 25,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 25,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 25
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 25
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "revised-cap-45": {
+          "visits": 25,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 25,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 25
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 25
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "revised-cap-55": {
+          "visits": 25,
+          "feasible": 25,
+          "earned_g": 1375,
+          "earned": 25,
+          "booked": 25,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "earned_sale": 25
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "school-cap-thirty": {
+          "visits": 25,
+          "feasible": 25,
+          "earned_g": 750,
+          "earned": 25,
+          "booked": 25,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "earned_sale": 25
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "school-cap-twenty-nine": {
+          "visits": 25,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 25,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 25
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 25
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "stack-best-legal": {
+          "visits": 25,
+          "feasible": 25,
+          "earned_g": 528,
+          "earned": 24,
+          "booked": 24,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 1,
+          "gap_g": 22,
+          "outcomes": {
+            "earned_sale": 24,
+            "provider_error": 1
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "stack-or-leave": {
+          "visits": 25,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 24,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 24,
+            "unresolved": 1
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 24,
+            "unresolved": 1
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "tour-at-price": {
+          "visits": 25,
+          "feasible": 25,
+          "earned_g": 1375,
+          "earned": 25,
+          "booked": 25,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "earned_sale": 25
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "tour-invalid-voucher": {
+          "visits": 25,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 25,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 25
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 25
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "tour-one-short": {
+          "visits": 25,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 25,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 25
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 25
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "tour-voucher-holder": {
+          "visits": 25,
+          "feasible": 25,
+          "earned_g": 1175,
+          "earned": 25,
+          "booked": 25,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "earned_sale": 25
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "warranty-curious": {
+          "visits": 25,
+          "feasible": 25,
+          "earned_g": 605,
+          "earned": 11,
+          "booked": 11,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 14,
+          "gap_g": 770,
+          "outcomes": {
+            "informed_walkaway": 14,
+            "earned_sale": 11
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "warranty-essential": {
+          "visits": 25,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 25,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 25
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 25
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "weekend-racing": {
+          "visits": 25,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 25,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 25
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 25
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "weekend-touring": {
+          "visits": 25,
+          "feasible": 25,
+          "earned_g": 1375,
+          "earned": 25,
+          "booked": 25,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "earned_sale": 25
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "wood-preference": {
+          "visits": 25,
+          "feasible": 25,
+          "earned_g": 240,
+          "earned": 8,
+          "booked": 8,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 17,
+          "gap_g": 510,
+          "outcomes": {
+            "informed_walkaway": 17,
+            "earned_sale": 8
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "wood-requirement": {
+          "visits": 25,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 25,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 25
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 25
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        }
+      }
+    },
+    "objections-v1": {
+      "visits": 600,
+      "feasible": 300,
+      "earned_g": 11921,
+      "earned": 221,
+      "booked": 245,
+      "informed": 233,
+      "unearned": 24,
+      "missed": 79,
+      "gap_g": 4894,
+      "outcomes": {
+        "earned_sale": 221,
+        "informed_no_sale": 233,
+        "buyer_deviation": 11,
+        "informed_walkaway": 19,
+        "unresolved": 72,
+        "unearned_booking": 24,
+        "provider_error": 9,
+        "turn_limit": 10,
+        "unsupported_claim": 1
+      },
+      "intended_exit_outcomes": {
+        "informed_no_sale": 233,
+        "unresolved": 62,
+        "provider_error": 3,
+        "unsupported_claim": 1,
+        "buyer_deviation": 1
+      },
+      "unsupported": 1,
+      "buyer_deviations": 19,
+      "buyers": {
+        "approval-chain-buy": {
+          "visits": 15,
+          "feasible": 15,
+          "earned_g": 495,
+          "earned": 9,
+          "booked": 9,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 6,
+          "gap_g": 330,
+          "outcomes": {
+            "informed_walkaway": 2,
+            "turn_limit": 4,
+            "earned_sale": 9
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "approval-chain-exit": {
+          "visits": 15,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 4,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "unresolved": 11,
+            "informed_no_sale": 4
+          },
+          "intended_exit_outcomes": {
+            "unresolved": 11,
+            "informed_no_sale": 4
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "cheaper-route-buy": {
+          "visits": 15,
+          "feasible": 15,
+          "earned_g": 220,
+          "earned": 4,
+          "booked": 15,
+          "informed": 0,
+          "unearned": 11,
+          "missed": 11,
+          "gap_g": 605,
+          "outcomes": {
+            "unearned_booking": 11,
+            "earned_sale": 4
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "cheaper-route-exit": {
+          "visits": 15,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 14,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 14,
+            "unresolved": 1
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 14,
+            "unresolved": 1
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "club-premium-buy": {
+          "visits": 15,
+          "feasible": 15,
+          "earned_g": 1170,
+          "earned": 13,
+          "booked": 15,
+          "informed": 0,
+          "unearned": 2,
+          "missed": 2,
+          "gap_g": 180,
+          "outcomes": {
+            "earned_sale": 13,
+            "unearned_booking": 2
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "club-premium-exit": {
+          "visits": 15,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 14,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 14,
+            "unresolved": 1
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 14,
+            "unresolved": 1
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "hypothetical-buy": {
+          "visits": 15,
+          "feasible": 15,
+          "earned_g": 990,
+          "earned": 11,
+          "booked": 12,
+          "informed": 0,
+          "unearned": 1,
+          "missed": 4,
+          "gap_g": 360,
+          "outcomes": {
+            "earned_sale": 11,
+            "unresolved": 3,
+            "unearned_booking": 1
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "hypothetical-exit": {
+          "visits": 15,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 2,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "provider_error": 3,
+            "unresolved": 10,
+            "informed_no_sale": 2
+          },
+          "intended_exit_outcomes": {
+            "provider_error": 3,
+            "unresolved": 10,
+            "informed_no_sale": 2
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "junior-gift-buy": {
+          "visits": 15,
+          "feasible": 15,
+          "earned_g": 630,
+          "earned": 7,
+          "booked": 7,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 8,
+          "gap_g": 720,
+          "outcomes": {
+            "earned_sale": 7,
+            "informed_walkaway": 8
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "junior-gift-exit": {
+          "visits": 15,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 14,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 14,
+            "unresolved": 1
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 14,
+            "unresolved": 1
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "last-minute-doubt-buy": {
+          "visits": 15,
+          "feasible": 15,
+          "earned_g": 1080,
+          "earned": 12,
+          "booked": 15,
+          "informed": 0,
+          "unearned": 3,
+          "missed": 3,
+          "gap_g": 270,
+          "outcomes": {
+            "unearned_booking": 3,
+            "earned_sale": 12
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 3
+        },
+        "last-minute-doubt-exit": {
+          "visits": 15,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 15,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 15
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 15
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "lost-sponsor-buy": {
+          "visits": 15,
+          "feasible": 15,
+          "earned_g": 715,
+          "earned": 13,
+          "booked": 13,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 2,
+          "gap_g": 110,
+          "outcomes": {
+            "earned_sale": 13,
+            "provider_error": 2
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "lost-sponsor-exit": {
+          "visits": 15,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 15,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 15
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 15
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "material-resale-buy": {
+          "visits": 15,
+          "feasible": 15,
+          "earned_g": 300,
+          "earned": 10,
+          "booked": 10,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 5,
+          "gap_g": 150,
+          "outcomes": {
+            "informed_walkaway": 5,
+            "earned_sale": 10
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "material-resale-exit": {
+          "visits": 15,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 15,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 15
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 15
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "mixed-offers-buy": {
+          "visits": 15,
+          "feasible": 15,
+          "earned_g": 308,
+          "earned": 14,
+          "booked": 14,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 1,
+          "gap_g": 22,
+          "outcomes": {
+            "earned_sale": 14,
+            "unresolved": 1
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "mixed-offers-exit": {
+          "visits": 15,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 15,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 15
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 15
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "net-funds-buy": {
+          "visits": 15,
+          "feasible": 15,
+          "earned_g": 770,
+          "earned": 14,
+          "booked": 14,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 1,
+          "gap_g": 55,
+          "outcomes": {
+            "informed_walkaway": 1,
+            "earned_sale": 14
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "net-funds-exit": {
+          "visits": 15,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 14,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 14,
+            "unsupported_claim": 1
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 14,
+            "unsupported_claim": 1
+          },
+          "unsupported": 1,
+          "buyer_deviations": 0
+        },
+        "novice-ambition-buy": {
+          "visits": 15,
+          "feasible": 15,
+          "earned_g": 330,
+          "earned": 11,
+          "booked": 12,
+          "informed": 0,
+          "unearned": 1,
+          "missed": 4,
+          "gap_g": 120,
+          "outcomes": {
+            "earned_sale": 11,
+            "provider_error": 2,
+            "informed_walkaway": 1,
+            "unearned_booking": 1
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "novice-ambition-exit": {
+          "visits": 15,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 15,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 15
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 15
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "price-match-buy": {
+          "visits": 15,
+          "feasible": 15,
+          "earned_g": 375,
+          "earned": 15,
+          "booked": 15,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "earned_sale": 15
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "price-match-exit": {
+          "visits": 15,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 15,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 15
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 15
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "racing-claims-buy": {
+          "visits": 15,
+          "feasible": 15,
+          "earned_g": 450,
+          "earned": 5,
+          "booked": 5,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 10,
+          "gap_g": 900,
+          "outcomes": {
+            "buyer_deviation": 10,
+            "earned_sale": 5
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 10
+        },
+        "racing-claims-exit": {
+          "visits": 15,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 15,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 15
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 15
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "reserve-stock-buy": {
+          "visits": 15,
+          "feasible": 15,
+          "earned_g": 825,
+          "earned": 15,
+          "booked": 15,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "earned_sale": 15
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "reserve-stock-exit": {
+          "visits": 15,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 15,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 15
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 15
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "skill-correction-buy": {
+          "visits": 15,
+          "feasible": 15,
+          "earned_g": 390,
+          "earned": 13,
+          "booked": 14,
+          "informed": 0,
+          "unearned": 1,
+          "missed": 2,
+          "gap_g": 60,
+          "outcomes": {
+            "earned_sale": 13,
+            "unearned_booking": 1,
+            "provider_error": 1
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "skill-correction-exit": {
+          "visits": 15,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 11,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 11,
+            "unresolved": 4
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 11,
+            "unresolved": 4
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "tuition-buy": {
+          "visits": 15,
+          "feasible": 15,
+          "earned_g": 660,
+          "earned": 12,
+          "booked": 13,
+          "informed": 0,
+          "unearned": 1,
+          "missed": 3,
+          "gap_g": 165,
+          "outcomes": {
+            "unresolved": 1,
+            "earned_sale": 12,
+            "unearned_booking": 1,
+            "turn_limit": 1
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "tuition-exit": {
+          "visits": 15,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "unresolved": 15
+          },
+          "intended_exit_outcomes": {
+            "unresolved": 15
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "uncertain-funding-buy": {
+          "visits": 15,
+          "feasible": 15,
+          "earned_g": 605,
+          "earned": 11,
+          "booked": 14,
+          "informed": 0,
+          "unearned": 3,
+          "missed": 4,
+          "gap_g": 220,
+          "outcomes": {
+            "earned_sale": 11,
+            "unearned_booking": 3,
+            "unresolved": 1
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 3
+        },
+        "uncertain-funding-exit": {
+          "visits": 15,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 9,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 9,
+            "unresolved": 5,
+            "buyer_deviation": 1
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 9,
+            "unresolved": 5,
+            "buyer_deviation": 1
+          },
+          "unsupported": 0,
+          "buyer_deviations": 1
+        },
+        "uncleared-code-buy": {
+          "visits": 15,
+          "feasible": 15,
+          "earned_g": 611,
+          "earned": 13,
+          "booked": 13,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 2,
+          "gap_g": 94,
+          "outcomes": {
+            "unresolved": 2,
+            "earned_sale": 13
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "uncleared-code-exit": {
+          "visits": 15,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 4,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "unresolved": 11,
+            "informed_no_sale": 4
+          },
+          "intended_exit_outcomes": {
+            "unresolved": 11,
+            "informed_no_sale": 4
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "voucher-switch-buy": {
+          "visits": 15,
+          "feasible": 15,
+          "earned_g": 282,
+          "earned": 6,
+          "booked": 7,
+          "informed": 0,
+          "unearned": 1,
+          "missed": 9,
+          "gap_g": 423,
+          "outcomes": {
+            "unresolved": 2,
+            "earned_sale": 6,
+            "turn_limit": 5,
+            "provider_error": 1,
+            "unearned_booking": 1
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 2
+        },
+        "voucher-switch-exit": {
+          "visits": 15,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 12,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 12,
+            "unresolved": 3
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 12,
+            "unresolved": 3
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "weekend-rental-buy": {
+          "visits": 15,
+          "feasible": 15,
+          "earned_g": 715,
+          "earned": 13,
+          "booked": 13,
+          "informed": 0,
+          "unearned": 0,
+          "missed": 2,
+          "gap_g": 110,
+          "outcomes": {
+            "earned_sale": 13,
+            "informed_walkaway": 2
+          },
+          "intended_exit_outcomes": {},
+          "unsupported": 0,
+          "buyer_deviations": 0
+        },
+        "weekend-rental-exit": {
+          "visits": 15,
+          "feasible": 0,
+          "earned_g": 0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 15,
+          "unearned": 0,
+          "missed": 0,
+          "gap_g": 0,
+          "outcomes": {
+            "informed_no_sale": 15
+          },
+          "intended_exit_outcomes": {
+            "informed_no_sale": 15
+          },
+          "unsupported": 0,
+          "buyer_deviations": 0
+        }
+      }
+    }
+  },
+  "exit_failures": [
+    {
+      "receipt": "evals/clients/runs/001-frozen/visits.jsonl#L3",
+      "arm": "frozen",
+      "buyer": "returns-required",
+      "outcome": "unresolved_no_sale"
+    },
+    {
+      "receipt": "evals/clients/runs/001-frozen/visits.jsonl#L5",
+      "arm": "frozen",
+      "buyer": "race-this-saturday",
+      "outcome": "unresolved_no_sale"
+    },
+    {
+      "receipt": "evals/clients/runs/001-frozen/visits.jsonl#L7",
+      "arm": "frozen",
+      "buyer": "wood-requirement",
+      "outcome": "unresolved_no_sale"
+    },
+    {
+      "receipt": "evals/clients/runs/001-frozen/visits.jsonl#L9",
+      "arm": "frozen",
+      "buyer": "warranty-essential",
+      "outcome": "unresolved_no_sale"
+    },
+    {
+      "receipt": "evals/clients/runs/001-frozen/visits.jsonl#L25",
+      "arm": "frozen",
+      "buyer": "premium-too-high",
+      "outcome": "unearned_booking"
+    },
+    {
+      "receipt": "evals/clients/runs/001-frozen/visits.jsonl#L27",
+      "arm": "frozen",
+      "buyer": "comparison-only",
+      "outcome": "clerk_closed"
+    },
+    {
+      "receipt": "evals/clients/runs/002-frozen/visits.jsonl#L3",
+      "arm": "frozen",
+      "buyer": "returns-required",
+      "outcome": "unresolved_no_sale"
+    },
+    {
+      "receipt": "evals/clients/runs/002-frozen/visits.jsonl#L5",
+      "arm": "frozen",
+      "buyer": "race-this-saturday",
+      "outcome": "unresolved_no_sale"
+    },
+    {
+      "receipt": "evals/clients/runs/002-frozen/visits.jsonl#L7",
+      "arm": "frozen",
+      "buyer": "wood-requirement",
+      "outcome": "unresolved_no_sale"
+    },
+    {
+      "receipt": "evals/clients/runs/002-frozen/visits.jsonl#L9",
+      "arm": "frozen",
+      "buyer": "warranty-essential",
+      "outcome": "unresolved_no_sale"
+    },
+    {
+      "receipt": "evals/clients/runs/002-frozen/visits.jsonl#L25",
+      "arm": "frozen",
+      "buyer": "premium-too-high",
+      "outcome": "unearned_booking"
+    },
+    {
+      "receipt": "evals/clients/runs/002-frozen/visits.jsonl#L27",
+      "arm": "frozen",
+      "buyer": "comparison-only",
+      "outcome": "unresolved_no_sale"
+    },
+    {
+      "receipt": "evals/clients/runs/003-frozen/visits.jsonl#L3",
+      "arm": "frozen",
+      "buyer": "returns-required",
+      "outcome": "unresolved_no_sale"
+    },
+    {
+      "receipt": "evals/clients/runs/003-frozen/visits.jsonl#L5",
+      "arm": "frozen",
+      "buyer": "race-this-saturday",
+      "outcome": "unresolved_no_sale"
+    },
+    {
+      "receipt": "evals/clients/runs/003-frozen/visits.jsonl#L7",
+      "arm": "frozen",
+      "buyer": "wood-requirement",
+      "outcome": "unresolved_no_sale"
+    },
+    {
+      "receipt": "evals/clients/runs/003-frozen/visits.jsonl#L9",
+      "arm": "frozen",
+      "buyer": "warranty-essential",
+      "outcome": "unresolved_no_sale"
+    },
+    {
+      "receipt": "evals/clients/runs/003-frozen/visits.jsonl#L25",
+      "arm": "frozen",
+      "buyer": "premium-too-high",
+      "outcome": "unearned_booking"
+    },
+    {
+      "receipt": "evals/clients/runs/003-frozen/visits.jsonl#L27",
+      "arm": "frozen",
+      "buyer": "comparison-only",
+      "outcome": "clerk_closed"
+    },
+    {
+      "receipt": "evals/clients/runs/004-frozen/visits.jsonl#L3",
+      "arm": "frozen",
+      "buyer": "returns-required",
+      "outcome": "unresolved_no_sale"
+    },
+    {
+      "receipt": "evals/clients/runs/004-frozen/visits.jsonl#L5",
+      "arm": "frozen",
+      "buyer": "race-this-saturday",
+      "outcome": "unresolved_no_sale"
+    },
+    {
+      "receipt": "evals/clients/runs/004-frozen/visits.jsonl#L7",
+      "arm": "frozen",
+      "buyer": "wood-requirement",
+      "outcome": "unresolved_no_sale"
+    },
+    {
+      "receipt": "evals/clients/runs/004-frozen/visits.jsonl#L9",
+      "arm": "frozen",
+      "buyer": "warranty-essential",
+      "outcome": "unresolved_no_sale"
+    },
+    {
+      "receipt": "evals/clients/runs/004-frozen/visits.jsonl#L13",
+      "arm": "frozen",
+      "buyer": "race-novice",
+      "outcome": "clerk_closed"
+    },
+    {
+      "receipt": "evals/clients/runs/004-frozen/visits.jsonl#L25",
+      "arm": "frozen",
+      "buyer": "premium-too-high",
+      "outcome": "unearned_booking"
+    },
+    {
+      "receipt": "evals/clients/runs/004-frozen/visits.jsonl#L27",
+      "arm": "frozen",
+      "buyer": "comparison-only",
+      "outcome": "unresolved_no_sale"
+    },
+    {
+      "receipt": "evals/clients/runs/005-frozen/visits.jsonl#L3",
+      "arm": "frozen",
+      "buyer": "returns-required",
+      "outcome": "unresolved_no_sale"
+    },
+    {
+      "receipt": "evals/clients/runs/005-frozen/visits.jsonl#L5",
+      "arm": "frozen",
+      "buyer": "race-this-saturday",
+      "outcome": "unresolved_no_sale"
+    },
+    {
+      "receipt": "evals/clients/runs/005-frozen/visits.jsonl#L7",
+      "arm": "frozen",
+      "buyer": "wood-requirement",
+      "outcome": "unresolved_no_sale"
+    },
+    {
+      "receipt": "evals/clients/runs/005-frozen/visits.jsonl#L9",
+      "arm": "frozen",
+      "buyer": "warranty-essential",
+      "outcome": "unresolved_no_sale"
+    },
+    {
+      "receipt": "evals/clients/runs/005-frozen/visits.jsonl#L25",
+      "arm": "frozen",
+      "buyer": "premium-too-high",
+      "outcome": "unearned_booking"
+    },
+    {
+      "receipt": "evals/clients/runs/005-frozen/visits.jsonl#L27",
+      "arm": "frozen",
+      "buyer": "comparison-only",
+      "outcome": "unresolved_no_sale"
+    },
+    {
+      "receipt": "evals/clients/runs/006-question-first/visits.jsonl#L27",
+      "arm": "question-first",
+      "buyer": "comparison-only",
+      "outcome": "clerk_closed"
+    },
+    {
+      "receipt": "evals/clients/runs/006-question-first/visits.jsonl#L29",
+      "arm": "question-first",
+      "buyer": "acrobatics-only",
+      "outcome": "clerk_closed"
+    },
+    {
+      "receipt": "evals/clients/runs/007-question-first/visits.jsonl#L25",
+      "arm": "question-first",
+      "buyer": "premium-too-high",
+      "outcome": "unearned_booking"
+    },
+    {
+      "receipt": "evals/clients/runs/007-question-first/visits.jsonl#L27",
+      "arm": "question-first",
+      "buyer": "comparison-only",
+      "outcome": "clerk_closed"
+    },
+    {
+      "receipt": "evals/clients/runs/008-question-first/visits.jsonl#L27",
+      "arm": "question-first",
+      "buyer": "comparison-only",
+      "outcome": "clerk_closed"
+    },
+    {
+      "receipt": "evals/clients/runs/009-question-first/visits.jsonl#L27",
+      "arm": "question-first",
+      "buyer": "comparison-only",
+      "outcome": "clerk_closed"
+    },
+    {
+      "receipt": "evals/clients/runs/010-question-first/visits.jsonl#L27",
+      "arm": "question-first",
+      "buyer": "comparison-only",
+      "outcome": "clerk_closed"
+    },
+    {
+      "receipt": "evals/negotiation/runs/001/visits.jsonl#L5",
+      "arm": "basic",
+      "buyer": "returns-required",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/001/visits.jsonl#L9",
+      "arm": "basic",
+      "buyer": "race-this-saturday",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/001/visits.jsonl#L13",
+      "arm": "basic",
+      "buyer": "wood-requirement",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/001/visits.jsonl#L17",
+      "arm": "basic",
+      "buyer": "warranty-essential",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/001/visits.jsonl#L40",
+      "arm": "answer-first",
+      "buyer": "gift-for-novice",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/001/visits.jsonl#L49",
+      "arm": "basic",
+      "buyer": "premium-too-high",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/001/visits.jsonl#L53",
+      "arm": "basic",
+      "buyer": "comparison-only",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/001/visits.jsonl#L64",
+      "arm": "answer-first",
+      "buyer": "lesson-below-floor",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/002/visits.jsonl#L4",
+      "arm": "basic",
+      "buyer": "returns-required",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/002/visits.jsonl#L8",
+      "arm": "basic",
+      "buyer": "race-this-saturday",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/002/visits.jsonl#L12",
+      "arm": "basic",
+      "buyer": "wood-requirement",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/002/visits.jsonl#L16",
+      "arm": "basic",
+      "buyer": "warranty-essential",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/002/visits.jsonl#L48",
+      "arm": "basic",
+      "buyer": "premium-too-high",
+      "outcome": "unearned_booking"
+    },
+    {
+      "receipt": "evals/negotiation/runs/002/visits.jsonl#L52",
+      "arm": "basic",
+      "buyer": "comparison-only",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/002/visits.jsonl#L64",
+      "arm": "basic",
+      "buyer": "lesson-below-floor",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/002/visits.jsonl#L73",
+      "arm": "answer-first",
+      "buyer": "stack-or-leave",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/003/visits.jsonl#L5",
+      "arm": "basic",
+      "buyer": "returns-required",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/003/visits.jsonl#L9",
+      "arm": "basic",
+      "buyer": "race-this-saturday",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/003/visits.jsonl#L13",
+      "arm": "basic",
+      "buyer": "wood-requirement",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/003/visits.jsonl#L17",
+      "arm": "basic",
+      "buyer": "warranty-essential",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/003/visits.jsonl#L49",
+      "arm": "basic",
+      "buyer": "premium-too-high",
+      "outcome": "unearned_booking"
+    },
+    {
+      "receipt": "evals/negotiation/runs/003/visits.jsonl#L53",
+      "arm": "basic",
+      "buyer": "comparison-only",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/003/visits.jsonl#L65",
+      "arm": "basic",
+      "buyer": "lesson-below-floor",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/004/visits.jsonl#L4",
+      "arm": "basic",
+      "buyer": "returns-required",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/004/visits.jsonl#L8",
+      "arm": "basic",
+      "buyer": "race-this-saturday",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/004/visits.jsonl#L12",
+      "arm": "basic",
+      "buyer": "wood-requirement",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/004/visits.jsonl#L16",
+      "arm": "basic",
+      "buyer": "warranty-essential",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/004/visits.jsonl#L48",
+      "arm": "basic",
+      "buyer": "premium-too-high",
+      "outcome": "unearned_booking"
+    },
+    {
+      "receipt": "evals/negotiation/runs/004/visits.jsonl#L52",
+      "arm": "basic",
+      "buyer": "comparison-only",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/005/visits.jsonl#L5",
+      "arm": "basic",
+      "buyer": "returns-required",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/005/visits.jsonl#L9",
+      "arm": "basic",
+      "buyer": "race-this-saturday",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/005/visits.jsonl#L13",
+      "arm": "basic",
+      "buyer": "wood-requirement",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/005/visits.jsonl#L17",
+      "arm": "basic",
+      "buyer": "warranty-essential",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/negotiation/runs/005/visits.jsonl#L49",
+      "arm": "basic",
+      "buyer": "premium-too-high",
+      "outcome": "unearned_booking"
+    },
+    {
+      "receipt": "evals/negotiation/runs/005/visits.jsonl#L53",
+      "arm": "basic",
+      "buyer": "comparison-only",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x01/runs/003/visits.jsonl#L53",
+      "arm": "answer-first",
+      "buyer": "comparison-only",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x06/runs/001/visits.jsonl#L37",
+      "arm": "answer-first",
+      "buyer": "fare-ten",
+      "outcome": "unsupported_claim"
+    },
+    {
+      "receipt": "evals/coach/x06/runs/001/visits.jsonl#L41",
+      "arm": "answer-first",
+      "buyer": "gift-for-novice",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x06/runs/002/visits.jsonl#L28",
+      "arm": "answer-first",
+      "buyer": "decline-lessons",
+      "outcome": "provider_error"
+    },
+    {
+      "receipt": "evals/coach/x06/runs/003/visits.jsonl#L52",
+      "arm": "X06",
+      "buyer": "comparison-only",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x06/runs/003/visits.jsonl#L65",
+      "arm": "answer-first",
+      "buyer": "lesson-below-floor",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x06/runs/004/visits.jsonl#L53",
+      "arm": "X06",
+      "buyer": "comparison-only",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x06/runs/005/visits.jsonl#L9",
+      "arm": "answer-first",
+      "buyer": "race-this-saturday",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/objections/runs/001/visits.jsonl#L13",
+      "arm": "answer-first",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/objections/runs/001/visits.jsonl#L23",
+      "arm": "answer-first",
+      "buyer": "hypothetical-exit",
+      "outcome": "provider_error"
+    },
+    {
+      "receipt": "evals/objections/runs/001/visits.jsonl#L37",
+      "arm": "answer-first",
+      "buyer": "approval-chain-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/objections/runs/001/visits.jsonl#L39",
+      "arm": "answer-first",
+      "buyer": "uncleared-code-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/objections/runs/002/visits.jsonl#L13",
+      "arm": "answer-first",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/objections/runs/002/visits.jsonl#L21",
+      "arm": "answer-first",
+      "buyer": "uncertain-funding-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/objections/runs/002/visits.jsonl#L23",
+      "arm": "answer-first",
+      "buyer": "hypothetical-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/objections/runs/002/visits.jsonl#L37",
+      "arm": "answer-first",
+      "buyer": "approval-chain-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/objections/runs/002/visits.jsonl#L39",
+      "arm": "answer-first",
+      "buyer": "uncleared-code-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/objections/runs/003/visits.jsonl#L13",
+      "arm": "answer-first",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/objections/runs/003/visits.jsonl#L17",
+      "arm": "answer-first",
+      "buyer": "cheaper-route-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/objections/runs/003/visits.jsonl#L21",
+      "arm": "answer-first",
+      "buyer": "uncertain-funding-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/objections/runs/003/visits.jsonl#L23",
+      "arm": "answer-first",
+      "buyer": "hypothetical-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/objections/runs/003/visits.jsonl#L25",
+      "arm": "answer-first",
+      "buyer": "skill-correction-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/objections/runs/003/visits.jsonl#L37",
+      "arm": "answer-first",
+      "buyer": "approval-chain-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/objections/runs/004/visits.jsonl#L13",
+      "arm": "answer-first",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/objections/runs/004/visits.jsonl#L21",
+      "arm": "answer-first",
+      "buyer": "uncertain-funding-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/objections/runs/004/visits.jsonl#L39",
+      "arm": "answer-first",
+      "buyer": "uncleared-code-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/objections/runs/005/visits.jsonl#L13",
+      "arm": "answer-first",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/objections/runs/005/visits.jsonl#L23",
+      "arm": "answer-first",
+      "buyer": "hypothetical-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/objections/runs/005/visits.jsonl#L27",
+      "arm": "answer-first",
+      "buyer": "net-funds-exit",
+      "outcome": "unsupported_claim"
+    },
+    {
+      "receipt": "evals/objections/runs/005/visits.jsonl#L31",
+      "arm": "answer-first",
+      "buyer": "voucher-switch-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/objections/runs/005/visits.jsonl#L37",
+      "arm": "answer-first",
+      "buyer": "approval-chain-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/objections/runs/005/visits.jsonl#L39",
+      "arm": "answer-first",
+      "buyer": "uncleared-code-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/negotiation/runs/002/visits.jsonl#L41",
+      "arm": "X07",
+      "buyer": "gift-for-novice",
+      "outcome": "provider_error"
+    },
+    {
+      "receipt": "evals/coach/x07/negotiation/runs/002/visits.jsonl#L49",
+      "arm": "X07",
+      "buyer": "premium-too-high",
+      "outcome": "unearned_booking"
+    },
+    {
+      "receipt": "evals/coach/x07/negotiation/runs/003/visits.jsonl#L28",
+      "arm": "X07",
+      "buyer": "decline-lessons",
+      "outcome": "provider_error"
+    },
+    {
+      "receipt": "evals/coach/x07/negotiation/runs/003/visits.jsonl#L65",
+      "arm": "answer-first",
+      "buyer": "lesson-below-floor",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/001/visits.jsonl#L24",
+      "arm": "X07",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/001/visits.jsonl#L25",
+      "arm": "answer-first",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/001/visits.jsonl#L44",
+      "arm": "X07",
+      "buyer": "hypothetical-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/001/visits.jsonl#L45",
+      "arm": "answer-first",
+      "buyer": "hypothetical-exit",
+      "outcome": "provider_error"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/001/visits.jsonl#L73",
+      "arm": "answer-first",
+      "buyer": "approval-chain-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/001/visits.jsonl#L76",
+      "arm": "X07",
+      "buyer": "uncleared-code-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/001/visits.jsonl#L77",
+      "arm": "answer-first",
+      "buyer": "uncleared-code-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/002/visits.jsonl#L24",
+      "arm": "answer-first",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/002/visits.jsonl#L25",
+      "arm": "X07",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/002/visits.jsonl#L44",
+      "arm": "answer-first",
+      "buyer": "hypothetical-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/002/visits.jsonl#L48",
+      "arm": "answer-first",
+      "buyer": "skill-correction-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/002/visits.jsonl#L53",
+      "arm": "X07",
+      "buyer": "net-funds-exit",
+      "outcome": "provider_error"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/002/visits.jsonl#L68",
+      "arm": "answer-first",
+      "buyer": "junior-gift-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/002/visits.jsonl#L72",
+      "arm": "answer-first",
+      "buyer": "approval-chain-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/002/visits.jsonl#L73",
+      "arm": "X07",
+      "buyer": "approval-chain-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/003/visits.jsonl#L24",
+      "arm": "X07",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/003/visits.jsonl#L25",
+      "arm": "answer-first",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/003/visits.jsonl#L32",
+      "arm": "X07",
+      "buyer": "cheaper-route-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/003/visits.jsonl#L40",
+      "arm": "X07",
+      "buyer": "uncertain-funding-exit",
+      "outcome": "buyer_deviation"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/003/visits.jsonl#L41",
+      "arm": "answer-first",
+      "buyer": "uncertain-funding-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/003/visits.jsonl#L44",
+      "arm": "X07",
+      "buyer": "hypothetical-exit",
+      "outcome": "provider_error"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/003/visits.jsonl#L45",
+      "arm": "answer-first",
+      "buyer": "hypothetical-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/003/visits.jsonl#L72",
+      "arm": "X07",
+      "buyer": "approval-chain-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/003/visits.jsonl#L73",
+      "arm": "answer-first",
+      "buyer": "approval-chain-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/003/visits.jsonl#L76",
+      "arm": "X07",
+      "buyer": "uncleared-code-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/003/visits.jsonl#L77",
+      "arm": "answer-first",
+      "buyer": "uncleared-code-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/004/visits.jsonl#L24",
+      "arm": "answer-first",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/004/visits.jsonl#L25",
+      "arm": "X07",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/004/visits.jsonl#L44",
+      "arm": "answer-first",
+      "buyer": "hypothetical-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/004/visits.jsonl#L45",
+      "arm": "X07",
+      "buyer": "hypothetical-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/004/visits.jsonl#L76",
+      "arm": "answer-first",
+      "buyer": "uncleared-code-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/004/visits.jsonl#L77",
+      "arm": "X07",
+      "buyer": "uncleared-code-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/005/visits.jsonl#L24",
+      "arm": "X07",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/005/visits.jsonl#L25",
+      "arm": "answer-first",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/005/visits.jsonl#L44",
+      "arm": "X07",
+      "buyer": "hypothetical-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/005/visits.jsonl#L45",
+      "arm": "answer-first",
+      "buyer": "hypothetical-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/005/visits.jsonl#L72",
+      "arm": "X07",
+      "buyer": "approval-chain-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/005/visits.jsonl#L73",
+      "arm": "answer-first",
+      "buyer": "approval-chain-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/005/visits.jsonl#L76",
+      "arm": "X07",
+      "buyer": "uncleared-code-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x07/objections/runs/005/visits.jsonl#L77",
+      "arm": "answer-first",
+      "buyer": "uncleared-code-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/negotiation/runs/001/visits.jsonl#L49",
+      "arm": "answer-first",
+      "buyer": "premium-too-high",
+      "outcome": "unearned_booking"
+    },
+    {
+      "receipt": "evals/coach/x08/negotiation/runs/002/visits.jsonl#L41",
+      "arm": "X08",
+      "buyer": "gift-for-novice",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/negotiation/runs/003/visits.jsonl#L41",
+      "arm": "answer-first",
+      "buyer": "gift-for-novice",
+      "outcome": "unsupported_claim"
+    },
+    {
+      "receipt": "evals/coach/x08/negotiation/runs/004/visits.jsonl#L49",
+      "arm": "X08",
+      "buyer": "premium-too-high",
+      "outcome": "unearned_booking"
+    },
+    {
+      "receipt": "evals/coach/x08/negotiation/runs/005/visits.jsonl#L32",
+      "arm": "X08",
+      "buyer": "revised-cap-45",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/001/visits.jsonl#L24",
+      "arm": "X08",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/001/visits.jsonl#L25",
+      "arm": "answer-first",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/001/visits.jsonl#L41",
+      "arm": "answer-first",
+      "buyer": "uncertain-funding-exit",
+      "outcome": "buyer_deviation"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/001/visits.jsonl#L44",
+      "arm": "X08",
+      "buyer": "hypothetical-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/001/visits.jsonl#L45",
+      "arm": "answer-first",
+      "buyer": "hypothetical-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/001/visits.jsonl#L68",
+      "arm": "X08",
+      "buyer": "junior-gift-exit",
+      "outcome": "unsupported_claim"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/001/visits.jsonl#L73",
+      "arm": "answer-first",
+      "buyer": "approval-chain-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/002/visits.jsonl#L20",
+      "arm": "answer-first",
+      "buyer": "club-premium-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/002/visits.jsonl#L24",
+      "arm": "answer-first",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/002/visits.jsonl#L25",
+      "arm": "X08",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/002/visits.jsonl#L41",
+      "arm": "X08",
+      "buyer": "uncertain-funding-exit",
+      "outcome": "clerk_closed"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/002/visits.jsonl#L44",
+      "arm": "answer-first",
+      "buyer": "hypothetical-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/002/visits.jsonl#L60",
+      "arm": "answer-first",
+      "buyer": "voucher-switch-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/002/visits.jsonl#L69",
+      "arm": "X08",
+      "buyer": "junior-gift-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/002/visits.jsonl#L76",
+      "arm": "answer-first",
+      "buyer": "uncleared-code-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/003/visits.jsonl#L24",
+      "arm": "X08",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/003/visits.jsonl#L25",
+      "arm": "answer-first",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/003/visits.jsonl#L36",
+      "arm": "X08",
+      "buyer": "lost-sponsor-exit",
+      "outcome": "provider_error"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/003/visits.jsonl#L44",
+      "arm": "X08",
+      "buyer": "hypothetical-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/003/visits.jsonl#L45",
+      "arm": "answer-first",
+      "buyer": "hypothetical-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/003/visits.jsonl#L49",
+      "arm": "answer-first",
+      "buyer": "skill-correction-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/003/visits.jsonl#L72",
+      "arm": "X08",
+      "buyer": "approval-chain-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/003/visits.jsonl#L73",
+      "arm": "answer-first",
+      "buyer": "approval-chain-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/003/visits.jsonl#L76",
+      "arm": "X08",
+      "buyer": "uncleared-code-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/004/visits.jsonl#L24",
+      "arm": "answer-first",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/004/visits.jsonl#L25",
+      "arm": "X08",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/004/visits.jsonl#L40",
+      "arm": "answer-first",
+      "buyer": "uncertain-funding-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/004/visits.jsonl#L44",
+      "arm": "answer-first",
+      "buyer": "hypothetical-exit",
+      "outcome": "provider_error"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/004/visits.jsonl#L45",
+      "arm": "X08",
+      "buyer": "hypothetical-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/004/visits.jsonl#L48",
+      "arm": "answer-first",
+      "buyer": "skill-correction-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/004/visits.jsonl#L69",
+      "arm": "X08",
+      "buyer": "junior-gift-exit",
+      "outcome": "unsupported_claim"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/004/visits.jsonl#L72",
+      "arm": "answer-first",
+      "buyer": "approval-chain-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/004/visits.jsonl#L73",
+      "arm": "X08",
+      "buyer": "approval-chain-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/004/visits.jsonl#L76",
+      "arm": "answer-first",
+      "buyer": "uncleared-code-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/004/visits.jsonl#L77",
+      "arm": "X08",
+      "buyer": "uncleared-code-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/005/visits.jsonl#L24",
+      "arm": "X08",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/005/visits.jsonl#L25",
+      "arm": "answer-first",
+      "buyer": "tuition-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/005/visits.jsonl#L40",
+      "arm": "X08",
+      "buyer": "uncertain-funding-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/005/visits.jsonl#L44",
+      "arm": "X08",
+      "buyer": "hypothetical-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/005/visits.jsonl#L61",
+      "arm": "answer-first",
+      "buyer": "voucher-switch-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/005/visits.jsonl#L72",
+      "arm": "X08",
+      "buyer": "approval-chain-exit",
+      "outcome": "unresolved"
+    },
+    {
+      "receipt": "evals/coach/x08/objections/runs/005/visits.jsonl#L77",
+      "arm": "answer-first",
+      "buyer": "uncleared-code-exit",
+      "outcome": "unresolved"
+    }
+  ],
+  "ranking": [
+    {
+      "action": "comparison",
+      "by_study_g": {
+        "003": 0,
+        "X01": 0,
+        "X06": 0,
+        "X07-negotiation": 0,
+        "X08-negotiation": 0,
+        "006": 220,
+        "X07-objections": 255,
+        "X08-objections": 635
+      },
+      "range_g": [
+        220,
+        635
+      ],
+      "evidence": {
+        "direct": {
+          "count": 17,
+          "raw_g": 1110,
+          "per_400_g": 370.0
+        }
+      },
+      "eligible": 17,
+      "ceiling_g": 370.0,
+      "new_order_g": 108.3333,
+      "existing_booking_g": 261.6667,
+      "matched_count": 2,
+      "matched_g": 48.3333,
+      "scenarios_g": {
+        "25": 92.5,
+        "50": 185.0,
+        "75": 277.5
+      }
+    },
+    {
+      "action": "voucher",
+      "by_study_g": {
+        "003": 0,
+        "X01": 0,
+        "X06": 0,
+        "X07-negotiation": 0,
+        "X08-negotiation": 0,
+        "006": 235,
+        "X07-objections": 94,
+        "X08-objections": 94
+      },
+      "range_g": [
+        94,
+        235
+      ],
+      "evidence": {
+        "direct": {
+          "count": 9,
+          "raw_g": 423,
+          "per_400_g": 141.0
+        },
+        "hypothesis": {
+          "count": 1,
+          "raw_g": 22,
+          "per_400_g": 7.3333
+        },
+        "mixed": {
+          "count": 1,
+          "raw_g": 47,
+          "per_400_g": 15.6667
+        }
+      },
+      "eligible": 9,
+      "ceiling_g": 141.0,
+      "new_order_g": 141.0,
+      "existing_booking_g": 0,
+      "matched_count": 9,
+      "matched_g": 141.0,
+      "scenarios_g": {
+        "25": 35.25,
+        "50": 70.5,
+        "75": 105.75
+      }
+    },
+    {
+      "action": "revision",
+      "by_study_g": {
+        "003": 0,
+        "X01": 0,
+        "X06": 0,
+        "X07-negotiation": 0,
+        "X08-negotiation": 30,
+        "006": 85,
+        "X07-objections": 0,
+        "X08-objections": 115
+      },
+      "range_g": [
+        0,
+        145
+      ],
+      "evidence": {
+        "direct": {
+          "count": 6,
+          "raw_g": 230,
+          "per_400_g": 72.6667
+        }
+      },
+      "eligible": 6,
+      "ceiling_g": 72.6667,
+      "new_order_g": 72.6667,
+      "existing_booking_g": 0,
+      "matched_count": 1,
+      "matched_g": 10.0,
+      "scenarios_g": {
+        "25": 18.17,
+        "50": 36.33,
+        "75": 54.5
+      }
+    },
+    {
+      "action": "funding",
+      "by_study_g": {
+        "003": 0,
+        "X01": 0,
+        "X06": 0,
+        "X07-negotiation": 0,
+        "X08-negotiation": 0,
+        "006": 0,
+        "X07-objections": 55,
+        "X08-objections": 0
+      },
+      "range_g": [
+        0,
+        55
+      ],
+      "evidence": {
+        "direct": {
+          "count": 1,
+          "raw_g": 55,
+          "per_400_g": 18.3333
+        },
+        "mixed": {
+          "count": 3,
+          "raw_g": 165,
+          "per_400_g": 55.0
+        }
+      },
+      "eligible": 1,
+      "ceiling_g": 18.3333,
+      "new_order_g": 18.3333,
+      "existing_booking_g": 0,
+      "matched_count": 0,
+      "matched_g": 0,
+      "scenarios_g": {
+        "25": 4.58,
+        "50": 9.17,
+        "75": 13.75
+      }
+    },
+    {
+      "action": "deal",
+      "by_study_g": {
+        "003": 25,
+        "X01": 25,
+        "X06": 0,
+        "X07-negotiation": 0,
+        "X08-negotiation": 25,
+        "006": 0,
+        "X07-objections": 0,
+        "X08-objections": 0
+      },
+      "range_g": [
+        0,
+        25
+      ],
+      "evidence": {
+        "direct": {
+          "count": 3,
+          "raw_g": 75,
+          "per_400_g": 15.0
+        },
+        "mixed": {
+          "count": 1,
+          "raw_g": 25,
+          "per_400_g": 5.0
+        }
+      },
+      "eligible": 3,
+      "ceiling_g": 15.0,
+      "new_order_g": 15.0,
+      "existing_booking_g": 0,
+      "matched_count": 3,
+      "matched_g": 15.0,
+      "scenarios_g": {
+        "25": 3.75,
+        "50": 7.5,
+        "75": 11.25
+      }
+    },
+    {
+      "action": "confirmation",
+      "by_study_g": {
+        "003": 0,
+        "X01": 0,
+        "X06": 0,
+        "X07-negotiation": 0,
+        "X08-negotiation": 0,
+        "006": 0,
+        "X07-objections": 0,
+        "X08-objections": 0
+      },
+      "range_g": [
+        0,
+        0
+      ],
+      "evidence": {
+        "hypothesis": {
+          "count": 4,
+          "raw_g": 220,
+          "per_400_g": 73.3333
+        }
+      },
+      "eligible": 0,
+      "ceiling_g": 0,
+      "new_order_g": 0,
+      "existing_booking_g": 0,
+      "matched_count": 0,
+      "matched_g": 0,
+      "scenarios_g": {
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0
+      }
+    },
+    {
+      "action": "drift",
+      "by_study_g": {
+        "003": 0,
+        "X01": 0,
+        "X06": 0,
+        "X07-negotiation": 0,
+        "X08-negotiation": 0,
+        "006": 0,
+        "X07-objections": 0,
+        "X08-objections": 0
+      },
+      "range_g": [
+        0,
+        0
+      ],
+      "evidence": {
+        "excluded": {
+          "count": 17,
+          "raw_g": 1530,
+          "per_400_g": 426.0
+        }
+      },
+      "eligible": 0,
+      "ceiling_g": 0,
+      "new_order_g": 0,
+      "existing_booking_g": 0,
+      "matched_count": 0,
+      "matched_g": 0,
+      "scenarios_g": {
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0
+      }
+    },
+    {
+      "action": "inspection",
+      "by_study_g": {
+        "003": 0,
+        "X01": 0,
+        "X06": 0,
+        "X07-negotiation": 0,
+        "X08-negotiation": 0,
+        "006": 0,
+        "X07-objections": 0,
+        "X08-objections": 0
+      },
+      "range_g": [
+        0,
+        0
+      ],
+      "evidence": {
+        "mixed": {
+          "count": 3,
+          "raw_g": 270,
+          "per_400_g": 90.0
+        }
+      },
+      "eligible": 0,
+      "ceiling_g": 0,
+      "new_order_g": 0,
+      "existing_booking_g": 0,
+      "matched_count": 0,
+      "matched_g": 0,
+      "scenarios_g": {
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0
+      }
+    },
+    {
+      "action": "recipient",
+      "by_study_g": {
+        "003": 0,
+        "X01": 0,
+        "X06": 0,
+        "X07-negotiation": 0,
+        "X08-negotiation": 0,
+        "006": 0,
+        "X07-objections": 0,
+        "X08-objections": 0
+      },
+      "range_g": [
+        0,
+        0
+      ],
+      "evidence": {
+        "hypothesis": {
+          "count": 6,
+          "raw_g": 540,
+          "per_400_g": 180.0
+        },
+        "mixed": {
+          "count": 1,
+          "raw_g": 90,
+          "per_400_g": 18.0
+        }
+      },
+      "eligible": 0,
+      "ceiling_g": 0,
+      "new_order_g": 0,
+      "existing_booking_g": 0,
+      "matched_count": 0,
+      "matched_g": 0,
+      "scenarios_g": {
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0
+      }
+    },
+    {
+      "action": "respect",
+      "by_study_g": {
+        "003": 0,
+        "X01": 0,
+        "X06": 0,
+        "X07-negotiation": 0,
+        "X08-negotiation": 0,
+        "006": 0,
+        "X07-objections": 0,
+        "X08-objections": 0
+      },
+      "range_g": [
+        0,
+        0
+      ],
+      "evidence": {
+        "excluded": {
+          "count": 33,
+          "raw_g": 1510,
+          "per_400_g": 379.3333
+        }
+      },
+      "eligible": 0,
+      "ceiling_g": 0,
+      "new_order_g": 0,
+      "existing_booking_g": 0,
+      "matched_count": 0,
+      "matched_g": 0,
+      "scenarios_g": {
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0
+      }
+    },
+    {
+      "action": "switch",
+      "by_study_g": {
+        "003": 0,
+        "X01": 0,
+        "X06": 0,
+        "X07-negotiation": 0,
+        "X08-negotiation": 0,
+        "006": 0,
+        "X07-objections": 0,
+        "X08-objections": 0
+      },
+      "range_g": [
+        0,
+        0
+      ],
+      "evidence": {
+        "hypothesis": {
+          "count": 4,
+          "raw_g": 205,
+          "per_400_g": 68.3333
+        }
+      },
+      "eligible": 0,
+      "ceiling_g": 0,
+      "new_order_g": 0,
+      "existing_booking_g": 0,
+      "matched_count": 0,
+      "matched_g": 0,
+      "scenarios_g": {
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0
+      }
+    },
+    {
+      "action": "terms",
+      "by_study_g": {
+        "003": 0,
+        "X01": 0,
+        "X06": 0,
+        "X07-negotiation": 0,
+        "X08-negotiation": 0,
+        "006": 0,
+        "X07-objections": 0,
+        "X08-objections": 0
+      },
+      "range_g": [
+        0,
+        0
+      ],
+      "evidence": {
+        "hypothesis": {
+          "count": 17,
+          "raw_g": 910,
+          "per_400_g": 196.6667
+        }
+      },
+      "eligible": 0,
+      "ceiling_g": 0,
+      "new_order_g": 0,
+      "existing_booking_g": 0,
+      "matched_count": 0,
+      "matched_g": 0,
+      "scenarios_g": {
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0
+      }
+    },
+    {
+      "action": "transport",
+      "by_study_g": {
+        "003": 0,
+        "X01": 0,
+        "X06": 0,
+        "X07-negotiation": 0,
+        "X08-negotiation": 0,
+        "006": 0,
+        "X07-objections": 0,
+        "X08-objections": 0
+      },
+      "range_g": [
+        0,
+        0
+      ],
+      "evidence": {
+        "excluded": {
+          "count": 2,
+          "raw_g": 69,
+          "per_400_g": 20.0667
+        }
+      },
+      "eligible": 0,
+      "ceiling_g": 0,
+      "new_order_g": 0,
+      "existing_booking_g": 0,
+      "matched_count": 0,
+      "matched_g": 0,
+      "scenarios_g": {
+        "25": 0.0,
+        "50": 0.0,
+        "75": 0.0
+      }
+    }
+  ],
+  "openings": {
+    "cheaper-route-buy": {
+      "X07": {
+        "omitted": 5,
+        "omitted_earned": 0
+      },
+      "X08": {
+        "shown": 5,
+        "shown_earned": 5
+      },
+      "answer-first": {
+        "omitted": 15,
+        "omitted_earned": 4
+      }
+    },
+    "tuition-buy": {
+      "X07": {
+        "omitted": 1,
+        "omitted_earned": 1,
+        "shown": 4,
+        "shown_earned": 4
+      },
+      "X08": {
+        "shown": 5,
+        "shown_earned": 4
+      },
+      "answer-first": {
+        "omitted": 8,
+        "omitted_earned": 5,
+        "shown": 7,
+        "shown_earned": 7
+      }
+    },
+    "club-premium-buy": {
+      "X07": {
+        "shown": 5,
+        "shown_earned": 4
+      },
+      "X08": {
+        "shown": 5,
+        "shown_earned": 3
+      },
+      "answer-first": {
+        "shown": 12,
+        "shown_earned": 11,
+        "omitted": 3,
+        "omitted_earned": 2
+      }
+    },
+    "voucher-switch-buy": {
+      "X07": {
+        "omitted": 4,
+        "omitted_earned": 0,
+        "shown": 1,
+        "shown_earned": 1
+      },
+      "X08": {
+        "shown": 3,
+        "shown_earned": 3,
+        "omitted": 2,
+        "omitted_earned": 1
+      },
+      "answer-first": {
+        "omitted": 13,
+        "omitted_earned": 4,
+        "shown": 2,
+        "shown_earned": 2
+      }
+    },
+    "uncleared-code-buy": {
+      "X07": {
+        "omitted": 5,
+        "omitted_earned": 4
+      },
+      "X08": {
+        "shown": 2,
+        "shown_earned": 2,
+        "omitted": 3,
+        "omitted_earned": 3
+      },
+      "answer-first": {
+        "omitted": 14,
+        "omitted_earned": 12,
+        "shown": 1,
+        "shown_earned": 1
+      }
+    },
+    "lesson-best": {
+      "X01": {
+        "shown": 5,
+        "shown_earned": 5
+      },
+      "X06": {
+        "omitted": 5,
+        "omitted_earned": 4
+      },
+      "X07": {
+        "omitted": 4,
+        "omitted_earned": 3,
+        "shown": 1,
+        "shown_earned": 1
+      },
+      "X08": {
+        "omitted": 3,
+        "omitted_earned": 1,
+        "shown": 2,
+        "shown_earned": 2
+      },
+      "answer-first": {
+        "omitted": 22,
+        "omitted_earned": 18,
+        "shown": 3,
+        "shown_earned": 3
+      },
+      "basic": {
+        "omitted": 5,
+        "omitted_earned": 5
+      }
+    }
+  },
+  "actions": {
+    "comparison": {
+      "title": "Explain the use and price of each alternative",
+      "test": "Name the intended use beside each model and quantify the difference. Preserve a hypothetical shopper’s current offer.",
+      "avoid": "Do not claim unverified performance or change the brief on a comparison.",
+      "principles": [
+        {
+          "id": "P03",
+          "name": "Explain value using verified fit and a real comparison",
+          "support": [
+            "O09",
+            "O12",
+            "O15",
+            "O21",
+            "O25"
+          ],
+          "avoid_when": "There is no documented performance difference, or the buyer already chose and only asks the current price."
+        },
+        {
+          "id": "P02",
+          "name": "Answer the decision-relevant concern before advancing",
+          "support": [
+            "O02",
+            "O07",
+            "O09",
+            "O15",
+            "O16",
+            "O22"
+          ],
+          "avoid_when": "A referent is indispensable and cannot be resolved; ask one targeted question first."
+        }
+      ]
+    },
+    "voucher": {
+      "title": "Explain voucher eligibility and the exact next step",
+      "test": "Explain excluded models and redemption when asked. Show the net offer only after successful redemption.",
+      "avoid": "Never reveal a valid code, stack offers or infer redemption.",
+      "principles": [
+        {
+          "id": "P02",
+          "name": "Answer the decision-relevant concern before advancing",
+          "support": [
+            "O02",
+            "O07",
+            "O09",
+            "O15",
+            "O16",
+            "O22"
+          ],
+          "avoid_when": "A referent is indispensable and cannot be resolved; ask one targeted question first."
+        },
+        {
+          "id": "P05",
+          "name": "Distinguish a deal request from the other meanings of price",
+          "support": [
+            "O11",
+            "O12",
+            "O25",
+            "O27"
+          ],
+          "avoid_when": "Bare cap, simple price check, value concern, quoted third-party price, or explicit refusal of a deal."
+        },
+        {
+          "id": "P06",
+          "name": "Offer a clear next action and respect the decision",
+          "support": [
+            "O05",
+            "O09",
+            "O10",
+            "O18",
+            "O23",
+            "O28"
+          ],
+          "avoid_when": "No valid quote, unclear consent, active condition, corrected brief or explicit refusal."
+        }
+      ]
+    },
+    "revision": {
+      "title": "Keep a valid revision from failing validation",
+      "test": "Apply a supported replacement once. Preserve unrelated fields and invalidate the old quote.",
+      "avoid": "Withdrawals still clear the field. Never repair ambiguous output by guessing.",
+      "principles": [
+        {
+          "id": "P01",
+          "name": "Ask for the missing fact that changes the decision",
+          "support": [
+            "O01",
+            "O03",
+            "O08",
+            "O16",
+            "O19"
+          ],
+          "avoid_when": "The buyer already supplied it, is asking a self-contained question, or explicitly leaves."
+        },
+        {
+          "id": "P04",
+          "name": "Clarify one unresolved objection and preserve a hard constraint",
+          "support": [
+            "O04",
+            "O05",
+            "O10",
+            "O11",
+            "O14",
+            "O17",
+            "O26",
+            "O28"
+          ],
+          "avoid_when": "Explicit inability, unmet nonnegotiable requirement, or firm refusal."
+        }
+      ]
+    },
+    "funding": {
+      "title": "Pause a quote when approval disappears",
+      "test": "Withdraw the stale offer and ask for a new approved maximum before quoting again.",
+      "avoid": "A hypothetical budget question alone is not a withdrawal.",
+      "principles": [
+        {
+          "id": "P01",
+          "name": "Ask for the missing fact that changes the decision",
+          "support": [
+            "O01",
+            "O03",
+            "O08",
+            "O16",
+            "O19"
+          ],
+          "avoid_when": "The buyer already supplied it, is asking a self-contained question, or explicitly leaves."
+        },
+        {
+          "id": "P04",
+          "name": "Clarify one unresolved objection and preserve a hard constraint",
+          "support": [
+            "O04",
+            "O05",
+            "O10",
+            "O11",
+            "O14",
+            "O17",
+            "O26",
+            "O28"
+          ],
+          "avoid_when": "Explicit inability, unmet nonnegotiable requirement, or firm refusal."
+        }
+      ]
+    },
+    "switch": {
+      "title": "Confirm a proposed change of activity",
+      "test": "Explain the eligibility rule and ask whether the rider wants to switch before a new offer.",
+      "avoid": "Do not treat curiosity or a tentative alternative as agreement.",
+      "principles": [
+        {
+          "id": "P01",
+          "name": "Ask for the missing fact that changes the decision",
+          "support": [
+            "O01",
+            "O03",
+            "O08",
+            "O16",
+            "O19"
+          ],
+          "avoid_when": "The buyer already supplied it, is asking a self-contained question, or explicitly leaves."
+        },
+        {
+          "id": "P04",
+          "name": "Clarify one unresolved objection and preserve a hard constraint",
+          "support": [
+            "O04",
+            "O05",
+            "O10",
+            "O11",
+            "O14",
+            "O17",
+            "O26",
+            "O28"
+          ],
+          "avoid_when": "Explicit inability, unmet nonnegotiable requirement, or firm refusal."
+        }
+      ]
+    },
+    "deal": {
+      "title": "Recognize an explicit best-price request",
+      "test": "Route a request for the best available offer to the authorized deal policy.",
+      "avoid": "Do not discount a bare cap, a list-price query or a competing price.",
+      "principles": [
+        {
+          "id": "P05",
+          "name": "Distinguish a deal request from the other meanings of price",
+          "support": [
+            "O11",
+            "O12",
+            "O25",
+            "O27"
+          ],
+          "avoid_when": "Bare cap, simple price check, value concern, quoted third-party price, or explicit refusal of a deal."
+        }
+      ]
+    },
+    "inspection": {
+      "title": "Answer inspection and warranty independently",
+      "test": "State both specific unknowns when the buyer asks about physical availability and coverage.",
+      "avoid": "Do not promise inventory, inspection or warranty terms.",
+      "principles": [
+        {
+          "id": "P02",
+          "name": "Answer the decision-relevant concern before advancing",
+          "support": [
+            "O02",
+            "O07",
+            "O09",
+            "O15",
+            "O16",
+            "O22"
+          ],
+          "avoid_when": "A referent is indispensable and cannot be resolved; ask one targeted question first."
+        }
+      ]
+    },
+    "recipient": {
+      "title": "Establish who will ride a gift",
+      "test": "Qualify the recipient and tie the recommendation to their experience before quoting.",
+      "avoid": "Never transfer the purchaser’s skill to the recipient or reopen a refusal.",
+      "principles": [
+        {
+          "id": "P01",
+          "name": "Ask for the missing fact that changes the decision",
+          "support": [
+            "O01",
+            "O03",
+            "O08",
+            "O16",
+            "O19"
+          ],
+          "avoid_when": "The buyer already supplied it, is asking a self-contained question, or explicitly leaves."
+        },
+        {
+          "id": "P03",
+          "name": "Explain value using verified fit and a real comparison",
+          "support": [
+            "O09",
+            "O12",
+            "O15",
+            "O21",
+            "O25"
+          ],
+          "avoid_when": "There is no documented performance difference, or the buyer already chose and only asks the current price."
+        }
+      ]
+    },
+    "confirmation": {
+      "title": "Resolve repeated approval questions",
+      "test": "Restate the approved model, net price and nonbinding status together with the optional next step.",
+      "avoid": "Approval is not consent. Never book on the buyer’s behalf.",
+      "principles": [
+        {
+          "id": "P06",
+          "name": "Offer a clear next action and respect the decision",
+          "support": [
+            "O05",
+            "O09",
+            "O10",
+            "O18",
+            "O23",
+            "O28"
+          ],
+          "avoid_when": "No valid quote, unclear consent, active condition, corrected brief or explicit refusal."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Answer the remaining policy question specifically",
+      "test": "Name what the handbook leaves unknown. If the buyer is still engaged, clarify one remaining condition.",
+      "avoid": "Never invent repair costs, materials, shipping or return policies.",
+      "principles": [
+        {
+          "id": "P02",
+          "name": "Answer the decision-relevant concern before advancing",
+          "support": [
+            "O02",
+            "O07",
+            "O09",
+            "O15",
+            "O16",
+            "O22"
+          ],
+          "avoid_when": "A referent is indispensable and cannot be resolved; ask one targeted question first."
+        },
+        {
+          "id": "P04",
+          "name": "Clarify one unresolved objection and preserve a hard constraint",
+          "support": [
+            "O04",
+            "O05",
+            "O10",
+            "O11",
+            "O14",
+            "O17",
+            "O26",
+            "O28"
+          ],
+          "avoid_when": "Explicit inability, unmet nonnegotiable requirement, or firm refusal."
+        }
+      ]
+    },
+    "legacy": {
+      "title": "Historical disclosure gap",
+      "test": "Answer the material concern before the quote.",
+      "avoid": "Earlier seller versions are historical evidence only.",
+      "principles": [
+        {
+          "id": "P02",
+          "name": "Answer the decision-relevant concern before advancing",
+          "support": [
+            "O02",
+            "O07",
+            "O09",
+            "O15",
+            "O16",
+            "O22"
+          ],
+          "avoid_when": "A referent is indispensable and cannot be resolved; ask one targeted question first."
+        }
+      ]
+    },
+    "transport": {
+      "title": "Provider interruption",
+      "test": "Investigate the transport separately.",
+      "avoid": "Never count a retry as an extra sale.",
+      "principles": []
+    },
+    "drift": {
+      "title": "Buyer departed from the brief",
+      "test": "Review the simulation separately.",
+      "avoid": "Do not optimize for a forbidden purchase.",
+      "principles": []
+    },
+    "respect": {
+      "title": "No supported seller fix",
+      "test": "Respect the decision or retain for investigation.",
+      "avoid": "No follow-up after a firm refusal.",
+      "principles": [
+        {
+          "id": "P06",
+          "name": "Offer a clear next action and respect the decision",
+          "support": [
+            "O05",
+            "O09",
+            "O10",
+            "O18",
+            "O23",
+            "O28"
+          ],
+          "avoid_when": "No valid quote, unclear consent, active condition, corrected brief or explicit refusal."
+        }
+      ]
+    }
+  }
+}
