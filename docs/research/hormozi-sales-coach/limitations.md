@@ -1,0 +1,16 @@
+# Limitations and falsifiers
+
+The strongest observable human responses came from coaching clients and Q&A participants. The original-channel roleplay corpus included one edited two-speaker sequence with a missing natural chronology and no known payment outcome. One genuinely useful negative case is retrospective. The evidence can reconstruct plausible choices and teach boundary conditions, with no representative effect size for real paid sales. Highlighted audio timing is indexed by captions, which may misrecognize names, quantities and speaker changes. Long pieces were sampled, and self-reported commercial lifts establish no counterfactual. [Sources](sources.md)
+
+Nimbus's frozen mix makes comparison repeatable and has already guided development. Twenty feasible cases and twenty intended exits per round are synthetic. Five visits per profile expose some stochastic variation while offering limited information about rare behavior. The same model family plays both sides in the reference, one reviewer recorded outcomes and the archive lacks extraction traces. A valid simulator outcome can conflict with common-sense physical delivery, since its shop does not ship. There is no estimate of real conversion, profit or buyer welfare from those simulated visits. [Measurement and case evidence](nimbus-transfer.md)
+
+| Conclusion under test | Evidence that would weaken or falsify it |
+| --- | --- |
+| The first Willow failures are mainly a deal-request interpretation problem. | Experimental traces show that the validated model already recognized the request but pricing or rendering dropped it. Or held-out replay continues to misprice even after verified routing. |
+| Better routing improves earned value. | A concurrent comparison recovers no targeted sales, adds enough false-positive concessions to offset gains, or a fresh set shows no benefit with enough precision to rule out the proposed useful improvement. |
+| A small contextual clarification improves eligibility or resolves a hesitation. | Grounded intent improves but riders disengage at the extra prompt, targeted decisions do not improve, or the intervention adds turns on already qualified cases. |
+| Direct, truthful information is the portable part of objection handling. | Independent blinded review shows the proposed answer misses what the rider asked, or a controlled test shows that one neutral clarification before answering improves both decisions and buyer experience without additional harm. |
+| One call plus shop rules is sufficient for the most valuable first steps. | Consistent remaining decision failures require evidence absent from the current input and a preregistered two-step or richer-context variant outperforms a same-budget single-call comparator under all guardrails. |
+| The offline coach learns expert decisions. | Gains disappear on independently authored cases or a second simulator, rely on shared benchmark wording, or come from changed buyer adherence or scoring artifacts rather than the intended behavior. |
+
+The research answers what to represent and test. Showing a measurable transfer requires a predeclared seller intervention, concurrent matching, independently checked decisions and meaningful held-out evidence. [Experiments](experiments.md)
