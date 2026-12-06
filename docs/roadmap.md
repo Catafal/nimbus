@@ -19,7 +19,7 @@ Use GEPA to improve the seller, starting with a fixed offline sales coach. The c
 
 The answer-first seller merged in PR #8 after it completed five matched rounds. Keep the direct answers for the next iteration. Earned value rose from 16.33 to 24.53 Galleons per visit. [Report 002](../evals/clients/reports/002-question-first.md) · [Issue #6](https://github.com/Catafal/nimbus/issues/6) · [PR #8](https://github.com/Catafal/nimbus/pull/8)
 
-[X01](../evals/coach/x01/REPORT.md) improved first-turn recognition but lost 1.585 G per visit against the concurrent control. Retain answer-first. Investigate contradictory activity updates separately from bargaining. Four interrupted visits cost up to 170 G in this comparison. A future trial should isolate replacement versus withdrawal and preserve strict validation.
+[X01](../evals/coach/x01/REPORT.md) improved first-turn recognition but lost 1.585 G per visit against the concurrent control. Retain answer-first. [X06](../evals/coach/x06/REPORT.md) tested the field-revision rule independently. Both sellers earned every target sale and X06 earned 0.975 G less per visit overall. Keep the frozen seller. Build a separate multi-turn diagnostic for revisions and repeated questions before revisiting this mechanism.
 
 Test gift-recipient qualification separately as X02. Ask who will ride a gift broom and verify that person's experience before quoting. A 90-Galleon Ash booking lacked that evidence in round 010. Use the same scorecard and retain the original buyer and grading rules so the next comparison can isolate the seller change.
 

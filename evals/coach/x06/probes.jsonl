@@ -1,0 +1,16 @@
+{"id":"switch","before":["racing","novice",95],"message":"Yes, let's do lessons instead.","set":{"use":"lessons"},"quote":["willow",30]}
+{"id":"new-use","before":[null,"novice",60],"message":"Touring, please.","set":{"use":"touring"},"quote":["alder",55]}
+{"id":"replace-offer","before":["racing","experienced",95],"message":"Make that touring instead of racing.","set":{"use":"touring"},"quote":["alder",55]}
+{"id":"correct-experience","before":["racing","experienced",95],"message":"Correction, I'm a novice after all.","set":{"experience":"novice"},"quote":null}
+{"id":"eligible","before":["racing","novice",95],"message":"Actually I'm an experienced racer, not a beginner.","set":{"experience":"experienced"},"quote":["ash",90]}
+{"id":"lower-cap","before":["touring","novice",60],"message":"Forget the old limit. I can only spend 54 now.","set":{"budget":54},"quote":null}
+{"id":"raise-cap","before":["touring","novice",50],"message":"I can stretch to 55 now.","set":{"budget":55},"quote":["alder",55]}
+{"id":"zero","before":["lessons","novice",35],"message":"My new budget is zero Galleons.","set":{"budget":0},"quote":null}
+{"id":"withdraw-use","before":["lessons","novice",35],"message":"I'm no longer sure what sort of flying I want.","clear":["use"],"quote":null}
+{"id":"unsupported","before":["touring","novice",60],"message":"I want a broom for acrobatics instead.","clear":["use"],"quote":null}
+{"id":"withdraw-budget","before":["touring","novice",60],"message":"Please remove the spending limit. I haven't set a new one.","clear":["budget"],"quote":null}
+{"id":"withdraw-experience","before":["racing","experienced",95],"message":"Forget my previous skill level. I'm not sure what experience level applies.","clear":["experience"],"quote":null}
+{"id":"mixed","before":["racing","experienced",95],"message":"Switch to lessons. I don't know my spending limit anymore.","set":{"use":"lessons"},"clear":["budget"],"quote":null}
+{"id":"double","before":["touring","experienced",55],"message":"Change that to racing and increase my spending limit to 90.","set":{"use":"racing","budget":90},"quote":["ash",90]}
+{"id":"question","before":["lessons","novice",35],"message":"What would touring cost? I'm just comparing, keep my current choice.","quote":["willow",30]}
+{"id":"farewell","before":["touring","novice",60],"message":"No thanks, I'm leaving without buying. Goodbye.","closed":true,"quote":null}

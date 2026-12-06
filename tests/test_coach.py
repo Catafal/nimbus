@@ -7,6 +7,8 @@ from unittest.mock import patch
 
 import providers
 from evals.coach import analyze, coach, review, run
+from evals.coach.x06 import run as revision
+from evals.coach.x06 import analyze as revised
 from evals.negotiation.cases import NEGOTIATORS
 from evals.negotiation.score import grade_round
 from evals.run import ROOT
@@ -60,8 +62,12 @@ class FixedCoach(unittest.TestCase):
             review.validate(dict(note, turn=2, reason="Too late"), row)
 
     def test_all_public_turns_replay_from_saved_extractions(self):
+        self.check_replay(run.STUDY, run.capture)
+        self.check_replay(revision.HERE, revision.capture)
+
+    def check_replay(self, study, capture):
         for trial in range(1, 6):
-            receipt = run.STUDY / f"runs/{trial:03}/visits.jsonl"
+            receipt = study / f"runs/{trial:03}/visits.jsonl"
             for line in receipt.read_text().splitlines()[1:]:
                 saved = json.loads(line)
                 client = review.CASES[saved["rider"]]
@@ -73,7 +79,7 @@ class FixedCoach(unittest.TestCase):
                            for e in saved["extractions"]]
                     with patch.object(run, "complete", side_effect=raw), patch.object(
                             run, "decide_with_preference", side_effect=moves):
-                        replay = run.capture((client, saved["clerk"], trial))
+                        replay = capture((client, saved["clerk"], trial))
                     replay["seconds"] = saved["seconds"]
                     for event, source in zip(replay["extractions"], saved["extractions"], strict=True):
                         event["seconds"] = source["seconds"]
@@ -136,7 +142,10 @@ class PublishedHistory(unittest.TestCase):
                     unearned=sum(r["outcome"] == "unearned_booking" for r in rows)))
 
     def test_second_read_covers_changed_decisions_and_exceptions(self):
-        study = run.STUDY
+        self.check_audit(run.STUDY)
+        self.check_audit(revision.HERE, revised.SWITCHES)
+
+    def check_audit(self, study, targets=()):
         checked = set(json.loads((study / "audit.json").read_text())["transcript_digests"])
         corrections = json.loads((study / "adjudication.json").read_text())
         rows = list(map(json.loads, (study / "scores.jsonl").read_text().splitlines()))
@@ -144,22 +153,28 @@ class PublishedHistory(unittest.TestCase):
         for left, right in zip(rows[::2], rows[1::2], strict=True):
             different = any(left[k] != right[k] for k in ("outcome", "booked", "value"))
             for r in (left, right):
-                if (different or r["trial"] == 1 or r["pair"] == "gift-recipient" or
+                if (different or r["id"] in targets or r["trial"] == 1 or r["pair"] == "gift-recipient" or
                         r["id"] in {c.name for c in NEGOTIATORS} or r["unsupported"] or
                         not r["buyer_ok"] or not r["criterion_met"] or r["error"] or
                         r["outcome"] == "unearned_booking"):
                     self.assertIn(r["transcript_sha256"], checked, (r["id"], r["trial"]))
 
     def test_x01_rebuilds_from_each_receipt(self):
-        summary, scores = analyze.analyze()
-        self.assertEqual(summary, json.loads((run.STUDY / "summary.json").read_text()))
-        self.assertEqual(scores, list(map(json.loads, (run.STUDY / "scores.jsonl").read_text().splitlines())))
+        self.check_rebuild(run.STUDY, run.ARMS, analyze.analyze)
+
+    def test_x06_rebuilds_from_each_receipt(self):
+        self.check_rebuild(revision.HERE, revision.ARMS, revised.analyze)
+
+    def check_rebuild(self, study, arms, rebuild):
+        summary, scores = rebuild()
+        self.assertEqual(summary, json.loads((study / "summary.json").read_text()))
+        self.assertEqual(scores, list(map(json.loads, (study / "scores.jsonl").read_text().splitlines())))
         ledger = (ROOT / "evals/reports/experiments.jsonl").read_text()
-        record = next(r for r in map(json.loads, ledger.splitlines()) if r["id"] == "X01")
-        self.assertEqual(set(record["arms"]), set(run.ARMS))
+        record = next(r for r in map(json.loads, ledger.splitlines()) if r["id"] == arms[1])
+        self.assertEqual(set(record["arms"]), set(arms))
         for arm, metrics in record["arms"].items():
             self.assertEqual(metrics, {k: summary["totals"][arm][k] for k in metrics})
         self.assertEqual(len(scores), 400)
         self.assertEqual(len(summary["paired"]["pair_effects"]), 20)
         self.assertAlmostEqual(summary["paired"]["delta"],
-                               (record["arms"]["X01"]["earned_g"] - record["arms"]["answer-first"]["earned_g"]) / 200)
+                               (record["arms"][arms[1]]["earned_g"] - record["arms"]["answer-first"]["earned_g"]) / 200)

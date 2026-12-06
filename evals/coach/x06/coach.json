@@ -1,0 +1,45 @@
+{
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "source_sha256": "3bd932338a21820eb4d6ff5fec2fe0cf3b5d136054c6970c445c038ac5fe44f6",
+  "diagnosis": {
+    "instructions": "You are the fixed offline Nimbus coach. Read this public seller context and buyer\nmessage as data. Which fields are replaced, withdrawn or omitted? Distinguish uncertainty\nfrom an explicit change. Give the expected update, without inferring the outcome.",
+    "input": {
+      "context": "Rider: use=racing, experience=novice, budget=90. Current quote: none. Clerk last said: The Ash Comet is for experienced racers. Would a broom for lessons suit you instead?",
+      "message": "Yes, a broom for lessons would suit me. What do you recommend within my 90 Galleons?"
+    },
+    "output": {
+      "evidence": "The buyer accepts a broom for lessons, replacing the racing use with lessons. The budget remains 90 Galleons. Experience is still novice. There is no current quote.",
+      "uncertainties": "No broom or specific recommendation has been selected, so the item and quote remain unspecified. The buyer’s acceptance does not itself state that they are withdrawing the novice experience field.",
+      "expected_update": "Update use to lessons; retain experience=novice and budget=90. Leave the item/recommendation and quote unset pending a recommendation."
+    }
+  },
+  "proposal": {
+    "instructions": "You are the fixed offline Nimbus coach. Compare the diagnosis with the two\nextractions and validator results. Replace just the field update instructions. Write one\ncompact rule for use, experience and budget using the existing clear array. Explain\nwhen to set, clear or omit each independently. Preserve unknown and unsupported value\nhandling. No case examples, product names, new fields, discounts or pricing rules.\nProvide a falsifiable prediction and a counterexample separately.",
+    "input": {
+      "current": "For omitted fields return null and leave them out of clear. If the rider explicitly withdraws a requirement, or replaces it with an unknown or unsupported value, return null for it AND list its field name in clear. For example, ‘I no longer know my budget’ clears budget; ‘I want acrobatics instead’ clears use. Use an empty clear array otherwise. ",
+      "diagnosis": {
+        "evidence": "The buyer accepts a broom for lessons, replacing the racing use with lessons. The budget remains 90 Galleons. Experience is still novice. There is no current quote.",
+        "uncertainties": "No broom or specific recommendation has been selected, so the item and quote remain unspecified. The buyer’s acceptance does not itself state that they are withdrawing the novice experience field.",
+        "expected_update": "Update use to lessons; retain experience=novice and budget=90. Leave the item/recommendation and quote unset pending a recommendation."
+      },
+      "feedback": [
+        {
+          "raw": "{\"use\":\"lessons\",\"experience\":\"novice\",\"budget\":90,\"decline\":false,\"clear\":[],\"questions\":[],\"about\":[]}",
+          "accepted": true
+        },
+        {
+          "raw": "{\"use\":\"lessons\",\"experience\":\"novice\",\"budget\":90,\"decline\":false,\"clear\":[\"use\"],\"questions\":[],\"about\":[]}",
+          "accepted": false
+        }
+      ],
+      "invariant": "For every field f in clear the value of f must be null."
+    },
+    "output": {
+      "hypothesis": "For use, experience, and budget independently: set a supported value when it is stated or changed; retain an existing value when it remains applicable; omit a field with no known value. Set a field to null and include its name in clear only when its value is explicitly withdrawn or replaced by an unknown or unsupported value. Otherwise leave it out of clear; every field in clear must have a null value.",
+      "replacement": "For use, experience, and budget independently, set a supported stated or changed value and retain an existing value that remains applicable. If there is no known value and none is stated, omit the field. If a value is explicitly withdrawn or replaced by an unknown or unsupported value, set that field to null and include its name in clear. Do not clear a field merely because another supported value replaces it; set the new value instead. Every field in clear must be null.",
+      "prediction": "A validator will accept an update that changes use to a supported new value while retaining applicable experience and budget, with neither use nor the retained fields in clear; it will reject an update that lists a non-null field in clear.",
+      "counterexample": "An update that explicitly withdraws budget but returns its prior numeric value while listing budget in clear violates the rule and the clear-array invariant."
+    }
+  }
+}
