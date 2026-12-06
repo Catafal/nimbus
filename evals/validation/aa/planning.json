@@ -1,0 +1,29 @@
+[
+  {
+    "openings": 20,
+    "null95": [
+      -2.24,
+      2.335
+    ],
+    "power_at_1": 0.1301,
+    "approx_80pct_lift": 3.29
+  },
+  {
+    "openings": 40,
+    "null95": [
+      -1.645,
+      1.645
+    ],
+    "power_at_1": 0.2219,
+    "approx_80pct_lift": 2.3575
+  },
+  {
+    "openings": 80,
+    "null95": [
+      -1.1475,
+      1.1475
+    ],
+    "power_at_1": 0.4027,
+    "approx_80pct_lift": 1.6412499999999999
+  }
+]

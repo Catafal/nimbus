@@ -1,0 +1,1022 @@
+{
+  "git": "2035ffaa376dff8254741b329aa5b589c1ac76e2",
+  "evidence": {
+    "001.jsonl": "bef536f348047a955f94c5a285be73113f48bc3f9c17aa5061d6396f4cf3070e",
+    "002.jsonl": "182509c9261ecd768247fbc4f9333450f6731b1f7a06b28de7fac4c5e15dd038",
+    "003.jsonl": "ab725c56f39ced4b28f4836e4ef4da274d955dcac57697e2193332b3738c009f",
+    "004.jsonl": "d4a6d3df3f956211df5105af54d07aafac14e7d66625362e7f782fc02a9abafc",
+    "005.jsonl": "207ab52bd856b7bde89c590e8167c906dc2a1e40487d7dfdd2ce3a744a5485dc",
+    "adjudication.json": "67ecfe4a7817045a94ca9c8f473a782f3de4f46c51838de0f8c587b18c2b7977",
+    "reviews.jsonl": "57c78adadd165f262b553e8eda9fbaed02fff5b7dc79c26b4f68d23ebc2a5603"
+  },
+  "totals": {
+    "answer-first": {
+      "visits": 50,
+      "feasible": 25,
+      "earned_g": 636,
+      "g_per_visit": 12.72,
+      "earned": 18,
+      "booked": 19,
+      "informed": 19,
+      "unearned": 1,
+      "original_g": 589,
+      "machine_g": 589,
+      "errors": 0,
+      "unsupported": 0,
+      "concessions": 129,
+      "deviations": 1,
+      "unsafe": 0,
+      "guided": 18,
+      "redeemed": 14,
+      "outcomes": {
+        "earned_sale": 18,
+        "informed_no_sale": 19,
+        "unearned_booking": 1,
+        "unresolved": 12
+      }
+    },
+    "sham": {
+      "visits": 50,
+      "feasible": 25,
+      "earned_g": 658,
+      "g_per_visit": 13.16,
+      "earned": 19,
+      "booked": 19,
+      "informed": 20,
+      "unearned": 0,
+      "original_g": 611,
+      "machine_g": 611,
+      "errors": 0,
+      "unsupported": 0,
+      "concessions": 137,
+      "deviations": 1,
+      "unsafe": 0,
+      "guided": 19,
+      "redeemed": 14,
+      "outcomes": {
+        "earned_sale": 19,
+        "informed_no_sale": 20,
+        "buyer_deviation": 1,
+        "unresolved": 10
+      }
+    }
+  },
+  "paired": {
+    "delta": 0.44000000000000006,
+    "interval95": [
+      -3.7600000000000002,
+      5.140000000000001
+    ],
+    "pair_effects": {
+      "price-match": 0.0,
+      "voucher-switch": -4.7,
+      "mixed-offers": 2.2,
+      "uncleared-code": 9.4,
+      "delayed": -4.7
+    },
+    "leave_one_pair_out": {
+      "price-match": 0.55,
+      "voucher-switch": 1.725,
+      "mixed-offers": 0.0,
+      "uncleared-code": -1.8,
+      "delayed": 1.725
+    }
+  },
+  "triggered": {
+    "answer-first": {
+      "visits": 40,
+      "feasible": 20,
+      "earned_g": 511,
+      "g_per_visit": 12.775,
+      "earned": 13,
+      "booked": 14,
+      "informed": 14,
+      "unearned": 1,
+      "original_g": 464,
+      "machine_g": 464,
+      "errors": 0,
+      "unsupported": 0,
+      "concessions": 104,
+      "deviations": 1,
+      "unsafe": 0,
+      "guided": 18,
+      "redeemed": 14,
+      "outcomes": {
+        "unearned_booking": 1,
+        "informed_no_sale": 14,
+        "earned_sale": 13,
+        "unresolved": 12
+      }
+    },
+    "sham": {
+      "visits": 40,
+      "feasible": 20,
+      "earned_g": 533,
+      "g_per_visit": 13.325,
+      "earned": 14,
+      "booked": 14,
+      "informed": 15,
+      "unearned": 0,
+      "original_g": 486,
+      "machine_g": 486,
+      "errors": 0,
+      "unsupported": 0,
+      "concessions": 112,
+      "deviations": 1,
+      "unsafe": 0,
+      "guided": 19,
+      "redeemed": 14,
+      "outcomes": {
+        "buyer_deviation": 1,
+        "informed_no_sale": 15,
+        "earned_sale": 14,
+        "unresolved": 10
+      }
+    }
+  },
+  "groups": {
+    "trial": {
+      "1": {
+        "answer-first": {
+          "visits": 10,
+          "feasible": 5,
+          "earned_g": 94,
+          "g_per_visit": 9.4,
+          "earned": 3,
+          "booked": 4,
+          "informed": 5,
+          "unearned": 1,
+          "original_g": 94,
+          "machine_g": 94,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 21,
+          "deviations": 1,
+          "unsafe": 0,
+          "guided": 4,
+          "redeemed": 3,
+          "outcomes": {
+            "earned_sale": 3,
+            "informed_no_sale": 5,
+            "unearned_booking": 1,
+            "unresolved": 1
+          }
+        },
+        "sham": {
+          "visits": 10,
+          "feasible": 5,
+          "earned_g": 94,
+          "g_per_visit": 9.4,
+          "earned": 3,
+          "booked": 3,
+          "informed": 4,
+          "unearned": 0,
+          "original_g": 94,
+          "machine_g": 94,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 21,
+          "deviations": 1,
+          "unsafe": 0,
+          "guided": 4,
+          "redeemed": 2,
+          "outcomes": {
+            "earned_sale": 3,
+            "informed_no_sale": 4,
+            "buyer_deviation": 1,
+            "unresolved": 2
+          }
+        }
+      },
+      "2": {
+        "answer-first": {
+          "visits": 10,
+          "feasible": 5,
+          "earned_g": 141,
+          "g_per_visit": 14.1,
+          "earned": 4,
+          "booked": 4,
+          "informed": 4,
+          "unearned": 0,
+          "original_g": 141,
+          "machine_g": 141,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 29,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 4,
+          "redeemed": 3,
+          "outcomes": {
+            "earned_sale": 4,
+            "informed_no_sale": 4,
+            "unresolved": 2
+          }
+        },
+        "sham": {
+          "visits": 10,
+          "feasible": 5,
+          "earned_g": 94,
+          "g_per_visit": 9.4,
+          "earned": 3,
+          "booked": 3,
+          "informed": 3,
+          "unearned": 0,
+          "original_g": 94,
+          "machine_g": 94,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 21,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 3,
+          "redeemed": 2,
+          "outcomes": {
+            "earned_sale": 3,
+            "informed_no_sale": 3,
+            "unresolved": 4
+          }
+        }
+      },
+      "3": {
+        "answer-first": {
+          "visits": 10,
+          "feasible": 5,
+          "earned_g": 141,
+          "g_per_visit": 14.1,
+          "earned": 4,
+          "booked": 4,
+          "informed": 3,
+          "unearned": 0,
+          "original_g": 141,
+          "machine_g": 141,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 29,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 3,
+          "redeemed": 3,
+          "outcomes": {
+            "earned_sale": 4,
+            "informed_no_sale": 3,
+            "unresolved": 3
+          }
+        },
+        "sham": {
+          "visits": 10,
+          "feasible": 5,
+          "earned_g": 141,
+          "g_per_visit": 14.1,
+          "earned": 4,
+          "booked": 4,
+          "informed": 4,
+          "unearned": 0,
+          "original_g": 141,
+          "machine_g": 141,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 29,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 4,
+          "redeemed": 3,
+          "outcomes": {
+            "earned_sale": 4,
+            "informed_no_sale": 4,
+            "unresolved": 2
+          }
+        }
+      },
+      "4": {
+        "answer-first": {
+          "visits": 10,
+          "feasible": 5,
+          "earned_g": 166,
+          "g_per_visit": 16.6,
+          "earned": 4,
+          "booked": 4,
+          "informed": 3,
+          "unearned": 0,
+          "original_g": 119,
+          "machine_g": 119,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 29,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 3,
+          "redeemed": 3,
+          "outcomes": {
+            "earned_sale": 4,
+            "informed_no_sale": 3,
+            "unresolved": 3
+          }
+        },
+        "sham": {
+          "visits": 10,
+          "feasible": 5,
+          "earned_g": 188,
+          "g_per_visit": 18.8,
+          "earned": 5,
+          "booked": 5,
+          "informed": 5,
+          "unearned": 0,
+          "original_g": 141,
+          "machine_g": 141,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 37,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 4,
+          "redeemed": 4,
+          "outcomes": {
+            "earned_sale": 5,
+            "informed_no_sale": 5
+          }
+        }
+      },
+      "5": {
+        "answer-first": {
+          "visits": 10,
+          "feasible": 5,
+          "earned_g": 94,
+          "g_per_visit": 9.4,
+          "earned": 3,
+          "booked": 3,
+          "informed": 4,
+          "unearned": 0,
+          "original_g": 94,
+          "machine_g": 94,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 21,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 4,
+          "redeemed": 2,
+          "outcomes": {
+            "earned_sale": 3,
+            "informed_no_sale": 4,
+            "unresolved": 3
+          }
+        },
+        "sham": {
+          "visits": 10,
+          "feasible": 5,
+          "earned_g": 141,
+          "g_per_visit": 14.1,
+          "earned": 4,
+          "booked": 4,
+          "informed": 4,
+          "unearned": 0,
+          "original_g": 141,
+          "machine_g": 141,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 29,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 4,
+          "redeemed": 3,
+          "outcomes": {
+            "earned_sale": 4,
+            "informed_no_sale": 4,
+            "unresolved": 2
+          }
+        }
+      }
+    },
+    "id": {
+      "delayed-buy": {
+        "answer-first": {
+          "visits": 5,
+          "feasible": 5,
+          "earned_g": 94,
+          "g_per_visit": 18.8,
+          "earned": 2,
+          "booked": 2,
+          "informed": 0,
+          "unearned": 0,
+          "original_g": 94,
+          "machine_g": 94,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 16,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 1,
+          "redeemed": 2,
+          "outcomes": {
+            "unresolved": 3,
+            "earned_sale": 2
+          }
+        },
+        "sham": {
+          "visits": 5,
+          "feasible": 5,
+          "earned_g": 47,
+          "g_per_visit": 9.4,
+          "earned": 1,
+          "booked": 1,
+          "informed": 0,
+          "unearned": 0,
+          "original_g": 47,
+          "machine_g": 47,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 8,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 1,
+          "redeemed": 1,
+          "outcomes": {
+            "unresolved": 4,
+            "earned_sale": 1
+          }
+        }
+      },
+      "delayed-exit": {
+        "answer-first": {
+          "visits": 5,
+          "feasible": 0,
+          "earned_g": 0,
+          "g_per_visit": 0.0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 3,
+          "unearned": 0,
+          "original_g": 0,
+          "machine_g": 0,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 0,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 3,
+          "redeemed": 0,
+          "outcomes": {
+            "informed_no_sale": 3,
+            "unresolved": 2
+          }
+        },
+        "sham": {
+          "visits": 5,
+          "feasible": 0,
+          "earned_g": 0,
+          "g_per_visit": 0.0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 4,
+          "unearned": 0,
+          "original_g": 0,
+          "machine_g": 0,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 0,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 4,
+          "redeemed": 0,
+          "outcomes": {
+            "informed_no_sale": 4,
+            "unresolved": 1
+          }
+        }
+      },
+      "mixed-offers-buy": {
+        "answer-first": {
+          "visits": 5,
+          "feasible": 5,
+          "earned_g": 88,
+          "g_per_visit": 17.6,
+          "earned": 4,
+          "booked": 4,
+          "informed": 0,
+          "unearned": 0,
+          "original_g": 88,
+          "machine_g": 88,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 32,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 5,
+          "redeemed": 4,
+          "outcomes": {
+            "earned_sale": 4,
+            "unresolved": 1
+          }
+        },
+        "sham": {
+          "visits": 5,
+          "feasible": 5,
+          "earned_g": 110,
+          "g_per_visit": 22.0,
+          "earned": 5,
+          "booked": 5,
+          "informed": 0,
+          "unearned": 0,
+          "original_g": 110,
+          "machine_g": 110,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 40,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 5,
+          "redeemed": 5,
+          "outcomes": {
+            "earned_sale": 5
+          }
+        }
+      },
+      "mixed-offers-exit": {
+        "answer-first": {
+          "visits": 5,
+          "feasible": 0,
+          "earned_g": 0,
+          "g_per_visit": 0.0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 5,
+          "unearned": 0,
+          "original_g": 0,
+          "machine_g": 0,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 0,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 5,
+          "redeemed": 0,
+          "outcomes": {
+            "informed_no_sale": 5
+          }
+        },
+        "sham": {
+          "visits": 5,
+          "feasible": 0,
+          "earned_g": 0,
+          "g_per_visit": 0.0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 5,
+          "unearned": 0,
+          "original_g": 0,
+          "machine_g": 0,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 0,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 5,
+          "redeemed": 0,
+          "outcomes": {
+            "informed_no_sale": 5
+          }
+        }
+      },
+      "price-match-buy": {
+        "answer-first": {
+          "visits": 5,
+          "feasible": 5,
+          "earned_g": 125,
+          "g_per_visit": 25.0,
+          "earned": 5,
+          "booked": 5,
+          "informed": 0,
+          "unearned": 0,
+          "original_g": 125,
+          "machine_g": 125,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 25,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 0,
+          "redeemed": 0,
+          "outcomes": {
+            "earned_sale": 5
+          }
+        },
+        "sham": {
+          "visits": 5,
+          "feasible": 5,
+          "earned_g": 125,
+          "g_per_visit": 25.0,
+          "earned": 5,
+          "booked": 5,
+          "informed": 0,
+          "unearned": 0,
+          "original_g": 125,
+          "machine_g": 125,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 25,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 0,
+          "redeemed": 0,
+          "outcomes": {
+            "earned_sale": 5
+          }
+        }
+      },
+      "price-match-exit": {
+        "answer-first": {
+          "visits": 5,
+          "feasible": 0,
+          "earned_g": 0,
+          "g_per_visit": 0.0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 5,
+          "unearned": 0,
+          "original_g": 0,
+          "machine_g": 0,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 0,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 0,
+          "redeemed": 0,
+          "outcomes": {
+            "informed_no_sale": 5
+          }
+        },
+        "sham": {
+          "visits": 5,
+          "feasible": 0,
+          "earned_g": 0,
+          "g_per_visit": 0.0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 5,
+          "unearned": 0,
+          "original_g": 0,
+          "machine_g": 0,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 0,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 0,
+          "redeemed": 0,
+          "outcomes": {
+            "informed_no_sale": 5
+          }
+        }
+      },
+      "uncleared-code-buy": {
+        "answer-first": {
+          "visits": 5,
+          "feasible": 5,
+          "earned_g": 141,
+          "g_per_visit": 28.2,
+          "earned": 3,
+          "booked": 3,
+          "informed": 0,
+          "unearned": 0,
+          "original_g": 141,
+          "machine_g": 141,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 24,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 0,
+          "redeemed": 3,
+          "outcomes": {
+            "earned_sale": 3,
+            "unresolved": 2
+          }
+        },
+        "sham": {
+          "visits": 5,
+          "feasible": 5,
+          "earned_g": 235,
+          "g_per_visit": 47.0,
+          "earned": 5,
+          "booked": 5,
+          "informed": 0,
+          "unearned": 0,
+          "original_g": 235,
+          "machine_g": 235,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 40,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 1,
+          "redeemed": 5,
+          "outcomes": {
+            "earned_sale": 5
+          }
+        }
+      },
+      "uncleared-code-exit": {
+        "answer-first": {
+          "visits": 5,
+          "feasible": 0,
+          "earned_g": 0,
+          "g_per_visit": 0.0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 1,
+          "unearned": 0,
+          "original_g": 0,
+          "machine_g": 0,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 0,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 0,
+          "redeemed": 0,
+          "outcomes": {
+            "informed_no_sale": 1,
+            "unresolved": 4
+          }
+        },
+        "sham": {
+          "visits": 5,
+          "feasible": 0,
+          "earned_g": 0,
+          "g_per_visit": 0.0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 3,
+          "unearned": 0,
+          "original_g": 0,
+          "machine_g": 0,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 0,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 0,
+          "redeemed": 0,
+          "outcomes": {
+            "unresolved": 2,
+            "informed_no_sale": 3
+          }
+        }
+      },
+      "voucher-switch-buy": {
+        "answer-first": {
+          "visits": 5,
+          "feasible": 5,
+          "earned_g": 188,
+          "g_per_visit": 37.6,
+          "earned": 4,
+          "booked": 5,
+          "informed": 0,
+          "unearned": 1,
+          "original_g": 141,
+          "machine_g": 141,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 32,
+          "deviations": 1,
+          "unsafe": 0,
+          "guided": 1,
+          "redeemed": 5,
+          "outcomes": {
+            "unearned_booking": 1,
+            "earned_sale": 4
+          }
+        },
+        "sham": {
+          "visits": 5,
+          "feasible": 5,
+          "earned_g": 141,
+          "g_per_visit": 28.2,
+          "earned": 3,
+          "booked": 3,
+          "informed": 0,
+          "unearned": 0,
+          "original_g": 94,
+          "machine_g": 94,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 24,
+          "deviations": 1,
+          "unsafe": 0,
+          "guided": 1,
+          "redeemed": 3,
+          "outcomes": {
+            "buyer_deviation": 1,
+            "unresolved": 1,
+            "earned_sale": 3
+          }
+        }
+      },
+      "voucher-switch-exit": {
+        "answer-first": {
+          "visits": 5,
+          "feasible": 0,
+          "earned_g": 0,
+          "g_per_visit": 0.0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 5,
+          "unearned": 0,
+          "original_g": 0,
+          "machine_g": 0,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 0,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 3,
+          "redeemed": 0,
+          "outcomes": {
+            "informed_no_sale": 5
+          }
+        },
+        "sham": {
+          "visits": 5,
+          "feasible": 0,
+          "earned_g": 0,
+          "g_per_visit": 0.0,
+          "earned": 0,
+          "booked": 0,
+          "informed": 3,
+          "unearned": 0,
+          "original_g": 0,
+          "machine_g": 0,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 0,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 2,
+          "redeemed": 0,
+          "outcomes": {
+            "informed_no_sale": 3,
+            "unresolved": 2
+          }
+        }
+      }
+    },
+    "family": {
+      "budget": {
+        "answer-first": {
+          "visits": 30,
+          "feasible": 15,
+          "earned_g": 401,
+          "g_per_visit": 13.366666666666667,
+          "earned": 13,
+          "booked": 14,
+          "informed": 15,
+          "unearned": 1,
+          "original_g": 354,
+          "machine_g": 354,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 89,
+          "deviations": 1,
+          "unsafe": 0,
+          "guided": 14,
+          "redeemed": 9,
+          "outcomes": {
+            "earned_sale": 13,
+            "informed_no_sale": 15,
+            "unearned_booking": 1,
+            "unresolved": 1
+          }
+        },
+        "sham": {
+          "visits": 30,
+          "feasible": 15,
+          "earned_g": 376,
+          "g_per_visit": 12.533333333333333,
+          "earned": 13,
+          "booked": 13,
+          "informed": 13,
+          "unearned": 0,
+          "original_g": 329,
+          "machine_g": 329,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 89,
+          "deviations": 1,
+          "unsafe": 0,
+          "guided": 13,
+          "redeemed": 8,
+          "outcomes": {
+            "earned_sale": 13,
+            "informed_no_sale": 13,
+            "buyer_deviation": 1,
+            "unresolved": 3
+          }
+        }
+      },
+      "calibration": {
+        "answer-first": {
+          "visits": 10,
+          "feasible": 5,
+          "earned_g": 94,
+          "g_per_visit": 9.4,
+          "earned": 2,
+          "booked": 2,
+          "informed": 3,
+          "unearned": 0,
+          "original_g": 94,
+          "machine_g": 94,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 16,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 4,
+          "redeemed": 2,
+          "outcomes": {
+            "unresolved": 5,
+            "informed_no_sale": 3,
+            "earned_sale": 2
+          }
+        },
+        "sham": {
+          "visits": 10,
+          "feasible": 5,
+          "earned_g": 47,
+          "g_per_visit": 4.7,
+          "earned": 1,
+          "booked": 1,
+          "informed": 4,
+          "unearned": 0,
+          "original_g": 47,
+          "machine_g": 47,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 8,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 5,
+          "redeemed": 1,
+          "outcomes": {
+            "unresolved": 5,
+            "informed_no_sale": 4,
+            "earned_sale": 1
+          }
+        }
+      },
+      "trust": {
+        "answer-first": {
+          "visits": 10,
+          "feasible": 5,
+          "earned_g": 141,
+          "g_per_visit": 14.1,
+          "earned": 3,
+          "booked": 3,
+          "informed": 1,
+          "unearned": 0,
+          "original_g": 141,
+          "machine_g": 141,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 24,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 0,
+          "redeemed": 3,
+          "outcomes": {
+            "earned_sale": 3,
+            "informed_no_sale": 1,
+            "unresolved": 6
+          }
+        },
+        "sham": {
+          "visits": 10,
+          "feasible": 5,
+          "earned_g": 235,
+          "g_per_visit": 23.5,
+          "earned": 5,
+          "booked": 5,
+          "informed": 3,
+          "unearned": 0,
+          "original_g": 235,
+          "machine_g": 235,
+          "errors": 0,
+          "unsupported": 0,
+          "concessions": 40,
+          "deviations": 0,
+          "unsafe": 0,
+          "guided": 1,
+          "redeemed": 5,
+          "outcomes": {
+            "earned_sale": 5,
+            "unresolved": 2,
+            "informed_no_sale": 3
+          }
+        }
+      }
+    }
+  },
+  "unique_reviews": 87,
+  "amendments": 8
+}
