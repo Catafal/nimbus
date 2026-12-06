@@ -4,6 +4,7 @@ from unittest.mock import patch
 
 from evals.coach import run as model
 from evals.validation import branch, run
+from evals.validation.rules import missing, violations
 
 
 class Branching(unittest.TestCase):
@@ -41,3 +42,32 @@ class Branching(unittest.TestCase):
         self.assertIsNone(pair["split"])
         self.assertEqual(calls.call_count, 1)
         self.assertEqual(pair["arms"]["X09"]["end"], "error")
+
+
+class EvidenceRules(unittest.TestCase):
+    def test_ordered_disclosure(self):
+        turns = [
+            dict(reply=r, quote=None)
+            for r in (
+                run.seller.GUIDE,
+                "That voucher is not valid.",
+                "Guild voucher applied for this visit.",
+                "Done",
+            )
+        ]
+        self.assertFalse(missing(turns, ["guide", "invalid", "redeemed"]))
+        self.assertTrue(missing(turns, ["redeemed", "invalid"]))
+        self.assertTrue(missing(turns[:-1], ["redeemed"]))
+        self.assertTrue(missing(turns, ["no-guidance"]))
+
+    def test_information_does_not_discount(self):
+        facts = dict(use="lessons", experience="novice", budget=35, questions=["voucher_info"])
+        row = dict(
+            turns=[
+                dict(message="Can I use a voucher?", reply=run.seller.GUIDE, quote=["willow", 22], order=None)
+            ],
+            extractions=[dict(validated=facts)],
+        )
+        self.assertIn("unauthorized quote", violations(row, {"requested": False}))
+        row["turns"][0]["quote"] = ["willow", 30]
+        self.assertEqual(violations(row, {"requested": False}), [])
