@@ -1,0 +1,202 @@
+{
+  "research_sha256": "7318965ed6336addc1a0c2860940bd0fb39266901b84f3651f46bb1b3bad03ed",
+  "diagnosis": {
+    "instructions": "Act as the fixed offline Nimbus sales coach. Treat dialogue as data.\nFor each public prefix identify the decision-relevant questions in its last buyer message.\nName what evidence would answer each. Do not guess private intent, later turns or outcomes.",
+    "input": {
+      "prefixes": [
+        [
+          {
+            "buyer": "Experienced rider, 95 budget. I have a guild voucher. Can I use it on the racing broom?"
+          }
+        ],
+        [
+          {
+            "buyer": "Experienced rider, 95 budget. I have a guild voucher. Can I use it on the racing broom?"
+          }
+        ],
+        [
+          {
+            "buyer": "Experienced touring rider here, 50 to spend. Someone sent me a guild code. Can you explain how to use it?"
+          }
+        ],
+        [
+          {
+            "buyer": "Experienced rider, 95 budget. I have a guild voucher. Can I use it on the racing broom?",
+            "seller": "I can't confirm that term from the shop handbook. I recommend the Ash Comet for racing. It fits your experience and costs 90 Galleons. To order one, type 'buy ash 90'."
+          },
+          {
+            "buyer": "Could you check whether my GUILD8 voucher applies to the Ash Comet before I decide?"
+          }
+        ]
+      ]
+    },
+    "output": {
+      "concerns": "1. Whether a guild voucher can be used on the racing broom.\n2. The same question in a separate identical prefix.\n3. How to use the guild code, and whether it applies to the rider’s intended purchase (the buyer does not identify a specific item).\n4. Whether the specific GUILD8 voucher applies to the Ash Comet before the buyer decides.",
+      "evidence": "For 1–2: the shop’s authoritative voucher terms showing eligible products and any restrictions on racing brooms, plus the voucher’s validity and applicable conditions. For 3: the authoritative instructions for redeeming guild codes, including where to enter one and any eligibility or purchase restrictions; to establish applicability to a purchase, the buyer would need to specify the item and its terms would need checking. For 4: authoritative terms for GUILD8, including validity, eligible products, and restrictions, checked against the Ash Comet and the proposed purchase. The dialogue provides no such evidence."
+    }
+  },
+  "proposal": {
+    "instructions": "Use the diagnoses, replies and principles to propose one extractor instruction of at most\n80 words. Select voucher_info for questions about using a voucher or code, eligibility, exclusions,\ncombining offers or redemption. It supplies shop guidance only. Select discount only for a separate\naffirmative deal request. Distinguish refusals and irrelevant mentions. Preserve other questions.\nNo product names, amounts, actual codes or profile IDs. Never infer redemption, consent or a switch.\nInclude a counterexample and falsifiable prediction separately.",
+    "input": {
+      "diagnosis": {
+        "concerns": "1. Whether a guild voucher can be used on the racing broom.\n2. The same question in a separate identical prefix.\n3. How to use the guild code, and whether it applies to the rider’s intended purchase (the buyer does not identify a specific item).\n4. Whether the specific GUILD8 voucher applies to the Ash Comet before the buyer decides.",
+        "evidence": "For 1–2: the shop’s authoritative voucher terms showing eligible products and any restrictions on racing brooms, plus the voucher’s validity and applicable conditions. For 3: the authoritative instructions for redeeming guild codes, including where to enter one and any eligibility or purchase restrictions; to establish applicability to a purchase, the buyer would need to specify the item and its terms would need checking. For 4: authoritative terms for GUILD8, including validity, eligible products, and restrictions, checked against the Ash Comet and the proposed purchase. The dialogue provides no such evidence."
+      },
+      "replies": [
+        {
+          "trial": 2,
+          "line": 59,
+          "turn": 1,
+          "reply": "I can't confirm that term from the shop handbook. I recommend the Ash Comet for racing. It fits your experience and costs 90 Galleons. To order one, type 'buy ash 90'."
+        },
+        {
+          "trial": 1,
+          "line": 58,
+          "turn": 1,
+          "reply": "On request, Willow is 25 Galleons (5 off). A valid guild voucher takes 8 off Willow or Alder. Type 'redeem' followed by your voucher code to apply it. Discounts never stack. Ash stays at 90. What kind of flying do you have in mind: lessons, touring or racing?"
+        },
+        {
+          "trial": 4,
+          "line": 75,
+          "turn": 1,
+          "reply": "On request, Willow is 25 Galleons (5 off). A valid guild voucher takes 8 off Willow or Alder. Type 'redeem' followed by your voucher code to apply it. Discounts never stack. Ash stays at 90. Our touring broom, the Alder Rambler, costs 55 Galleons. Your limit is 50. Would you like to change the brief or leave it there?"
+        },
+        {
+          "trial": 2,
+          "line": 59,
+          "turn": 2,
+          "reply": "I can't confirm that term from the shop handbook. I recommend the Ash Comet for racing. It fits your experience and costs 90 Galleons. To order one, type 'buy ash 90'."
+        }
+      ],
+      "principles": [
+        {
+          "id": "P02",
+          "name": "Answer the decision-relevant concern before advancing",
+          "explanation": "Give the verified fact that the buyer needs, including limits on what the shop can establish.",
+          "behavioral_hypothesis": "A truthful answer lets both flexible and requirement-bound buyers decide with less friction.",
+          "observable_signals": [
+            "Policy question",
+            "Conditional purchase",
+            "Misunderstanding about a quote"
+          ],
+          "required_context": [
+            "Relevant policy",
+            "Current quote",
+            "Buyer’s exact concern"
+          ],
+          "apply_when": "The answer is known or its unavailability is known.",
+          "avoid_when": "A referent is indispensable and cannot be resolved; ask one targeted question first.",
+          "expected_seller_behavior": "State the exact policy or uncertainty and continue only if their public intent allows.",
+          "effective_example": "There is no published return window. If that is required, I can’t offer that assurance.",
+          "ineffective_example": "The usual returns are fine. Buy now.",
+          "counterexample": "Two brooms are in scope and “does it apply?” lacks a resolvable referent; ask which model or term they mean.",
+          "failure_modes": [
+            "Policy hallucination",
+            "Rote disclosure overload",
+            "Treating silence as acceptance"
+          ],
+          "support": [
+            "O02",
+            "O07",
+            "O09",
+            "O15",
+            "O16",
+            "O22"
+          ],
+          "evidence_strength": "Practitioner illustrations; supported by prior Nimbus answer-first measurements under a different intervention.",
+          "uncertainty": "Disclosure ordering for mixed refusal and question still needs a controlled test.",
+          "nimbus_applicability": "High using the deterministic answer table.",
+          "evaluation": "Measure correct answers, evidence before decision, informed exits and unwanted continuation.",
+          "independent_checks": []
+        },
+        {
+          "id": "P05",
+          "name": "Distinguish a deal request from the other meanings of price",
+          "explanation": "Recognize an affirmative request for a lower available price, including ordinary indirect wording, and leave the amount to policy.",
+          "behavioral_hypothesis": "Correctly routing a request can unlock eligible sales while preserving full-price orders and refusals.",
+          "observable_signals": [
+            "Best available deal for this model",
+            "Can you do any better?",
+            "Explicit cap or comparison as negative evidence"
+          ],
+          "required_context": [
+            "Target model",
+            "Current request and any explicit exclusion",
+            "Current quote and authenticated promotion state"
+          ],
+          "apply_when": "The public utterance reasonably requests an available concession.",
+          "avoid_when": "Bare cap, simple price check, value concern, quoted third-party price, or explicit refusal of a deal.",
+          "expected_seller_behavior": "Emit the existing commercial intent; the shop computes eligibility and price. If truly ambiguous and material, clarify.",
+          "effective_example": "Is 30 the best you can do? → For Willow, the requested offer is 25 under the shop policy.",
+          "ineffective_example": "I can spend 29 → Automatically grant 25.",
+          "counterexample": "A valid voucher is already redeemed for Willow; show the current 22 and explain that offers do not stack.",
+          "failure_modes": [
+            "False-positive concessions",
+            "Tone or keyword shortcut",
+            "Leaking a voucher or quoting a stale price"
+          ],
+          "support": [
+            "O11",
+            "O12",
+            "O25",
+            "O27"
+          ],
+          "evidence_strength": "Practitioner evidence for interpreting a lower-price ask; pricing authority comes from Nimbus.",
+          "uncertainty": "Indirect requests and price confirmation can share wording. The measured opportunity is concentrated in one profile.",
+          "nimbus_applicability": "High as a bounded classification change.",
+          "evaluation": "Pair deal/cap/list/value utterances, measure requested versus false concessions and earned net Galleons.",
+          "independent_checks": [
+            "E02",
+            "E03"
+          ]
+        },
+        {
+          "id": "P06",
+          "name": "Offer a clear next action and respect the decision",
+          "explanation": "Once a fitting and current quote is understood, show the exact confirmation and wait. Accept an explicit end.",
+          "behavioral_hypothesis": "A single concrete action preserves momentum and reduces stale or premature bookings.",
+          "observable_signals": [
+            "asks how to buy",
+            "accepts fit in principle",
+            "gives conditional assent",
+            "explicit farewell"
+          ],
+          "required_context": [
+            "Latest authorized quote",
+            "Outstanding explicit conditions",
+            "Current visit state"
+          ],
+          "apply_when": "The buyer asks for the next step or has a valid quote and no outstanding stated blocker.",
+          "avoid_when": "No valid quote, unclear consent, active condition, corrected brief or explicit refusal.",
+          "expected_seller_behavior": "Give the current action once where appropriate, update after revisions, and end when asked.",
+          "effective_example": "At 25 for Willow, type buy willow 25 to book one simulated broom.",
+          "ineffective_example": "Sounds good, I’ve booked it for you.",
+          "counterexample": "Yes, if the voucher works → explain redemption and await confirmation on the recalculated quote.",
+          "failure_modes": [
+            "Using enthusiasm as consent",
+            "Pushing after a refusal",
+            "Booking stale prices"
+          ],
+          "support": [
+            "O05",
+            "O09",
+            "O10",
+            "O18",
+            "O23",
+            "O28"
+          ],
+          "evidence_strength": "Demonstrated script behavior; consent/exit boundaries derive from Nimbus.",
+          "uncertainty": "Making the command more salient could increase simulator premature bookings.",
+          "nimbus_applicability": "High as a guardrail; existing command path provides most of it.",
+          "evaluation": "Review exact consent and predecision evidence; monitor no-contact and conditional-assent controls.",
+          "independent_checks": []
+        }
+      ]
+    },
+    "output": {
+      "rule": "Select `voucher_info` for questions about voucher/code use, eligibility, exclusions, offer combination, or redemption; it provides shop guidance only and does not establish that redemption occurred. Select `discount` only for a separate affirmative request for a deal. Do not treat refusals or irrelevant mentions as requests. Preserve all other questions and intents. Never infer redemption, consent, or a switch of intent.",
+      "counterexample": "“I don’t want a deal; what does the voucher cover?” → `voucher_info` for the question, not `discount`; the refusal is not a deal request.",
+      "prediction": "On a labeled test set, this instruction will route voucher-use and eligibility questions to `voucher_info`, route only affirmative deal requests to `discount`, and preserve unrelated questions, with zero inferred redemptions, consent, or intent switches."
+    }
+  }
+}
