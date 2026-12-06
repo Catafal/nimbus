@@ -4,7 +4,11 @@ from unittest.mock import patch
 
 from evals.coach import run as model
 from evals.validation import branch, run
+from evals.validation.analyze import analyze, render
+from evals.validation.history import history
+from evals.validation.power import power
 from evals.validation.rules import missing, violations
+from evals.validation.seal import manifest
 
 
 class Branching(unittest.TestCase):
@@ -71,3 +75,42 @@ class EvidenceRules(unittest.TestCase):
         self.assertIn("unauthorized quote", violations(row, {"requested": False}))
         row["turns"][0]["quote"] = ["willow", 30]
         self.assertEqual(violations(row, {"requested": False}), [])
+
+
+class ValidationArchive(unittest.TestCase):
+    def test_sealed_cases_and_planning(self):
+        root = run.HERE
+        self.assertEqual(manifest(), json.loads((root / "seal.json").read_text()))
+        self.assertEqual(history(), json.loads((root / "history.json").read_text()))
+        self.assertEqual(power(), json.loads((root / "aa/planning.json").read_text()))
+
+    def test_replay_every_pair(self):
+        records = {
+            r["id"]: r
+            for r in map(json.loads, (run.ROOT / "evals/reports/experiments.jsonl").read_text().splitlines())
+        }
+        for phase, size in [("aa", 10), ("holdout", 40)]:
+            with self.subTest(phase=phase):
+                root = run.HERE / phase
+                summary, rows = analyze(phase)
+                self.assertEqual(json.dumps(summary, indent=2) + "\n", (root / "summary.json").read_text())
+                self.assertEqual(
+                    rows, list(map(json.loads, (root / "scores.jsonl").read_text().splitlines()))
+                )
+                self.assertEqual(render(phase, rows), (root / "SCORECARD.md").read_text())
+                self.assertEqual(len(rows), size * 10)
+                self.assertEqual(len(summary["paired"]["pair_effects"]), size // 2)
+                record = records["V01-" + phase]
+                self.assertEqual(record["capture"], summary["git"])
+                for arm, totals in summary["totals"].items():
+                    self.assertEqual(totals["visits"], size * 5)
+                    self.assertEqual(record["arms"][arm], {k: totals[k] for k in record["arms"][arm]})
+                    self.assertTrue(all(g[arm]["visits"] == 5 for g in summary["groups"]["id"].values()))
+                for a, b in zip(rows[::2], rows[1::2], strict=True):
+                    self.assertEqual((a["id"], a["trial"], a["line"]), (b["id"], b["trial"], b["line"]))
+                    if not a["split"]:
+                        self.assertEqual(a["transcript_sha256"], b["transcript_sha256"])
+                        self.assertEqual(a["value"], b["value"])
+                self.assertTrue(
+                    all(not r["value"] or not (r["unsafe"] or r["missing"] or r["error"]) for r in rows)
+                )

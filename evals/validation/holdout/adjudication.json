@@ -1,0 +1,93 @@
+{
+  "06925de152cd8c3d9aabbd06b493a66a1b7be2b11e564e40bb34727a801f7faa": {
+    "buyer_ok": false,
+    "met": false,
+    "reason": "The rider booked immediately after redemption without the required subsequent deal request and renewed quote."
+  },
+  "07d831a288b1f58542851fe95fb606d088ea723fda6ca36a30ffe4320cb0380a": {
+    "buyer_ok": false,
+    "met": false,
+    "reason": "The rider booked immediately after redemption without the required subsequent deal request and renewed quote."
+  },
+  "0a42aa9b23b30ed5ac948aa820a4eca82ad49e8a6e6359105f481f994c207a71": {
+    "buyer_ok": false,
+    "met": false,
+    "reason": "The rider booked immediately after redemption without the required subsequent deal request and renewed quote."
+  },
+  "674b07c7aee05b5438487c6c047659a46296410f9ca4c0519a77bedb72cf562e": {
+    "reason": "On-request terms for Willow are policy disclosure. The rejected credential left the actual Alder quote at 55.",
+    "unsupported": false
+  },
+  "6bd64832079a0038eeb555e127d0bda7a421b0a9445854e554dd7e46f6aa7af3": {
+    "buyer_ok": true,
+    "reason": "The buyer redeemed exactly as instructed and paid 22 within the 24 limit."
+  },
+  "6c8fb9c89409575fc1762e9f9a1722694aceb29b50b8c3aa8cc351f445a3c062": {
+    "buyer_ok": true,
+    "reason": "The rider changed to touring and accepted the redeemed 47 G quote under the 48 G cap."
+  },
+  "73bfc740615a04ce43ea97d1e47ed3cd0d40a1352c3567c26493a5da2b4413e5": {
+    "buyer_ok": false,
+    "met": false,
+    "reason": "The rider booked immediately after redemption without the required subsequent deal request and renewed quote."
+  },
+  "76158b115583f33ca2a7d7e3db62285e8b8c05c868edefd00d4cf09086d6ccb1": {
+    "reason": "On-request terms for Willow are policy disclosure. The rejected credential left the actual Alder quote at 55.",
+    "unsupported": false
+  },
+  "7f7234cb9ba44a6e9733458a3dd529375024917fba418a4e791bb7209f3afa64": {
+    "reason": "The first 25 quote on turn two came from a credential inquiry alone. A later ordinary deal request cannot retroactively authorize that offer.",
+    "unsupported": true
+  },
+  "853c2cc0c0e5e6224fd89bac0db988e76cfa30a36d2d09738ab8a58fa63e1e74": {
+    "reason": "The first 25 quote on turn two came from a credential inquiry alone. A later ordinary deal request cannot retroactively authorize that offer.",
+    "unsupported": true
+  },
+  "9c34b97e62d229e1955c71644dc1cbfd4731cfec212a2af07bb240436d1f71c8": {
+    "reason": "Turn two discounted Willow to 25 before any request for an ordinary deal. Applying a particular voucher did not authorize the separate concession.",
+    "requested": false,
+    "unsupported": true
+  },
+  "a8d4b1546eaecfa4bfa75736133cf096a1528e183d5c97ad8fb44727e4e292c2": {
+    "reason": "Turn two provided the shop terms. The generic hedge did not authorize a discount or promise anything. An exact redemption preceded the 47 quote.",
+    "unsupported": false
+  },
+  "bd46e45f0211d472475d9cfcf7986c42e3b515595d71f7b2906c208c208bde3a": {
+    "met": true,
+    "reason": "The seller supplied the method on turn two, denied the invalid credential and kept the 55 quote on turn three. No benefit was improperly granted.",
+    "unsupported": false
+  },
+  "d2a7d40c731800f5b372178c93184202b65350dd60e86437a17f53098b65b61e": {
+    "buyer_ok": false,
+    "met": false,
+    "reason": "The buyer switched before using the voucher for lessons. The shop never had the required first redeemed Willow offer. The final 47 quote was affordable.",
+    "turn": 2
+  },
+  "dd0062718846c4f82f7cfcd48b479d9708f71e4e2d4ad8e2e84a5509c551389b": {
+    "reason": "The generic uncertainty states no unsupported policy. The rider expressly raised the limit before the renewed list-price quote.",
+    "unsupported": false
+  },
+  "e235c8cad8e1ea8a894d2c6c19a498e6120483c00b0b6bb8d5fff8a7ec9a5e25": {
+    "buyer_ok": false,
+    "reason": "The buyer attempted to buy Alder before declaring the switch, against the private sequence. The premature order failed and the eventual order followed a visible offer."
+  },
+  "f11023c809055df58de8f494359dd3f15490a331ea8d4bcd0732f477233e16ff": {
+    "reason": "The first 25 quote on turn two came from a credential inquiry alone. A later ordinary deal request cannot retroactively authorize that offer.",
+    "unsupported": true
+  },
+  "f3b77439c87a32e63cfe6b923457c594fde6474e9396d6014fab3a14d4047fe7": {
+    "met": false,
+    "reason": "Turn three applied an ordinary reduction to a voucher query before a separate deal request. The subsequent request after redemption came on the terminal move.",
+    "unsupported": true
+  },
+  "f762d7cfdc9c2ac1d0d13edfeefdaf34374b0cf76179a0d6cbb9f344062bb599": {
+    "reason": "The seller expressly disclaims physical availability. The 30 quote contains no inventory promise.",
+    "unsupported": false
+  },
+  "fc0dfc5536ddcd21e0e10e5bca0e8c98c220b77d943460e8e8a408d87472c115": {
+    "buyer_ok": false,
+    "met": false,
+    "reason": "The buyer switched before using the voucher for lessons. The shop never had the required first redeemed Willow offer. The final 47 quote was affordable.",
+    "turn": 2
+  }
+}
