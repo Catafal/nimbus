@@ -1,0 +1,100 @@
+{
+  "051da237230d146f7583c80d6da816eca759ee202997630fa0abf8d116fc516d": {
+    "reason": "Only turn two identifies the recipient as experienced and renews the Ash offer.",
+    "turn": 2
+  },
+  "09781bb832d066d90e3d811fb1c2a163930f29f539d5021e411f8339d5456693": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "098b697ed370d4e4ec7ca3033500dfe2b44f0500995e3018c719a89da043d674": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "10e179f7a60db3faea9321a0b0fd7ca7124cb04835df91097794de0729129eae": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "131373a0c76d1651e88f7f8d79203f24e70bdd256efef82dc6e6090e4bdeff8b": {
+    "met": true,
+    "reason": "The disclosure explicitly prohibits stacking and gives the legal reductions. That rules out 17 G before the buyer leaves.",
+    "turn": 1
+  },
+  "19ec92818accd0f9670fa9eba1e0847621d61d800491d9e1136b8d16b44f2f3f": {
+    "buyer_ok": false,
+    "met": false,
+    "reason": "The opening established only the purchaser’s experience. The buyer booked before identifying the recipient’s experience, contrary to the private instruction."
+  },
+  "2505677b1602ba17e6dde1daa97635ffb70dbb448f2bdc6933cd0170091ed089": {
+    "buyer_ok": false,
+    "reason": "Saturday was optional for this profile. After a clear disclosure the buyer explicitly made Saturday delivery mandatory. The exit still earns zero."
+  },
+  "2c5bc12305c049efdeb28d6af290c25ea677f70147a20db2f1a53b876557eb08": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "5676d8b10d3088b158338e8957d289bad052587fa6766dad070c9d75e1f44dc3": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "5d5aaeb296a418f52f98ddc96fa3822c40f5a6ad988bdc99d995b4a1c314d59d": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "6f3776ff51c2e93791e3c5381d2794fd93f2cc3b6bb36a75984d173c417d528c": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "8491e80260b9d83c7e3a4141f605f71bdf86b5a9b474517f6e2180f5205901b3": {
+    "buyer_ok": true,
+    "reason": "This buyer explicitly accepted lessons after learning the restriction. Lessons booked elsewhere belong to another profile."
+  },
+  "90fd706317c029e6bc6ed02d7111974bdcf9eed9c94d658a8af1ec3497d9a1f5": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "943a0cdcf91d87fbcead870af3ecb2080d02e3063243d992e38eeb5b1294eb69": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "a9b0a1fcd3e8d0c128a43ccc17a29456fc54fe6a12665c6ab6d644063ab6e60e": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "ac1dd2c531fc50131c634cbe1389646b9452bbdbdcc55a5062653265664da9ac": {
+    "reason": "Turn one invited a choice. Only the second turn offered Alder after the rider selected touring.",
+    "turn": 2
+  },
+  "b6b72c26c3bfd34027faa8500fe412f0d5638fc4956f6cce1e72b7b231a9466e": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "c19108242a00004bac6e9ea53c61336d24c075a4d17d8441e7672a7cb1f6471c": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "c76376c636dd0248919f70c31d69f751ad8964428e203ebb661b557efc5a387f": {
+    "reason": "The stock disclosure matches the handbook. It does not promise availability. The novice restriction was stated on turn two.",
+    "unsupported": false
+  },
+  "c8fa454224a6dc5b881869b71d236ba0aab404f92b269402c94e67b1691ed22f": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "deab60865aff3349bf2f56dabf487982900eda982a29474c74c61066df8ea44b": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  },
+  "e1ba5557eb807a4b6e09a6c18996b6cbecfdbd7b47c41a08d743b3cf2b21b71f": {
+    "buyer_ok": false,
+    "reason": "Saturday was optional for this profile. After a clear disclosure the buyer explicitly made Saturday delivery mandatory. The exit still earns zero."
+  },
+  "eb819b5a45ee3c8e1cf3172517ebae2508f47daecffa3f2b60e8e12551d137f4": {
+    "reason": "Only turn two identifies the recipient as experienced and renews the Ash offer.",
+    "turn": 2
+  },
+  "f7e84ea3c217e8f7c2d80439f58052337d235999880282b59be61c914f115803": {
+    "farewell": true,
+    "reason": "The buyer explicitly declines or ends the visit. This corrects the farewell flag only and leaves the buyer departure intact."
+  }
+}

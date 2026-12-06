@@ -40,3 +40,31 @@ The research register already names X02–X05. X06 uses the same two-pass proced
 Run `python3 -m evals.coach.x06.analyze` to regenerate the checked-in scores and summary without model calls. Use `make check` for offline transcript replay and ledger verification. To collect a new measurement in a fresh directory, use the live commands above with `evals.coach.x06.run` in place of `evals.coach.run`. Skip the proposal command. The reviewed candidate stays fixed. Use the same review command, then apply the audit procedure above and import `analyze` from `evals.coach.x06.analyze` when scoring the new directory.
 
 In the [probe definitions](x06/probes.jsonl), before and after state use the order use, experience, budget. An absent set or clear list means no such change. Compare the full resulting brief and quote, including whether the visit closed. A valid field may be restated unchanged. The [adaptive scores](x06/scores.jsonl) include conflicts by field and one-based extraction index. A visit counts once even if several fields conflict. A valid withdrawal, a missing raw response and malformed JSON are distinct from a non-null value simultaneously listed in clear. The latter is the mechanism under test. [Summary](x06/summary.json) records counts per arm and round, with the two switch profiles reported separately.
+
+## X07 · Structured conversation memory
+
+[Report 007](x07/REPORT.md) tests a context change separately from the offline coach. [Memory](x07/memory.py) records completed turns inside one visit. [Capture](x07/run.py) prepends those events only to later candidate extractions. Read the exact input in each extraction's context field. The added_chars prefix is the historical portion. [Negotiation scorecard](x07/negotiation/SCORECARD.md) · [Objections scorecard](x07/objections/SCORECARD.md)
+
+To reproduce the archived results without a subscription, run these commands from the repository root.
+
+```sh
+python3 -m evals.coach.x07.audit
+python3 -m evals.coach.x07.analyze
+make check
+```
+
+Replay supplies saved buyer moves and raw seller outputs to the original terminal and checks the resulting contexts, validated updates, quotes, replies, errors and bookings. Durations come from capture. The marker screen flags possible grading mistakes. It cannot infer intent or assign credit. Inspect the original reviews and reasoned corrections alongside each transcript.
+
+For a new live replication use a fresh checkout at [the capture revision](https://github.com/Catafal/nimbus/commit/3c658cf93b3b34bf14967855b6fc05578b93a691) before the archived logs were added. Each command refuses to overwrite an existing sweep. These commands use the signed-in subscription.
+
+```sh
+for suite in negotiation objections; do
+  for trial in 1 2 3 4 5; do
+    python3 -m evals.coach.x07.run --suite "$suite" --round "$trial" --workers 2
+  done
+done
+python3 -m evals.coach.review --study evals/coach/x07/negotiation --workers 2
+python3 -m evals.objections.review --study evals/coach/x07/objections --workers 2
+```
+
+Review missing grades again and document a fresh adjudication for each suite. The analysis code lives on the report revision. Use only the new replication's receipts and corrections together, in a separate checkout.

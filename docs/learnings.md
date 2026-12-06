@@ -2,6 +2,8 @@
 
 ## 2026-12-06
 
+- **Check when context can affect a decision.** In 62 negotiation matches neither seller processed a follow-up before the last move. Those matches contributed 65 G of X07’s 137 G gain. Record timing of exposure and show the effect of grading corrections. [Report 007](../evals/coach/x07/REPORT.md)
+
 - **Separate a seller miss from a buyer changing the rules.** In four racing-claims visits the buyer demanded evidence after agreeing privately to accept honest uncertainty. Keep all scheduled visits in the baseline and flag the deviation. [Report 006](../evals/objections/REPORT.md) · [Per-buyer results](../evals/objections/SCORECARD.md)
 
 - **Check what the seller remembered after a change.** Both sellers correctly withheld a 55 G quote at a 54 cap, but one forgot the activity and experience. Both sold on all ten target switches. Count repeated questions separately from invalid updates and completed sales. [X06 evidence](../evals/coach/x06/REPORT.md) · [Probe receipts](../evals/coach/x06/runs/000/visits.jsonl#L12-L13)
