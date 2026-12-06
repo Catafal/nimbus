@@ -4,6 +4,7 @@ Use `make check` for offline regression tests and saved-evidence checks. Use the
 
 | Suite | When to use it | Readout |
 | --- | --- | --- |
+| [Voucher guidance](coach/x09/REPORT.md) | Test explaining redemption separately from granting a discount. | [Negotiation](coach/x09/negotiation/SCORECARD.md) · [Objections](coach/x09/objections/SCORECARD.md) |
 | [Offline sales analyst](analyst/README.md) | Inspect archived losses and matched wins before proposing a change. | [Ranked opportunities](analyst/REPORT.md) · [Conversations](analyst/CASES.md) |
 | [Compound questions](coach/x08/REPORT.md) | Compare a research-based routing rule with the frozen seller across both cohorts. | [Negotiation](coach/x08/negotiation/SCORECARD.md) · [Objections](coach/x08/objections/SCORECARD.md) |
 | [Structured memory](coach/x07/REPORT.md) | Compare X07 and the frozen seller over five rounds on each benchmark. | [Negotiation](coach/x07/negotiation/SCORECARD.md) · [Objections](coach/x07/objections/SCORECARD.md) |

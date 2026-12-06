@@ -31,4 +31,6 @@ Use both the [frozen 40-client benchmark](../evals/negotiation/README.md) and th
 
 [X08](../evals/coach/x08/REPORT.md) improved coverage on the two targeted objections but failed promotion. Keep the candidate separate. Prioritize the existing X02 gift-qualification proposal before adding a live adviser. Test whose experience controls eligibility when purchaser and rider differ.
 
-The [offline retrospective](../evals/analyst/REPORT.md) separates that safety question from commercial upside. Comparisons lead on total earned value at stake, while voucher guidance leads on unbooked value and strict same-seller contrasts. X09 remains undecided. Before choosing, distinguish new orders from disclosure on existing bookings and account for X08’s exposed profiles.
+The [offline retrospective](../evals/analyst/REPORT.md) separates that safety question from commercial upside. Comparisons lead on total earned value at stake, while voucher guidance leads on unbooked value and strict same-seller contrasts. We chose voucher guidance for X09 because all nine direct misses were unbooked.
+
+[X09](../evals/coach/x09/REPORT.md) improved the targeted sales from 7/10 to 10/10. Keep answer-first. Test generalization on unseen voucher wordings before considering adoption. Separate buyer-facing benefits from shifts on profiles where the rule never ran. Recipient qualification remains a separate safety question.

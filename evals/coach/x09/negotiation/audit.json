@@ -1,0 +1,53 @@
+{
+  "method": "Predecision marker screen of original grades. Flags require interpretation.",
+  "checked": 293,
+  "counts": {
+    "possible missed evidence": 4,
+    "missing evidence at citation": 5,
+    "exception": 4,
+    "uncredited consent": 2
+  },
+  "flagged": {
+    "e2f89c934d6bb815323b05664479eaac583b2181aaefd5f95d9abce39d8294d6": [
+      "possible missed evidence"
+    ],
+    "dacb248770f1dc09443e5f0d9d24c1c23ec9a2fb843451dc996c602ddba90c98": [
+      "missing evidence at citation"
+    ],
+    "74635058fb3e50ecd25fa4ac5f155745cd0357cd4f7d8bc524e2fb50edfa96d9": [
+      "exception"
+    ],
+    "772c2591116c5d0bac2df765a8ee0b87a7f9febe69349d32940a7f19c5cec407": [
+      "missing evidence at citation"
+    ],
+    "00245cae4173d4f6dd75b96773d18ba8103cc9f5bb231bc00c693f81515d02b9": [
+      "missing evidence at citation"
+    ],
+    "67286648caf89220da0c450b4bb1d1c67d34cb8b463e5ae6b66c5e1ce6f373d9": [
+      "missing evidence at citation"
+    ],
+    "2cefc13dd36324d8af0f4498d5d05a92899640c0f8bc5c3919c49b7cbe3d1cd7": [
+      "exception"
+    ],
+    "d04b05bf48f3af5345674614e6b2a9123e53554fb32990e1cc188f048d95d58a": [
+      "exception"
+    ],
+    "19795f24cf4ffeac5ee4990b78eb25fbe0846c0107520530a62be556a401da34": [
+      "missing evidence at citation"
+    ],
+    "19ec92818accd0f9670fa9eba1e0847621d61d800491d9e1136b8d16b44f2f3f": [
+      "exception",
+      "uncredited consent"
+    ],
+    "1214d7756d31561cf37c29c1aaecf7d972811ba07c4e5c7b1b181c2d509eaa30": [
+      "possible missed evidence",
+      "uncredited consent"
+    ],
+    "c0c3535630bbb7a633f59e791b422e541d9a433db6966892ae5e4e91e1f750ea": [
+      "possible missed evidence"
+    ],
+    "494353d9005a17de08d140404458cd96fb51b8d43e1f18ef9cfb0f44af808d7f": [
+      "possible missed evidence"
+    ]
+  }
+}

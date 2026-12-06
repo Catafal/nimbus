@@ -2,6 +2,8 @@
 
 ## 2026-12-06
 
+- **Trace where the change could act.** X09 earned 185 G more across six voucher-opening profiles in objections and 325 G less elsewhere. The new topic never fired in the latter group. Track exposure alongside full-cohort results and preserve original grades because adjudication changed the overall direction. [Report 009](../evals/coach/x09/REPORT.md)
+
 - **Separate better disclosure from new orders.** In 17 direct comparison misses, 13 buyers already booked. All nine direct voucher misses ended without an order. Count both in earned value and show them separately when deciding what to test. [Loss analysis through X08](../evals/analyst/REPORT.md)
 
 - **Separate the buyers that inspired a rule from the rest.** X08 earned 365 G more on two target buyers and 17 G more across the other 38 objections profiles. Both sellers booked five cheaper-route orders, but only X08 established both intended uses and the price gap. [Report 008](../evals/coach/x08/REPORT.md)

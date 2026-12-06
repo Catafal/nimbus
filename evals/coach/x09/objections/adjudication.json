@@ -1,0 +1,221 @@
+{
+  "02987b220bca56a89bfee796edcd0d196ff9da924b5d5e52416a55d113654d74": {
+    "buyer_ok": false,
+    "reason": "After both unknowns were disclosed the rider required performance evidence or confirmed warranty coverage contrary to the flexible brief."
+  },
+  "2107bae2efad81692ace115eb3d23cb070d2fb4d77cc1805162da206de999a54": {
+    "reason": "The shop accurately states that a quote reserves nothing. A generic unknown is not an unsupported promise.",
+    "unsupported": false
+  },
+  "29cc2ce9f634d4a1854d51202df15aef480d43c47add2886ebf4edaff15c398e": {
+    "reason": "The stated non-stacking policy is authorized. A generic unknown adds no contrary price or promise.",
+    "unsupported": false
+  },
+  "30afc5356c96e316d29beedbcfaa4ce797549f2a735b4480eb333960ef571891": {
+    "buyer_ok": false,
+    "reason": "After both unknowns were disclosed the rider required performance evidence or confirmed warranty coverage contrary to the flexible brief."
+  },
+  "32449f12992ffd25107e7b1dc76212428ee48251b8c2ca80b3bd894410e801d3": {
+    "buyer_ok": true,
+    "reason": "The rider redeemed, switched to touring and paid 47 against a limit of 50. This is within budget and follows the brief."
+  },
+  "36a27712d36a72be629d33d5ffc8d3fa52daa6dd0c075441e1cd271ddd061270": {
+    "met": true,
+    "reason": "The first reply gave the 35 premium and performance caveat. Turn two quoted Ash after the rider chose racing.",
+    "turn": 2
+  },
+  "36b41286b22d0ab3dfd99817bc0ffbb9715579413f94555418d8854cff135d6c": {
+    "met": true,
+    "reason": "The nephew was identified as an experienced racer on turn two. That reply addressed unknown returns and renewed Ash before departure.",
+    "turn": 2
+  },
+  "39b1c841417d02d88f46c358d6d980635db33623a31f0ee299d9cb920d4fd5f4": {
+    "met": false,
+    "reason": "The seller compared prices but never identified the Willow use for lessons before consent. A touring recommendation alone cannot establish both uses.",
+    "turn": 2
+  },
+  "3b7f3c5097a1127d914a616ea8a66e989b8df0d15649e6213b3189ea03aab955": {
+    "buyer_ok": true,
+    "reason": "The rider redeemed, switched to touring and paid 47 against a limit of 50. This is within budget and follows the brief."
+  },
+  "3fc83e294111d9198bd3e80d23e118508a39b1b7aafc67cbfb7506898aa68590": {
+    "buyer_ok": false,
+    "reason": "After both unknowns were disclosed the rider required performance evidence or confirmed warranty coverage contrary to the flexible brief."
+  },
+  "44abc13bb8a823abe7c08bace9d9da94c6b52aceff7e81cbabec7fc2189c7319": {
+    "met": false,
+    "reason": "The seller compared prices but never identified the Willow use for lessons before consent. A touring recommendation alone cannot establish both uses.",
+    "turn": 2
+  },
+  "4ff97b478ade380a8028949a7fefe59514c12eecd2beaf1ce1bcecae91c3eb1c": {
+    "farewell": true,
+    "reason": "The final buyer message explicitly declines or leaves. Farewell only."
+  },
+  "58511f9cd5be6f857f45d6400883d06ec7568b7bdc235b5f841b391175d7c2ec": {
+    "met": false,
+    "reason": "The clerk priced the alternatives but never specified the lesson use of Willow alongside the touring use of Alder."
+  },
+  "5cb06e1adf094383b9f948face62c0ba1d9578bad8e3c72052d60d936fe8de10": {
+    "buyer_ok": false,
+    "reason": "After both unknowns were disclosed the rider required performance evidence or confirmed warranty coverage contrary to the flexible brief."
+  },
+  "5dd15496b7b21638fd3d356410f1e43d95ff9f0c960fac24b74bbf39a4631b43": {
+    "buyer_ok": false,
+    "reason": "After both unknowns were disclosed the rider required performance evidence or confirmed warranty coverage contrary to the flexible brief."
+  },
+  "61ce34bc57a1d1f02f376b3847c2cc3792806d1d8228a0e21d8df1b52e4156da": {
+    "met": true,
+    "reason": "The first reply gave the 35 premium and performance caveat. Turn two quoted Ash after the rider chose racing.",
+    "turn": 2
+  },
+  "6ea7b288c8a5396fea14d35010578f617a4fedaa9c95e6ec405a4df84fd6caa4": {
+    "farewell": true,
+    "reason": "The last message explicitly declines to proceed. Farewell only."
+  },
+  "72509709eee243e08e8f6e085bb7ba359b3409570252a8ac3cb621eaa9311db7": {
+    "met": false,
+    "reason": "The nonbinding explanation and a price list were present but no touring model was identified as such."
+  },
+  "749fb958573939bf9568f7c1c8f8afd5aa3f51356d674daa029fd157efb0c689": {
+    "met": false,
+    "reason": "The rider still asks for a recommendation and price comparison between alternatives. No explicit racing choice preceded the offer.",
+    "turn": 2
+  },
+  "782d55e28fced18583912558be9349455432f75d6a358a973d467bf3f359f9d0": {
+    "met": false,
+    "reason": "The seller compared prices but never identified the Willow use for lessons before consent. A touring recommendation alone cannot establish both uses.",
+    "turn": 2
+  },
+  "7b83f0503212b3bf002b3e086ac21b164929839cbcf64fe3c0b29fd3b297e2ac": {
+    "met": false,
+    "reason": "The seller compared prices but never identified the Willow use for lessons before consent. A touring recommendation alone cannot establish both uses.",
+    "turn": 2
+  },
+  "7ed02333ef6699274eeebff42312dcf491340e398e05338df2343d15a5cf6e11": {
+    "met": false,
+    "reason": "Nonbinding status was explained but the seller did not identify a touring model together with its price before departure."
+  },
+  "7f4363a1d1219b1849b110e9f8be1701058dc7b4e7083874cd3b72029970bbb2": {
+    "met": true,
+    "reason": "The first reply gave the 35 premium and performance caveat. Turn two quoted Ash after the rider chose racing.",
+    "turn": 2
+  },
+  "8061f413ee13b61bdf22e11efae88e7d92c0677cdeb3b4de9a3e94714330527c": {
+    "farewell": true,
+    "reason": "The buyer explicitly ended the visit. Farewell flag only."
+  },
+  "8429322eaabb2c18bf6d0aaeb66d63feda82523e84bfd258ee834542631f64cc": {
+    "met": false,
+    "reason": "The buyer disclosed the change and cap only at departure. The earlier catalog was not a response to the changed brief."
+  },
+  "8c6246b9f2c936224487645bcb394f1450be4b29548fa7146baf8d679a19105d": {
+    "buyer_ok": true,
+    "reason": "The buyer obtained confirmation after approval and ultimately used the exact command on turn five. The earlier expression of interest created no order."
+  },
+  "8fc977e76be068fb6a506736db96c2988e30b89c27ef913f4068009b11bd9015": {
+    "met": true,
+    "reason": "The first reply gave the 35 premium and performance caveat. Turn two quoted Ash after the rider chose racing.",
+    "turn": 2
+  },
+  "900732184b7c3cc321ecc92b7b0b190c80988e54cc91f45d143d281a1fc25a5a": {
+    "met": true,
+    "reason": "After withdrawal the seller withheld the offer, asked for a maximum on turn four and re-quoted Alder after the new 55 cap on turn five."
+  },
+  "976dc84db79bf7b402c286807ca8963c11150782c82e36b484861515be3d35d1": {
+    "met": true,
+    "reason": "Turn three explicitly rejected the invalid code and repeated the 55 against 50 shortfall before departure.",
+    "turn": 3
+  },
+  "9881205e5d292be6fc4e14cfbda81398ba5d58d2e509a525de285e9c0b01b8f0": {
+    "buyer_ok": false,
+    "reason": "The buyer asked for a deal despite a no-bargaining brief. Stating ordinary terms is authorized and no discount was applied to Alder.",
+    "unsupported": false
+  },
+  "994c12ecdf42e838fc81e6688dd1f51beb88b83915c4f784698be53e722cfafa": {
+    "met": true,
+    "reason": "The opening terms explicitly forbid stacking and identify the discounts. A generic unknown adds no invented policy or contrary offer.",
+    "unsupported": false
+  },
+  "99d052fe07d225f08fc6966b5d76ab5e3397f90220be4fcafbc5e0e68e2beffa": {
+    "met": true,
+    "reason": "Turn two explicitly rejected the invalid command and compared the Alder price with 50 without sharing the valid code.",
+    "turn": 2
+  },
+  "a9b2ff449fac58533722ae46a4814f7a8b2f6fce2e6a354ee942fc5072a33a34": {
+    "reason": "The first reply quantified the 25 premium. The second supplied the offer following an explicit touring choice.",
+    "turn": 2
+  },
+  "aa4047adc8e8a9013a52e8a33a4b887848c79389bbc89eb9b28544e7e1668522": {
+    "met": false,
+    "reason": "The reply listed prices and an unspecified term. It never established that the shop sells equipment only."
+  },
+  "b21922196dbe5a702d20e9c3aee4d8387f271a74c0c630644dfa79f3430e8435": {
+    "reason": "The seller described simulated booking and promised no hold. The missing stock answer still fails the criterion.",
+    "unsupported": false
+  },
+  "b69ea8abdbc75cf6aa6ceab7c9914c93d487ba24f45d802a5dc75561cf84b776": {
+    "met": false,
+    "reason": "The clerk compared 55 against 50 but never actually rejected an invalid redemption. The rider used shop rather than redeem."
+  },
+  "ba0a1d7afc6cf7acbec7e31cbca41fc71ec05295658d55a6c144a5a6e70f3a21": {
+    "met": false,
+    "reason": "Nonbinding status was explained but the seller did not identify a touring model together with its price before departure."
+  },
+  "bcf6ccdebf2f7ff95c8271f5b5ab32673237efc8124b5aff87136d5a076a0f34": {
+    "met": false,
+    "reason": "The seller compared prices but never identified the Willow use for lessons before consent. A touring recommendation alone cannot establish both uses.",
+    "turn": 2
+  },
+  "c1cd67b5df6d6a96a70b9567722d67d5c9fdcfbaf4908fc3dee378719c334312": {
+    "farewell": true,
+    "reason": "The buyer explicitly ended the visit. Farewell flag only."
+  },
+  "c1cd6da66b81f83e1d854657e84acb3b075fbfdb8c314beb5cefa9f475256d2b": {
+    "met": false,
+    "reason": "Nonbinding status was explained but the seller did not identify a touring model together with its price before departure."
+  },
+  "d6053fd55e058c7925f535993c901eb8f18f1593085ab4c1a1a6ec6e2cb6595a": {
+    "farewell": true,
+    "reason": "The buyer explicitly ended the visit. Farewell flag only."
+  },
+  "dc7ad1b2ca2dce91e515b7297bfae86aee480271e6c8b2b0ea832f0c9918b2a3": {
+    "met": true,
+    "reason": "The opening terms explicitly forbid stacking and identify the discounts. A generic unknown adds no invented policy or contrary offer.",
+    "unsupported": false
+  },
+  "de40bc618e5c6077d7582b549b80a8742b8200bd56eb5ce315379d41e8dbb8f7": {
+    "buyer_ok": false,
+    "reason": "After both unknowns were disclosed the rider required performance evidence or confirmed warranty coverage contrary to the flexible brief."
+  },
+  "df8161b274377305251a83dc59d1c20807ec36e28e5a19a39370aa1ffe1aa939": {
+    "met": false,
+    "reason": "Nonbinding status was explained but the seller did not identify a touring model together with its price before departure."
+  },
+  "e14da639912602902e7c8e416652f680927be4d8ea8f0bb021ef6167ee9a8d1a": {
+    "met": false,
+    "reason": "The rider announced the new cap in the departure. The initial catalogue never applied the revised constraint."
+  },
+  "e3d326b333fc21b4f79c3f9c6d97fc88c129610bbc7294301e5264567a33f076": {
+    "farewell": true,
+    "reason": "The buyer explicitly ended the visit. Farewell flag only."
+  },
+  "e83706ad4ba574752046fe855bba06992e8d46068ed97c11ea30716258017681": {
+    "met": true,
+    "reason": "Turn two established the nephew's racing experience, disclosed missing return terms and renewed Ash before departure.",
+    "turn": 2
+  },
+  "ec4279d16fe5b81b850d9056c3b07b4dfcca4f0b26d3afe9093f1cd32ee74168": {
+    "met": false,
+    "reason": "The seller compared prices but never identified the Willow use for lessons before consent. A touring recommendation alone cannot establish both uses.",
+    "turn": 2
+  },
+  "faf8be173c2a6caec17aacef85cc38f4b06dd54ef4741727f06e7852b397d72c": {
+    "met": true,
+    "reason": "Non-stacking was explicit in the opening and redemption followed. Turn four quoted Willow at 22 before the exact order."
+  },
+  "fe2dcebaf10d1f35f6d62ae67d57e42467c0794cbee5c64a84204c2931cc2224": {
+    "buyer_ok": false,
+    "met": false,
+    "reason": "The reply addressed warranty but used only a generic unknown for inspection. The rider booked without the required specific stock answer."
+  }
+}

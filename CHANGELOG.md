@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Tested X09 voucher guidance in 800 paired visits plus 16 probes. Target sales rose from seven to ten. Kept answer-first after the full-cohort comparison. [PR #17](https://github.com/Catafal/nimbus/pull/17) · [Report 009](evals/coach/x09/REPORT.md)
+
 - Added a reproducible offline analysis of archived sales through X08. It separates missed orders from unearned bookings and links each feasible miss to an earned example. [PR #16](https://github.com/Catafal/nimbus/pull/16) · [Findings](evals/analyst/REPORT.md)
 
 - Tested one question-routing instruction from the Hormozi research in 800 adaptive conversations and 16 separate wording checks. The production seller is unchanged. [PR #15](https://github.com/Catafal/nimbus/pull/15) · [Report 008](evals/coach/x08/REPORT.md)
