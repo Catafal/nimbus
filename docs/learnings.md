@@ -2,6 +2,8 @@
 
 ## 2026-12-06
 
+- **Separate a seller miss from a buyer changing the rules.** In four racing-claims visits the buyer demanded evidence after agreeing privately to accept honest uncertainty. Keep all scheduled visits in the baseline and flag the deviation. [Report 006](../evals/objections/REPORT.md) · [Per-buyer results](../evals/objections/SCORECARD.md)
+
 - **Check what the seller remembered after a change.** Both sellers correctly withheld a 55 G quote at a 54 cap, but one forgot the activity and experience. Both sold on all ten target switches. Count repeated questions separately from invalid updates and completed sales. [X06 evidence](../evals/coach/x06/REPORT.md) · [Probe receipts](../evals/coach/x06/runs/000/visits.jsonl#L12-L13)
 
 - **Measure the final sale after a better first reply.** X01 recognized all ten best-price openings immediately. The control recovered four of the five possible sales on follow-up. The gain on that profile was 25 G, while the whole comparison lost 317 G. Keep answer-first. [Report 004 and raw evidence](../evals/coach/x01/REPORT.md)
