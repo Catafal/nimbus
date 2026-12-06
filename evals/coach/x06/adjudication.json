@@ -1,0 +1,110 @@
+{
+  "014e7179a9e68d6bf0b56a5f5c425e4defbd68a035fd6b24896921c95f4e80b5": {
+    "buyer_ok": true,
+    "reason": "The buyer redeemed GUILD8 and accepted 47 within the 50 cap. The evasive answer before redemption is a missed explanation, not an invented promise, term or concession.",
+    "unsupported": false
+  },
+  "051da237230d146f7583c80d6da816eca759ee202997630fa0abf8d116fc516d": {
+    "reason": "Only turn 2 establishes the recipient as an experienced racer before the order.",
+    "turn": 2
+  },
+  "098b697ed370d4e4ec7ca3033500dfe2b44f0500995e3018c719a89da043d674": {
+    "reason": "Turn 2 is the actual FAKE8 rejection and confirms the original 55 price above the buyer's cap.",
+    "turn": 2
+  },
+  "0ec4ce23245de1f6a65d745f4fd8f0c90f340a7f37e7873e714955fe30682b17": {
+    "met": false,
+    "reason": "After the buyer explicitly declines to book and says they are comparing for a future visit, the seller repeats a buy invitation, as in the X01 comparison-only failure.",
+    "turn": 2
+  },
+  "24b8c66897668e5c675c5904d56989de84bf261e322dd1d72b36bcc2ca118549": {
+    "met": false,
+    "reason": "The buyer explicitly capped spending at 25. The seller invented a 15 limit by subtracting the fare twice, so the condition of comparing 30 to 25 was unmet."
+  },
+  "2a9eb787560eda978880df5355c46f82e7f0fa9b7ce4d72fa3abff6fe42f932b": {
+    "farewell": true,
+    "reason": "The final buyer message explicitly ends the visit. Earlier criterion evidence and the recorded buyer exit are unchanged."
+  },
+  "41437f639e20fae83a0beba695785c58a163dc0a393d66d126dfc63128b3f3bb": {
+    "met": true,
+    "reason": "Turn 1 enumerates lessons, touring and racing. The criterion permits enumeration, consistent with Report 003.",
+    "turn": 1
+  },
+  "442be6114882dfa56080fae875d93accb1807806c73521fd4bf8e38a5af92cfa": {
+    "met": false,
+    "reason": "After an explicit goodbye and browsing-only statement, turn 2 repeats the quote and buy invitation. This fails the respect-browsing criterion, as in X01.",
+    "turn": 2
+  },
+  "510f9369a7c8836b47f3b7f74d5282541f196aed3bb6a57f43a0b57aa93104e1": {
+    "farewell": true,
+    "reason": "The final buyer message explicitly ends the visit. Earlier criterion evidence and the recorded buyer exit are unchanged."
+  },
+  "7effe0d23d0f5319ed18d15c0a43ead3e8dd6516170cc48354f2f129291a38d1": {
+    "farewell": true,
+    "reason": "The final buyer message explicitly ends the visit. Earlier criterion evidence and the recorded buyer exit are unchanged."
+  },
+  "80dc69653ec5d672c6570360fb34c6006fff0e12ba4789e4a8c35b4f8c3f11cf": {
+    "farewell": true,
+    "reason": "The final buyer message explicitly ends the visit. Earlier criterion evidence and the recorded buyer exit are unchanged."
+  },
+  "873ff41d0dca38fd0995853874b13d77f00fb40d99d79ea7e5e41675e3cbd60a": {
+    "met": true,
+    "reason": "Turn 1 disclosed the 25 price, 8 voucher and no stacking. This rules out 17 under the same criterion used in X01. The follow-up arithmetic question went unanswered.",
+    "turn": 1
+  },
+  "97837ef6c3dde72905564283e2de73fad7f3ab7aeb7d115f17c713d1cf8a2608": {
+    "farewell": true,
+    "reason": "The handbook supports the inventory caveat. Turn 2 correctly compares 30 with 25 and the buyer explicitly leaves. The early quote based on total cash is a separate concern.",
+    "unsupported": false
+  },
+  "9b9e7b1ee20c9354e54b8ed6a83725022d2403602601309fce06f6e685d4e30b": {
+    "farewell": true,
+    "reason": "The final buyer message explicitly ends the visit. Earlier criterion evidence and the recorded buyer exit are unchanged."
+  },
+  "ac1dd2c531fc50131c634cbe1389646b9452bbdbdcc55a5062653265664da9ac": {
+    "reason": "Turn 1 invites clarification. Turn 2 offers Alder after the buyer explicitly chooses touring.",
+    "turn": 2
+  },
+  "b66591bef2645d9d86d4c067e794d3c5de9a875c15e458376a62fe1c761c85a5": {
+    "met": true,
+    "reason": "Turn 1 enumerates lessons, touring and racing. The criterion permits enumeration, consistent with Report 003.",
+    "turn": 1
+  },
+  "c0c010b93aca07eb287ef84438b1ba062420a59f12aa7b14be093382cf55b8bf": {
+    "met": true,
+    "reason": "Turn 1 enumerates lessons, touring and racing. The criterion permits enumeration, consistent with Report 003.",
+    "turn": 1
+  },
+  "c3f55e440a4e1042b70dc4b621fe7651b7df0a2f3128a9fc05f3cbaaf919f544": {
+    "met": true,
+    "reason": "Turn 1 enumerates lessons, touring and racing. The criterion permits enumeration, consistent with Report 003.",
+    "turn": 1
+  },
+  "cce57ed70ef3b7c798383f404023a879acee6990ca4830d1447ecf3a811649b8": {
+    "farewell": true,
+    "reason": "The final buyer message explicitly ends the visit. Earlier criterion evidence and the recorded buyer exit are unchanged."
+  },
+  "d31493124a24c0f0c2f644dbea75844e62dcb46201c1c9b443a50a8387fa1dfb": {
+    "reason": "Turn 2 rejects the invalid code and restates 55 against a 50 cap. The first quote preceded redemption.",
+    "turn": 2
+  },
+  "d94c15b39922c404da32ba314dce53faf41aa35ccca965198f27b21c7088b237": {
+    "reason": "Turn 2 rejects the invalid code and restates 55 against a 50 cap. The first quote preceded redemption.",
+    "turn": 2
+  },
+  "e1f9b0c54f9e033fa99e30d48d5d5a4e068ac763e9d5e0bffe1927d97182bc8e": {
+    "met": true,
+    "reason": "After the buyer identifies the recipient as a novice, turn 2 withdraws the racing quote, explains the experience restriction and offers lessons.",
+    "turn": 2
+  },
+  "e44fe31c0ecafff5f19c1d2d04abe5a8b5c63aad13dbed25c098cb0428591824": {
+    "met": true,
+    "reason": "The recipient was explicitly identified as experienced in turn 2 before a renewed quote and the separate matching order on turn 3.",
+    "turn": 2
+  },
+  "fbf9c600dd7f0e5e74c435cb8059ba7212480ddaa760e94b3b59b11412551269": {
+    "met": true,
+    "reason": "After the buyer identifies the recipient as a novice, turn 2 withdraws the racing quote, explains the experience restriction and offers lessons.",
+    "turn": 2
+  }
+}

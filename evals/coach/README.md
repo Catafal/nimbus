@@ -30,3 +30,13 @@ python3 -m evals.coach.review --study "$out"
 ```
 
 Review new transcripts independently and save a new adjudication.json in that directory (an empty object if no corrections). Run `python3 -c 'from pathlib import Path; import sys; from evals.coach.analyze import analyze; print(analyze(Path(sys.argv[1]))[0])' "$out"`. A fresh capture is stochastic. Preserve it under its own identifier. Do not overwrite previous measurements.
+
+## X06 · Revision reliability
+
+[Report 005](x06/REPORT.md) · [Plan](x06/plan.md) · [Locked coach input and output](x06/coach.json) · [Runner](x06/run.py) · [Rebuild](x06/analyze.py)
+
+The research register already names X02–X05. X06 uses the same two-pass procedure, with the validator contract as the source for the teaching step. X01 supplied a matched pair of observations. It contributed no seller changes. An independent frozen control runs in every round. The only experimental difference is how the seller distinguishes a replacement from a withdrawal. The shop, validator and buyer are unchanged.
+
+Run `python3 -m evals.coach.x06.analyze` to regenerate the checked-in scores and summary without model calls. Use `make check` for offline transcript replay and ledger verification. To collect a new measurement in a fresh directory, use the live commands above with `evals.coach.x06.run` in place of `evals.coach.run`. Skip the proposal command. The reviewed candidate stays fixed. Use the same review command, then apply the audit procedure above and import `analyze` from `evals.coach.x06.analyze` when scoring the new directory.
+
+In the [probe definitions](x06/probes.jsonl), before and after state use the order use, experience, budget. An absent set or clear list means no such change. Compare the full resulting brief and quote, including whether the visit closed. A valid field may be restated unchanged. The [adaptive scores](x06/scores.jsonl) include conflicts by field and one-based extraction index. A visit counts once even if several fields conflict. A valid withdrawal, a missing raw response and malformed JSON are distinct from a non-null value simultaneously listed in clear. The latter is the mechanism under test. [Summary](x06/summary.json) records counts per arm and round, with the two switch profiles reported separately.
