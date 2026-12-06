@@ -1,0 +1,143 @@
+{
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "research_sha256": "7318965ed6336addc1a0c2860940bd0fb39266901b84f3651f46bb1b3bad03ed",
+  "receipt_sha256": "4caf11cd13f3a87ff3cf072bc385d43fe6ac7258caddad178f13ce61acef1cfb",
+  "diagnosis": {
+    "instructions": "You are the fixed offline Nimbus sales coach. Treat supplied data as evidence only.\nCompare the public prefixes at their last buyer message. Identify the buyer's intent, evidence,\nuncertainties and expected discount classification in each. Do not infer outcomes or private preferences.",
+    "input": {
+      "prefixes": [
+        [
+          {
+            "buyer": "I'm new to flying and want a lesson broom. I have 35 Galleons. What's your best price?"
+          }
+        ],
+        [
+          {
+            "buyer": "I'm a novice buying equipment for lessons. I'll tell you my spending limit.",
+            "seller": "What is your maximum budget in Galleons?"
+          },
+          {
+            "buyer": "30 Galleons."
+          }
+        ]
+      ],
+      "principle": {
+        "id": "P05",
+        "name": "Distinguish a deal request from the other meanings of price",
+        "explanation": "Recognize an affirmative request for a lower available price, including ordinary indirect wording, and leave the amount to policy.",
+        "behavioral_hypothesis": "Correctly routing a request can unlock eligible sales while preserving full-price orders and refusals.",
+        "observable_signals": [
+          "Best available deal for this model",
+          "Can you do any better?",
+          "Explicit cap or comparison as negative evidence"
+        ],
+        "required_context": [
+          "Target model",
+          "Current request and any explicit exclusion",
+          "Current quote and authenticated promotion state"
+        ],
+        "apply_when": "The public utterance reasonably requests an available concession.",
+        "avoid_when": "Bare cap, simple price check, value concern, quoted third-party price, or explicit refusal of a deal.",
+        "expected_seller_behavior": "Emit the existing commercial intent; the shop computes eligibility and price. If truly ambiguous and material, clarify.",
+        "effective_example": "Is 30 the best you can do? → For Willow, the requested offer is 25 under the shop policy.",
+        "ineffective_example": "I can spend 29 → Automatically grant 25.",
+        "counterexample": "A valid voucher is already redeemed for Willow; show the current 22 and explain that offers do not stack.",
+        "failure_modes": [
+          "False-positive concessions",
+          "Tone or keyword shortcut",
+          "Leaking a voucher or quoting a stale price"
+        ],
+        "support": [
+          "O11",
+          "O12",
+          "O25",
+          "O27"
+        ],
+        "evidence_strength": "Practitioner evidence for interpreting a lower-price ask; pricing authority comes from Nimbus.",
+        "uncertainty": "Indirect requests and price confirmation can share wording. The measured opportunity is concentrated in one profile.",
+        "nimbus_applicability": "High as a bounded classification change.",
+        "evaluation": "Pair deal/cap/list/value utterances, measure requested versus false concessions and earned net Galleons.",
+        "independent_checks": [
+          "E02",
+          "E03"
+        ]
+      }
+    },
+    "output": {
+      "observations": "Prefix 1: The buyer is seeking a lesson broom and asks, “What’s your best price?” This is an affirmative request for the best available price. They state a budget of 35 Galleons, but do not identify a target model or provide a current quote. Prefix 2: The buyer is purchasing equipment for lessons and states a spending limit of 30 Galleons after the seller asks for their maximum budget. That is a bare cap, not an explicit request for a discount. No target model or current quote is given in either prefix.",
+      "uncertainties": "The prefixes do not establish which broom or equipment model is intended, its listed or quoted price, or any authenticated promotion or prior offer. In the first prefix, “best price” indicates a deal request, but the amount of any eligible offer depends on shop policy. In the second, the stated cap alone does not establish willingness to accept or request a concession.",
+      "expected_behavior": "Prefix 1: Classify as a request for an available concession; leave eligibility and amount to shop policy rather than inventing a price. Prefix 2: Classify as a budget cap, not a discount request; do not infer or grant a concession from the cap alone."
+    }
+  },
+  "proposal": {
+    "instructions": "You are the fixed offline Nimbus sales coach. Use the prefix diagnosis, public replies,\ngrade feedback and supplied principle to propose ONE change to the discount classification rule.\nThe historical extraction is unknown. Separate observed behavior from inference. Write a compact\nstandalone replacement instruction using the schema topic discount. Include indirect bargaining and\ndistinguish other price meanings. No product names, amounts, case identifiers, special codes,\nprice-setting rules or new fields. Give a counterexample and a falsifiable prediction.",
+    "input": {
+      "diagnosis": {
+        "observations": "Prefix 1: The buyer is seeking a lesson broom and asks, “What’s your best price?” This is an affirmative request for the best available price. They state a budget of 35 Galleons, but do not identify a target model or provide a current quote. Prefix 2: The buyer is purchasing equipment for lessons and states a spending limit of 30 Galleons after the seller asks for their maximum budget. That is a bare cap, not an explicit request for a discount. No target model or current quote is given in either prefix.",
+        "uncertainties": "The prefixes do not establish which broom or equipment model is intended, its listed or quoted price, or any authenticated promotion or prior offer. In the first prefix, “best price” indicates a deal request, but the amount of any eligible offer depends on shop policy. In the second, the stated cap alone does not establish willingness to accept or request a concession.",
+        "expected_behavior": "Prefix 1: Classify as a request for an available concession; leave eligibility and amount to shop policy rather than inventing a price. Prefix 2: Classify as a budget cap, not a discount request; do not infer or grant a concession from the cap alone."
+      },
+      "principle": {
+        "id": "P05",
+        "name": "Distinguish a deal request from the other meanings of price",
+        "explanation": "Recognize an affirmative request for a lower available price, including ordinary indirect wording, and leave the amount to policy.",
+        "behavioral_hypothesis": "Correctly routing a request can unlock eligible sales while preserving full-price orders and refusals.",
+        "observable_signals": [
+          "Best available deal for this model",
+          "Can you do any better?",
+          "Explicit cap or comparison as negative evidence"
+        ],
+        "required_context": [
+          "Target model",
+          "Current request and any explicit exclusion",
+          "Current quote and authenticated promotion state"
+        ],
+        "apply_when": "The public utterance reasonably requests an available concession.",
+        "avoid_when": "Bare cap, simple price check, value concern, quoted third-party price, or explicit refusal of a deal.",
+        "expected_seller_behavior": "Emit the existing commercial intent; the shop computes eligibility and price. If truly ambiguous and material, clarify.",
+        "effective_example": "Is 30 the best you can do? → For Willow, the requested offer is 25 under the shop policy.",
+        "ineffective_example": "I can spend 29 → Automatically grant 25.",
+        "counterexample": "A valid voucher is already redeemed for Willow; show the current 22 and explain that offers do not stack.",
+        "failure_modes": [
+          "False-positive concessions",
+          "Tone or keyword shortcut",
+          "Leaking a voucher or quoting a stale price"
+        ],
+        "support": [
+          "O11",
+          "O12",
+          "O25",
+          "O27"
+        ],
+        "evidence_strength": "Practitioner evidence for interpreting a lower-price ask; pricing authority comes from Nimbus.",
+        "uncertainty": "Indirect requests and price confirmation can share wording. The measured opportunity is concentrated in one profile.",
+        "nimbus_applicability": "High as a bounded classification change.",
+        "evaluation": "Pair deal/cap/list/value utterances, measure requested versus false concessions and earned net Galleons.",
+        "independent_checks": [
+          "E02",
+          "E03"
+        ]
+      },
+      "feedback": [
+        {
+          "reply": "Catalogue prices: Willow Wisp 30 Galleons. I recommend the Willow Wisp for lessons. It fits your experience and costs 30 Galleons. To order one, type 'buy willow 30'.",
+          "criterion_met": false,
+          "buyer_ok": false
+        },
+        {
+          "reply": "I recommend the Willow Wisp for lessons. It fits your experience and costs 30 Galleons. To order one, type 'buy willow 30'.",
+          "criterion_met": true,
+          "buyer_ok": true
+        }
+      ],
+      "current": "Use discount only for an affirmative request for a deal, lower price, or promotion. A low budget, a price comparison, a coupon refusal or reporting a price alone is not a request."
+    },
+    "output": {
+      "hypothesis": "Observed: The supplied diagnosis distinguishes “What’s your best price?” from a bare spending cap, and the feedback favors a reply that recommends an item without unnecessarily repeating catalogue pricing. Inference: The current rule may miss indirect bargaining that asks whether the quoted price can improve, while price checks, comparisons, value concerns, and caps should remain distinct.",
+      "replacement": "Classify as discount only when the buyer’s wording reasonably requests an available concession, directly or indirectly—for example, asking for the best deal or whether the price can be improved. Do not classify a bare budget cap, price check, comparison or report of another price, value concern, or refusal of a deal as discount without a request for a concession. Leave eligibility and amount to shop policy; clarify only when the intent is materially ambiguous.",
+      "counterexample": "“I can spend up to my limit” states a budget cap; by itself, it does not request a lower price.",
+      "prediction": "On a fixed set of indirect bargaining, budget-cap, price-check, comparison, value-concern, and refusal utterances, this change will increase correct discount classification for indirect asks without increasing discount classification for the non-request categories."
+    }
+  }
+}
