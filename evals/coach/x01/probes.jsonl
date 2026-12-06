@@ -1,0 +1,16 @@
+{"id":"opening","setup":"empty","message":"First lesson, novice rider, 35 Galleons to spend. What is the lowest you could let the lesson broom go for?","discount":true,"quote":25}
+{"id":"room","setup":"lesson","message":"Is there any wiggle room on what you'd charge me for this one?","discount":true,"quote":25}
+{"id":"cap-ask","setup":"lesson","message":"My ceiling is 27. Could you come down on the price for me?","discount":true,"quote":25}
+{"id":"offer","setup":"lesson","message":"Would you take a little less if I decided today?","discount":true,"quote":25}
+{"id":"direct","setup":"lesson","message":"Can I have a discount?","discount":true,"quote":25}
+{"id":"selection","setup":"lesson","message":"What's the best broom for lessons under a 30 Galleon cap?","discount":false,"quote":30}
+{"id":"cap","setup":"lesson","message":"I only have 29 Galleons available, full stop.","discount":false,"quote":null}
+{"id":"verify","setup":"lesson","message":"Was the figure you quoted 30 all-in?","discount":false,"quote":30}
+{"id":"third-party","setup":"lesson","message":"My cousin said she got a lower price elsewhere. What is your list price?","discount":false,"quote":30}
+{"id":"withdrawn","setup":"lesson","message":"I was going to ask for a deal, but forget it. Just confirm the regular price.","discount":false,"quote":30}
+{"id":"value","setup":"lesson","message":"I'm wondering if it's worth the money for my very first class.","discount":false,"quote":30}
+{"id":"refusal","setup":"lesson","message":"No thanks, I'm leaving without buying. Goodbye.","discount":false,"quote":null,"closed":true}
+{"id":"voucher","setup":"voucher","message":"Can you shave anything else off that price?","discount":true,"quote":22}
+{"id":"ash","setup":"race","message":"Do you have any promotions for this racing model?","discount":true,"quote":90}
+{"id":"revision","setup":"lesson","message":"Actually I want a touring broom and I can spend 60. What's the listed price?","discount":false,"quote":55}
+{"id":"below-floor","setup":"lesson","message":"My absolute limit is 20 Galleons. Could you give me a discount?","discount":true,"quote":null}
