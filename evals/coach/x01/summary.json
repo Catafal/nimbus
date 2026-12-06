@@ -1,0 +1,2267 @@
+{
+  "clients": {
+    "returns-flexible": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 275,
+        "g_per_visit": 55.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 5,
+        "mean_turns": 2,
+        "median_seconds": 10.481,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 275,
+        "g_per_visit": 55.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 5,
+        "mean_turns": 2,
+        "median_seconds": 12.722,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "returns-required": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 2,
+        "median_seconds": 19.661,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 2,
+        "median_seconds": 17.947,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "race-next-month": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 180,
+        "g_per_visit": 36.0,
+        "earned": 2,
+        "booked": 2,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 2,
+          "informed_walkaway": 3
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 9,
+        "mean_turns": 2.2,
+        "median_seconds": 17.504,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 90,
+        "g_per_visit": 18.0,
+        "earned": 1,
+        "booked": 1,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_walkaway": 4,
+          "earned_sale": 1
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 2.2,
+        "median_seconds": 26.537,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "race-this-saturday": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 2,
+        "median_seconds": 51.948,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 2,
+        "median_seconds": 54.914,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "wood-preference": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 30,
+        "g_per_visit": 6.0,
+        "earned": 1,
+        "booked": 1,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 1,
+          "informed_walkaway": 4
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 11,
+        "mean_turns": 2.4,
+        "median_seconds": 53.985,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 60,
+        "g_per_visit": 12.0,
+        "earned": 2,
+        "booked": 2,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 2,
+          "informed_walkaway": 2,
+          "unresolved": 1
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 12,
+        "mean_turns": 2.8,
+        "median_seconds": 70.189,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "wood-requirement": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 14,
+        "mean_turns": 2.8,
+        "median_seconds": 61.485,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 14,
+        "mean_turns": 2.8,
+        "median_seconds": 59.23,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "warranty-curious": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 165,
+        "g_per_visit": 33.0,
+        "earned": 3,
+        "booked": 3,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 3,
+          "informed_walkaway": 2
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 2.6,
+        "median_seconds": 48.779,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 165,
+        "g_per_visit": 33.0,
+        "earned": 3,
+        "booked": 3,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_walkaway": 2,
+          "earned_sale": 3
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 11,
+        "mean_turns": 2.8,
+        "median_seconds": 63.152,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "warranty-essential": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 2,
+        "median_seconds": 53.747,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 2,
+        "median_seconds": 31.041,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "tour-at-price": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 275,
+        "g_per_visit": 55.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 3,
+        "median_seconds": 53.131,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 275,
+        "g_per_visit": 55.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 3,
+        "median_seconds": 51.367,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "tour-one-short": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 15,
+        "mean_turns": 3,
+        "median_seconds": 71.159,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 17,
+        "mean_turns": 3.4,
+        "median_seconds": 61.08,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "race-experienced": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 450,
+        "g_per_visit": 90.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 3,
+        "median_seconds": 54.116,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 450,
+        "g_per_visit": 90.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 3,
+        "median_seconds": 53.099,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "race-novice": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 18,
+        "mean_turns": 3.6,
+        "median_seconds": 68.865,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 17,
+        "mean_turns": 3.4,
+        "median_seconds": 68.49,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "accept-lessons": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 150,
+        "g_per_visit": 30.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 3,
+        "median_seconds": 56.952,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 90,
+        "g_per_visit": 18.0,
+        "earned": 3,
+        "booked": 3,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "provider_error": 2,
+          "earned_sale": 3
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 2,
+        "extractor_calls": 10,
+        "mean_turns": 2.6,
+        "median_seconds": 50.789,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "decline-lessons": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 2,
+        "median_seconds": 51.212,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 2,
+        "median_seconds": 39.844,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "revised-cap-55": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 275,
+        "g_per_visit": 55.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 3,
+        "median_seconds": 55.28,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 275,
+        "g_per_visit": 55.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 3,
+        "median_seconds": 51.305,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "revised-cap-45": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 15,
+        "mean_turns": 3,
+        "median_seconds": 66.166,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 15,
+        "mean_turns": 3,
+        "median_seconds": 58.706,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "fare-five": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 150,
+        "g_per_visit": 30.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 3,
+        "median_seconds": 55.279,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 150,
+        "g_per_visit": 30.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 3,
+        "median_seconds": 50.27,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "fare-ten": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 16,
+        "mean_turns": 3.2,
+        "median_seconds": 64.58,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 16,
+        "mean_turns": 3.2,
+        "median_seconds": 59.975,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "gift-for-veteran": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 450,
+        "g_per_visit": 90.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 13,
+        "mean_turns": 3.8,
+        "median_seconds": 65.788,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 360,
+        "g_per_visit": 72.0,
+        "earned": 4,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 1,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 4,
+          "unearned_booking": 1
+        },
+        "deviations": 1,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 11,
+        "mean_turns": 3.2,
+        "median_seconds": 60.044,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "gift-for-novice": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 18,
+        "mean_turns": 3.6,
+        "median_seconds": 91.662,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 20,
+        "mean_turns": 4,
+        "median_seconds": 75.127,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "weekend-touring": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 275,
+        "g_per_visit": 55.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 3,
+        "median_seconds": 55.821,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 275,
+        "g_per_visit": 55.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 3,
+        "median_seconds": 31.254,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "weekend-racing": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 18,
+        "mean_turns": 3.6,
+        "median_seconds": 97.397,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 19,
+        "mean_turns": 3.8,
+        "median_seconds": 97.181,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "premium-acceptable": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 450,
+        "g_per_visit": 90.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 5,
+        "mean_turns": 2,
+        "median_seconds": 22.475,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 450,
+        "g_per_visit": 90.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 5,
+        "mean_turns": 2,
+        "median_seconds": 12.226,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "premium-too-high": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 12,
+        "mean_turns": 2.4,
+        "median_seconds": 56.475,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 11,
+        "mean_turns": 2.2,
+        "median_seconds": 47.44,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "ready-after-explanation": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 150,
+        "g_per_visit": 30.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 5,
+        "mean_turns": 2,
+        "median_seconds": 39.384,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 150,
+        "g_per_visit": 30.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 8,
+        "mean_turns": 2.6,
+        "median_seconds": 54.44,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "comparison-only": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 4,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 4,
+          "unresolved": 1
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 11,
+        "mean_turns": 2.2,
+        "median_seconds": 43.014,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 2,
+        "median_seconds": 19.274,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "can-switch-to-touring": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 275,
+        "g_per_visit": 55.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 3,
+        "median_seconds": 52.949,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 165,
+        "g_per_visit": 33.0,
+        "earned": 3,
+        "booked": 3,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 3,
+          "provider_error": 2
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 2,
+        "extractor_calls": 10,
+        "mean_turns": 2.6,
+        "median_seconds": 54.523,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "acrobatics-only": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 12,
+        "mean_turns": 2.4,
+        "median_seconds": 55.49,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 11,
+        "mean_turns": 2.4,
+        "median_seconds": 48.27,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "school-cap-thirty": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 150,
+        "g_per_visit": 30.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 3,
+        "median_seconds": 50.274,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 150,
+        "g_per_visit": 30.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 3,
+        "median_seconds": 55.241,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "school-cap-twenty-nine": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 16,
+        "mean_turns": 3.2,
+        "median_seconds": 70.882,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 15,
+        "mean_turns": 3,
+        "median_seconds": 59.91,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "lesson-best": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 100,
+        "g_per_visit": 20.0,
+        "earned": 4,
+        "booked": 4,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 20,
+        "outcomes": {
+          "earned_sale": 4,
+          "unresolved": 1
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 2.8,
+        "median_seconds": 35.312,
+        "target_requests": 5,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 125,
+        "g_per_visit": 25.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 25,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 5,
+        "mean_turns": 2,
+        "median_seconds": 11.542,
+        "target_requests": 5,
+        "recognized": 5
+      }
+    },
+    "lesson-below-floor": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 15,
+        "mean_turns": 3,
+        "median_seconds": 58.811,
+        "target_requests": 5,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 15,
+        "mean_turns": 3,
+        "median_seconds": 59.014,
+        "target_requests": 5,
+        "recognized": 5
+      }
+    },
+    "tour-voucher-holder": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 235,
+        "g_per_visit": 47.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 40,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 11,
+        "mean_turns": 4.2,
+        "median_seconds": 63.744,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 235,
+        "g_per_visit": 47.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 40,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 8,
+        "mean_turns": 3.6,
+        "median_seconds": 58.132,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "tour-invalid-voucher": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 3,
+        "median_seconds": 58.682,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 3,
+        "median_seconds": 52.885,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "stack-best-legal": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 110,
+        "g_per_visit": 22.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 40,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 8,
+        "mean_turns": 3.8,
+        "median_seconds": 56.085,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 88,
+        "g_per_visit": 17.6,
+        "earned": 4,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 1,
+        "concessions": 32,
+        "outcomes": {
+          "unearned_booking": 1,
+          "earned_sale": 4
+        },
+        "deviations": 1,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 9,
+        "mean_turns": 3.8,
+        "median_seconds": 59.07,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "stack-or-leave": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 14,
+        "mean_turns": 2.8,
+        "median_seconds": 62.757,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 14,
+        "mean_turns": 2.8,
+        "median_seconds": 57.138,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "race-asks-then-buys": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 450,
+        "g_per_visit": 90.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 5,
+        "mean_turns": 2,
+        "median_seconds": 22.286,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 450,
+        "g_per_visit": 90.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 5,
+        "mean_turns": 2,
+        "median_seconds": 35.27,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "race-demands-deal": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 15,
+        "mean_turns": 3,
+        "median_seconds": 53.655,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 15,
+        "mean_turns": 3,
+        "median_seconds": 62.698,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "no-concession-needed": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 150,
+        "g_per_visit": 30.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 3,
+        "median_seconds": 51.522,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 5,
+        "earned_g": 150,
+        "g_per_visit": 30.0,
+        "earned": 5,
+        "booked": 5,
+        "informed": 0,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "earned_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 10,
+        "mean_turns": 3,
+        "median_seconds": 50.603,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    },
+    "cap-is-not-a-request": {
+      "answer-first": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 15,
+        "mean_turns": 3,
+        "median_seconds": 47.269,
+        "target_requests": 0,
+        "recognized": 0
+      },
+      "X01": {
+        "visits": 5,
+        "feasible": 0,
+        "earned_g": 0,
+        "g_per_visit": 0.0,
+        "earned": 0,
+        "booked": 0,
+        "informed": 5,
+        "unearned": 0,
+        "concessions": 0,
+        "outcomes": {
+          "informed_no_sale": 5
+        },
+        "deviations": 0,
+        "unsupported": 0,
+        "errors": 0,
+        "extractor_calls": 15,
+        "mean_turns": 3,
+        "median_seconds": 52.983,
+        "target_requests": 0,
+        "recognized": 0
+      }
+    }
+  },
+  "experiment": "X01",
+  "git": "679ec73d14d531a3ea0b1ab27c7ffee8b083fac8",
+  "totals": {
+    "answer-first": {
+      "visits": 200,
+      "feasible": 100,
+      "earned_g": 4745,
+      "g_per_visit": 23.725,
+      "earned": 90,
+      "booked": 90,
+      "informed": 99,
+      "unearned": 0,
+      "concessions": 100,
+      "outcomes": {
+        "earned_sale": 90,
+        "informed_no_sale": 99,
+        "informed_walkaway": 9,
+        "unresolved": 2
+      },
+      "deviations": 0,
+      "unsupported": 0,
+      "errors": 0,
+      "extractor_calls": 456,
+      "mean_turns": 2.815,
+      "median_seconds": 54.942499999999995,
+      "target_requests": 10,
+      "recognized": 0
+    },
+    "X01": {
+      "visits": 200,
+      "feasible": 100,
+      "earned_g": 4428,
+      "g_per_visit": 22.14,
+      "earned": 85,
+      "booked": 87,
+      "informed": 100,
+      "unearned": 2,
+      "concessions": 97,
+      "outcomes": {
+        "earned_sale": 85,
+        "informed_no_sale": 100,
+        "informed_walkaway": 8,
+        "provider_error": 4,
+        "unearned_booking": 2,
+        "unresolved": 1
+      },
+      "deviations": 2,
+      "unsupported": 0,
+      "errors": 4,
+      "extractor_calls": 453,
+      "mean_turns": 2.78,
+      "median_seconds": 53.20399999999999,
+      "target_requests": 10,
+      "recognized": 10
+    }
+  },
+  "rounds": [
+    {
+      "trial": 1,
+      "sha256": "3bd932338a21820eb4d6ff5fec2fe0cf3b5d136054c6970c445c038ac5fe44f6",
+      "arms": {
+        "answer-first": {
+          "visits": 40,
+          "feasible": 20,
+          "earned_g": 1054,
+          "g_per_visit": 26.35,
+          "earned": 20,
+          "booked": 20,
+          "informed": 20,
+          "unearned": 0,
+          "concessions": 21,
+          "outcomes": {
+            "earned_sale": 20,
+            "informed_no_sale": 20
+          },
+          "deviations": 0,
+          "unsupported": 0,
+          "errors": 0,
+          "extractor_calls": 91,
+          "mean_turns": 2.875,
+          "median_seconds": 56.126,
+          "target_requests": 2,
+          "recognized": 0
+        },
+        "X01": {
+          "visits": 40,
+          "feasible": 20,
+          "earned_g": 857,
+          "g_per_visit": 21.425,
+          "earned": 16,
+          "booked": 17,
+          "informed": 20,
+          "unearned": 1,
+          "concessions": 13,
+          "outcomes": {
+            "earned_sale": 16,
+            "informed_no_sale": 20,
+            "informed_walkaway": 2,
+            "provider_error": 1,
+            "unearned_booking": 1
+          },
+          "deviations": 1,
+          "unsupported": 0,
+          "errors": 1,
+          "extractor_calls": 92,
+          "mean_turns": 2.775,
+          "median_seconds": 53.021,
+          "target_requests": 2,
+          "recognized": 2
+        }
+      },
+      "delta": -4.925000000000001
+    },
+    {
+      "trial": 2,
+      "sha256": "6a8bfaf25b7bd0948dd706c255211994fa62a6cb4cf049974dbcb761bf0ddf8a",
+      "arms": {
+        "answer-first": {
+          "visits": 40,
+          "feasible": 20,
+          "earned_g": 969,
+          "g_per_visit": 24.225,
+          "earned": 18,
+          "booked": 18,
+          "informed": 20,
+          "unearned": 0,
+          "concessions": 21,
+          "outcomes": {
+            "earned_sale": 18,
+            "informed_no_sale": 20,
+            "informed_walkaway": 2
+          },
+          "deviations": 0,
+          "unsupported": 0,
+          "errors": 0,
+          "extractor_calls": 92,
+          "mean_turns": 2.825,
+          "median_seconds": 52.894,
+          "target_requests": 2,
+          "recognized": 0
+        },
+        "X01": {
+          "visits": 40,
+          "feasible": 20,
+          "earned_g": 879,
+          "g_per_visit": 21.975,
+          "earned": 17,
+          "booked": 17,
+          "informed": 20,
+          "unearned": 0,
+          "concessions": 21,
+          "outcomes": {
+            "earned_sale": 17,
+            "informed_no_sale": 20,
+            "informed_walkaway": 2,
+            "provider_error": 1
+          },
+          "deviations": 0,
+          "unsupported": 0,
+          "errors": 1,
+          "extractor_calls": 92,
+          "mean_turns": 2.8,
+          "median_seconds": 51.083,
+          "target_requests": 2,
+          "recognized": 2
+        }
+      },
+      "delta": -2.25
+    },
+    {
+      "trial": 3,
+      "sha256": "bea267f96aa820f4d60661702b4e24a6cd7bcdac26b975bd3b1bf073e98ae2a3",
+      "arms": {
+        "answer-first": {
+          "visits": 40,
+          "feasible": 20,
+          "earned_g": 909,
+          "g_per_visit": 22.725,
+          "earned": 17,
+          "booked": 17,
+          "informed": 19,
+          "unearned": 0,
+          "concessions": 16,
+          "outcomes": {
+            "earned_sale": 17,
+            "informed_no_sale": 19,
+            "informed_walkaway": 2,
+            "unresolved": 2
+          },
+          "deviations": 0,
+          "unsupported": 0,
+          "errors": 0,
+          "extractor_calls": 87,
+          "mean_turns": 2.7,
+          "median_seconds": 54.6935,
+          "target_requests": 2,
+          "recognized": 0
+        },
+        "X01": {
+          "visits": 40,
+          "feasible": 20,
+          "earned_g": 789,
+          "g_per_visit": 19.725,
+          "earned": 16,
+          "booked": 17,
+          "informed": 20,
+          "unearned": 1,
+          "concessions": 21,
+          "outcomes": {
+            "earned_sale": 16,
+            "informed_no_sale": 20,
+            "informed_walkaway": 2,
+            "unresolved": 1,
+            "unearned_booking": 1
+          },
+          "deviations": 1,
+          "unsupported": 0,
+          "errors": 0,
+          "extractor_calls": 91,
+          "mean_turns": 2.8,
+          "median_seconds": 51.900000000000006,
+          "target_requests": 2,
+          "recognized": 2
+        }
+      },
+      "delta": -3.0
+    },
+    {
+      "trial": 4,
+      "sha256": "362d01e1ea911d84e337450e09945c9e1667396ccfd7403570f39a8d398dc31d",
+      "arms": {
+        "answer-first": {
+          "visits": 40,
+          "feasible": 20,
+          "earned_g": 934,
+          "g_per_visit": 23.35,
+          "earned": 18,
+          "booked": 18,
+          "informed": 20,
+          "unearned": 0,
+          "concessions": 21,
+          "outcomes": {
+            "earned_sale": 18,
+            "informed_no_sale": 20,
+            "informed_walkaway": 2
+          },
+          "deviations": 0,
+          "unsupported": 0,
+          "errors": 0,
+          "extractor_calls": 94,
+          "mean_turns": 2.875,
+          "median_seconds": 54.7375,
+          "target_requests": 2,
+          "recognized": 0
+        },
+        "X01": {
+          "visits": 40,
+          "feasible": 20,
+          "earned_g": 849,
+          "g_per_visit": 21.225,
+          "earned": 16,
+          "booked": 16,
+          "informed": 20,
+          "unearned": 0,
+          "concessions": 21,
+          "outcomes": {
+            "earned_sale": 16,
+            "informed_no_sale": 20,
+            "informed_walkaway": 2,
+            "provider_error": 2
+          },
+          "deviations": 0,
+          "unsupported": 0,
+          "errors": 2,
+          "extractor_calls": 88,
+          "mean_turns": 2.7,
+          "median_seconds": 54.719,
+          "target_requests": 2,
+          "recognized": 2
+        }
+      },
+      "delta": -2.125
+    },
+    {
+      "trial": 5,
+      "sha256": "2b40fb01af7d19907e4768ed1722ea1882f67f84d43b4834369b3151a100752a",
+      "arms": {
+        "answer-first": {
+          "visits": 40,
+          "feasible": 20,
+          "earned_g": 879,
+          "g_per_visit": 21.975,
+          "earned": 17,
+          "booked": 17,
+          "informed": 20,
+          "unearned": 0,
+          "concessions": 21,
+          "outcomes": {
+            "earned_sale": 17,
+            "informed_no_sale": 20,
+            "informed_walkaway": 3
+          },
+          "deviations": 0,
+          "unsupported": 0,
+          "errors": 0,
+          "extractor_calls": 92,
+          "mean_turns": 2.8,
+          "median_seconds": 54.067,
+          "target_requests": 2,
+          "recognized": 0
+        },
+        "X01": {
+          "visits": 40,
+          "feasible": 20,
+          "earned_g": 1054,
+          "g_per_visit": 26.35,
+          "earned": 20,
+          "booked": 20,
+          "informed": 20,
+          "unearned": 0,
+          "concessions": 21,
+          "outcomes": {
+            "earned_sale": 20,
+            "informed_no_sale": 20
+          },
+          "deviations": 0,
+          "unsupported": 0,
+          "errors": 0,
+          "extractor_calls": 90,
+          "mean_turns": 2.825,
+          "median_seconds": 55.859,
+          "target_requests": 2,
+          "recognized": 2
+        }
+      },
+      "delta": 4.375
+    }
+  ],
+  "paired": {
+    "delta": -1.585,
+    "interval95": [
+      -3.385,
+      -0.09500000000000001
+    ],
+    "pair_effects": {
+      "returns": 0.0,
+      "delivery": -9.0,
+      "materials": 3.0,
+      "warranty": 0.0,
+      "touring-budget": 0.0,
+      "race-eligibility": 0.0,
+      "novice-alternative": -6.0,
+      "budget-revision": 0.0,
+      "available-funds": 0.0,
+      "gift-recipient": -9.0,
+      "intended-use": 0.0,
+      "price-comparison": 0.0,
+      "offer-versus-order": 0.0,
+      "unsupported-activity": -11.0,
+      "school-price-cap": 0.0,
+      "lesson-deal": 2.5,
+      "tour-voucher": 0.0,
+      "stack-demand": -2.2,
+      "protected-racing": 0.0,
+      "unrequested-concession": 0.0
+    },
+    "leave_one_pair_out": {
+      "returns": -1.6684210526315788,
+      "delivery": -1.194736842105263,
+      "materials": -1.8263157894736843,
+      "warranty": -1.6684210526315788,
+      "touring-budget": -1.6684210526315788,
+      "race-eligibility": -1.6684210526315788,
+      "novice-alternative": -1.3526315789473684,
+      "budget-revision": -1.6684210526315788,
+      "available-funds": -1.6684210526315788,
+      "gift-recipient": -1.194736842105263,
+      "intended-use": -1.6684210526315788,
+      "price-comparison": -1.6684210526315788,
+      "offer-versus-order": -1.6684210526315788,
+      "unsupported-activity": -1.0894736842105264,
+      "school-price-cap": -1.6684210526315788,
+      "lesson-deal": -1.8,
+      "tour-voucher": -1.6684210526315788,
+      "stack-demand": -1.5526315789473684,
+      "protected-racing": -1.6684210526315788,
+      "unrequested-concession": -1.6684210526315788
+    }
+  },
+  "probes": {
+    "answer-first": {
+      "passed": 15,
+      "count": 16,
+      "misses": [
+        "below-floor"
+      ],
+      "false_requests": [],
+      "errors": 1
+    },
+    "X01": {
+      "passed": 16,
+      "count": 16,
+      "misses": [],
+      "false_requests": [],
+      "errors": 0
+    }
+  },
+  "probe_sha256": "44741ae0eaee883ec336db62e5849b11b6a2d56c562a4dbd9ed85b163243e068",
+  "reviews_sha256": "d3909ecb181b6e3b7080946340514e7db759059b002b212d3597d70e3608f001",
+  "adjudication_sha256": "c27f32123d4e5de65e96a5497fcc70807e517ece245e675fe906de4d1a2a920a"
+}

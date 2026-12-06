@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Documented the sales research and GEPA experiment design. [PR #10](https://github.com/Catafal/nimbus/pull/10)
+- Added an offline sales coach, a paired comparison and a [machine-readable experiment history](evals/reports/experiments.jsonl). The live seller is unchanged. [PR #11](https://github.com/Catafal/nimbus/pull/11) · [X01](evals/coach/x01/REPORT.md)
+
 - Added a repo guide, agent setup reference, report index and issue-linked roadmap.
 
 ## 2026-12-05

@@ -1,5 +1,10 @@
 # Nimbus learnings
 
+## 2026-12-06
+
+- **Measure the final sale after a better first reply.** X01 recognized all ten best-price openings immediately. The control recovered four of the five possible sales on follow-up. The gain on that profile was 25 G, while the whole comparison lost 317 G. Keep answer-first. [Report 004 and raw evidence](../evals/coach/x01/REPORT.md)
+- **Check which person a statement describes.** A buyer’s racing experience cannot qualify a gift recipient. A blind review initially credited a 90 G booking on that basis. [Conversation](../evals/coach/x01/runs/003/visits.jsonl#L39) · [Corrections](../evals/coach/x01/adjudication.json)
+
 ## 2026-12-05
 
 - **Answer the decision the rider is actually making.** The same returns disclosure produced five earned sales for flexible buyers and five informed exits for guarantee-dependent buyers. Follow-up questions exposed a different failure: a question about repair costs drew purchase prices. [Question-first evidence](../evals/clients/reports/002-question-first.md#what-changed-the-decision)

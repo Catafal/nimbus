@@ -59,10 +59,10 @@ def judge(batch):
     try:
         response = json.loads(complete(PROMPT, shape, json.dumps(payload)))
     except (RuntimeError, ValueError) as error:
-        return [dict(key=key(row), error=str(error)) for row in batch]
+        return [dict(transcript_sha256=key(row), error=str(error)) for row in batch]
     results = []
     for name, row in zip(visits, batch, strict=True):
-        record = dict(key=key(row), note=response.get(name))
+        record = dict(transcript_sha256=key(row), note=response.get(name))
         try:
             validate(record["note"], row)
         except (TypeError, ValueError, KeyError) as error:
@@ -80,9 +80,11 @@ def read_notes(path):
     if not path.exists():
         return {}
     header, *rows = map(json.loads, path.read_text().splitlines())
-    if header != metadata():
+    # X01 captured the same rubric before the receipt field was renamed from key.
+    original = dict(metadata(), judge="ed51f86320fa3e38df833e2dfd3e29ee9eac9434cffec617c2f668f08e5bbb0e")
+    if header != metadata() and not (path == STUDY / "reviews.jsonl" and header == original):
         raise ValueError("Review instructions changed")
-    return {r["key"]: r["note"] for r in rows if "error" not in r}
+    return {r["transcript_sha256"]: r["note"] for r in rows if "error" not in r}
 
 
 def main():

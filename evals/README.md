@@ -4,6 +4,7 @@ Use `make check` for offline regression tests and saved-evidence checks. Use the
 
 | Suite | When to use it | Readout |
 | --- | --- | --- |
+| [Fixed sales coach](coach/README.md) | Compare one reviewed instruction with the concurrent answer-first seller. | [X01](coach/x01/REPORT.md) · [Machine-readable history](reports/experiments.jsonl) |
 | [First rider evaluation](#first-rider-evaluation) | Check the original fit, price, revision and consent cases. | [Frozen v1 scorecard](results/README.md) |
 | [Matched challenges](challenge/README.md) | Compare paired purchase decisions and customer questions on fixed scripts. | [Challenge scorecard](challenge/results/README.md) |
 | [Adaptive returns pilot](adaptive/README.md) | Reproduce the two-persona disclosure control. | [Pilot result](adaptive/README.md#first-measured-result) |
