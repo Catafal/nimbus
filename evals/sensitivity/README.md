@@ -16,6 +16,10 @@ The weak seller uses the unmodified answer-first extractor. Its shop suppresses 
 
 The archived files link by one-based receipt line, trial, profile and arm. The judgment key is the digest of public turns, terminal state and private criterion. A review batch can contain multiple conversations. Retain invalid attempts. Compare the primary booking effect by resampling all five repeats of each of the six openings together. A 95% percentile interval from six openings is descriptive and cannot establish real-world conversion.
 
+## Transport sensitivity
+
+After seeing provider failures in the first sweep, we tightened the automated transport check to flag any error for review. This conservative check is supplemental. The plan already blocks expansion on a systematic outage. For an observed booking difference D, report [D − failed eligible visits on the left, D + failed eligible visits on the right]. This allows each failed undecided shopper to buy or leave, without assigning hypothetical orders to exit controls. The bounds concern missing outcomes only. They are separate from sampling uncertainty. The original scheduled denominators and zero credits remain fixed.
+
 ## Historical audit
 
 The [original confirmation](../evolution/search/confirmation/decisions.json) is unchanged. The strict checklist flags 18 of 120 met decisions. Only four change revenue. On [line 79](../evolution/search/confirmation/visits.jsonl#L79), the clerk gave the 60 G difference but omitted Willow's use and the explicit experience minimum. On [line 55](../evolution/search/confirmation/visits.jsonl#L55), the judge incorrectly described the gap as missing. The evidence still falls short on use and eligibility. A flag agreement can mask a faulty explanation.

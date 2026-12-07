@@ -59,6 +59,13 @@ class Pilot(unittest.TestCase):
         self.assertEqual(contrast["interval95"][0], 0)
         self.assertEqual(contrast["excluding_one"]["coast"], 0)
 
+    def test_transport_bounds_do_not_count_exit_failures_as_orders(self):
+        pairs = {k: {"a": {"matching": 0, "feasible_errors": 2, "errors": 5},
+                     "b": {"matching": 1, "feasible_errors": 1}} for k in REQUIRED}
+        contrast = analyze.contrast(pairs, "a", "b")
+        self.assertEqual(contrast["missing_order_bounds"], [-6, 12])
+        self.assertEqual(contrast["additional"], 6)
+
     def test_blinding(self):
         with visits.reviewer(CLIENTS) as rev:
             public = rev.public_visit(dict(rider=CLIENTS[0].name, clerk="P05", turns=[], end="error", error="x"))
@@ -88,3 +95,18 @@ class Pilot(unittest.TestCase):
         self.assertTrue(result["disagreement"])
         self.assertEqual(result["outcome"], "unearned_booking")
         self.assertEqual(result["value"], 0)
+
+    def test_published_receipts_replay_without_live_calls(self):
+        root = audit.HERE
+        with patch("subprocess.run", side_effect=AssertionError("Unexpected live call")):
+            summary, scores = analyze.analyze()
+        self.assertEqual(summary, json.loads((root / "summary.json").read_text()))
+        self.assertEqual(scores, list(map(json.loads, (root / "scores.jsonl").read_text().splitlines())))
+        ledger = root.parent / "reports/experiments.jsonl"
+        record, = [r for r in map(json.loads, ledger.read_text().splitlines()) if r["id"] == "V02"]
+        self.assertEqual(summary["arms"], record["arms"])
+        self.assertEqual(len(scores), 180)
+        for arm in summary["arms"].values():
+            self.assertEqual((arm["visits"], arm["feasible"], arm["available_g"]), (60, 30, 1875))
+        self.assertIn("transport", summary["decision"]["blockers"])
+        self.assertFalse(summary["decision"]["automatic_promotion"])

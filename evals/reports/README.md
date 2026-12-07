@@ -23,6 +23,7 @@ The [evaluation guide](../README.md) explains how to run the suites. The [roadma
 | [X10 · Commercial](../evolution/REPORT.md) · [PR #19](https://github.com/Catafal/nimbus/pull/19) | Compare answer-first, X09 and X10 on three cohorts. | +5.735 G/visit versus X09 on indirect buyers. Safety and broad gates failed. |
 | [X11 and X12](../evolution/search/REPORT.md) | Isolate comparison behavior and research access. | X11 seeded search. The research advantage depended on one opening. |
 | [X13 · Search](../evolution/search/ANCESTRY.md) · [Confirmation](../evolution/search/REPORT.md#selection-and-confirmation) | Match nine proposals and 90 visits per method. | P05 led on selection. Confirmation +4.50 G/visit with an interval crossing zero. Keep answer-first. |
+| [V02 · Buyer sensitivity](../sensitivity/REPORT.md) · [PR #20](https://github.com/Catafal/nimbus/pull/20) | Audit confirmation and vary advice on 12 new profiles over five sweeps. | Provider errors interrupted 137/180 visits. Keep answer-first and freeze P05 until measurement is reliable. |
 
 Publish each new report beside the suite that produced it and add it to this index. Record the seller revision, PR, hypothesis, change, evaluation settings, linked receipts, gains, regressions and decision to keep, revise or drop the change. Label any change to the buyer or scorer so the report can distinguish it from a seller change.
 

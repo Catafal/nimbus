@@ -46,3 +46,5 @@ The [offline retrospective](../evals/analyst/REPORT.md) separates that safety qu
 ## 7 December 2026 · Measure buyer sensitivity before expanding
 
 [Accepted decision and checks](../evals/sensitivity/plan.md). Freeze P05 for comparison and retain answer-first in production. Audit the confirmation grader and test whether uncertain customers change their booking decisions when advice is withheld. Defer more buyers, new generations and recursive coaching until the measurement can distinguish better explanation from new orders. Keep the old suites as regressions.
+
+[V02 result](../evals/sensitivity/REPORT.md). Provider failures interrupted 137 of 180 visits. Verify the subscription runner on unrelated fixtures and reconcile disclosure grading before a separate replication.

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Froze P05 as a research reference. Audited confirmation grades and tested buyer sensitivity against an offer-only control. Kept answer-first. [PR #20](https://github.com/Catafal/nimbus/pull/20) · [V02](evals/sensitivity/REPORT.md)
+
 - Tested indirect benefit guidance and comparison coaching. Recorded three generations, the serial control and a separate confirmation. Kept answer-first. [PR #19](https://github.com/Catafal/nimbus/pull/19) · [X10](evals/evolution/REPORT.md) · [X11–X13](evals/evolution/search/REPORT.md)
 
 - Added shared conversation branching, a live A/A calibration and a sealed 40-profile test. X09 passed on voucher buyers. The X10 indirect-benefit pilot passed 12/12 probes. Kept production frozen. [PR #18](https://github.com/Catafal/nimbus/pull/18) · [Validation](evals/validation/REPORT.md) · [Pilot](evals/coach/x10/REPORT.md)

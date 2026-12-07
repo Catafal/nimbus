@@ -2,6 +2,7 @@
 
 ## 2026-12-07
 
+- **Specify the facts a buyer needs.** Requiring explicit racing use on ridge-week changes three 55 G decisions. Freeze the disclosure checklist before new visits and measure bookings separately. [Audit](../evals/sensitivity/README.md#historical-audit)
 - **Separate bookings from earned credit.** P05 and answer-first each booked 30 confirmation orders. Three more met the rubric under P05. Removing one opening erased the gain. [Confirmation](../evals/evolution/search/REPORT.md#selection-and-confirmation)
 - **Keep a serial comparator.** Both methods reached the development ceiling. No eligible specialists had complementary revenue wins. Record unused crossover opportunities and excluded proposals. [History](../evals/evolution/search/ANCESTRY.md)
 

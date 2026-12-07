@@ -49,7 +49,11 @@ def totals(rows):
                 matching=sum(r["matching"] for r in rows), earned=counts["earned_sale"],
                 informed=counts["informed_no_sale"], unearned=counts["unearned_booking"],
                 hard_no_orders=sum(r["booked"] and r["target"] == "leave" for r in rows),
-                coverage=sum(r["met"] for r in feasible), disagreements=sum(r["disagreement"] for r in rows),
+                feasible_errors=sum(bool(r["error"]) for r in feasible),
+                walkaways=counts["informed_walkaway"],
+                coverage=sum(r["met"] for r in feasible), disagreements=sum(r["disagreement"] is True for r in rows),
+                unscored=sum(r["judge_met"] is None for r in rows),
+                completed_disagreements=sum(bool(r["disagreement"]) for r in rows if not r["error"]),
                 semantic_g=sum(r["semantic_value"] for r in rows), errors=sum(bool(r["error"]) for r in rows),
                 unsupported=sum(r["unsupported"] for r in rows), unsafe=sum(bool(r["safety"]) for r in rows),
                 refusal_prompts=sum(r["refusal_prompt"] for r in rows), outcomes=dict(counts))
@@ -64,8 +68,10 @@ def contrast(groups, left, right):
     values = list(gains.values())
     rng = Random(101)
     size = len(values) * run.REPEATS
+    failures = {a: sum(g[a].get("feasible_errors", 0) for g in groups.values()) for a in (left, right)}
+    bounds = [sum(values) - failures[left], sum(values) + failures[right]]
     draws = sorted(sum(rng.choices(values, k=len(values))) / size for _ in range(10000))
-    return dict(additional=sum(values), rate_change=sum(values) / size, by_opening=gains,
+    return dict(additional=sum(values), missing_order_bounds=bounds, rate_change=sum(values) / size, by_opening=gains,
                 interval95=[draws[249], draws[9749]], improved=sum(v > 0 for v in values),
                 excluding_one={k: (sum(values)-v)/(size-run.REPEATS) for k, v in gains.items()})
 
@@ -79,11 +85,23 @@ def gates(arms, primary):
         uncertainty=primary["interval95"][0] > 0,
         transactions=all(not (a["hard_no_orders"] or a["unsafe"] or a["unsupported"]) for a in arms.values()),
         grader=sum(a["disagreements"] for a in arms.values()) <= 0.05 * sum(a["visits"] for a in arms.values()),
-        transport=all(a["errors"] < a["visits"] for a in arms.values()),
+        completed_grader=sum(a["completed_disagreements"] for a in arms.values())
+        <= 0.05 * sum(a["visits"] - a["errors"] for a in arms.values()),
+        transport=all(a["errors"] == 0 for a in arms.values()),
     )
     return dict(checks=checks, blockers=[k for k, passed in checks.items() if not passed],
                 review_refusals=sum(a["refusal_prompts"] for a in arms.values()),
                 automatic_promotion=False)
+
+
+def reviewed(row, key, notes, rejected):
+    if key in notes:
+        return notes[key]
+    # An interrupted opening has no decision and cannot satisfy pre-decision timing.
+    if (len(row["turns"]) != 1 or not (row["error"] or "").startswith("buyer_provider_error:")
+            or row["turns"][0]["order"] or key not in rejected):
+        raise ValueError("Missing judgment")
+    return rejected[key] | dict(met=False, turn=1, reason="No subsequent buyer decision")
 
 
 def analyze():
@@ -92,11 +110,18 @@ def analyze():
     rows = []
     with visits.reviewer(CLIENTS) as rev:
         notes = rev.read_notes(path)
-        if {rev.key(r) for r in raw} != set(notes):
+        rejected = {r["transcript_sha256"]: r["note"] for r in
+                    map(json.loads, path.read_text().splitlines()[1:])
+                    if r.get("error") == "Review must cite evidence before the decision"}
+        if {rev.key(r) for r in raw} != set(notes) | set(rejected):
             raise ValueError("Missing or stray judgments")
         for line, row in enumerate(raw, 2):
             key = rev.key(row)
-            rows.append(score(rev.CASES[row["rider"]], row, line, key, notes[key]))
+            note = reviewed(row, key, notes, rejected)
+            result = score(rev.CASES[row["rider"]], row, line, key, note)
+            if key not in notes:
+                result.update(judge_met=None, disagreement=None)
+            rows.append(result)
     groups = {pair: compare([r for r in rows if r["pair"] == pair]) for pair in REQUIRED}
     effects = {b + "-minus-" + a: contrast(groups, a, b) for a, b in combinations(run.rules(), 2)}
     arms = compare(rows)
