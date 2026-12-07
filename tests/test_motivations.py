@@ -4,7 +4,8 @@ import unittest
 from unittest.mock import patch
 
 from evals.adaptive import riders
-from evals.motivations import decision, probes, profiles, study
+from evals.motivations import decision, diagnostics, probes, profiles, study
+from evals.motivations.river import check
 from evals.sensitivity.audit import evidence
 from evals.sensitivity.cases import REQUIRED
 
@@ -64,3 +65,33 @@ class MotivationTests(unittest.TestCase):
                                       {"checks": {"alternative": second}})
             self.assertEqual(verdict["eligible_for_search"], first and second)
             self.assertFalse(verdict["automatic_promotion"])
+
+    def test_archive_replays_offline_and_keeps_experiments_distinct(self):
+        root = study.HERE
+        with patch("subprocess.run", side_effect=AssertionError("Unexpected live call")):
+            result = decision.decision()
+            paired = diagnostics.compare_first_replies()
+        self.assertEqual(result, json.loads((root / "decision.json").read_text()))
+        self.assertEqual(paired, json.loads((root / "first-replies.json").read_text()))
+        self.assertEqual(len(paired), 30)
+        self.assertEqual(sum(x["booking_change"] for x in paired if x["same"]), 4)
+        self.assertEqual(len(result["clients"]), 36)
+        self.assertFalse(result["eligible_for_search"])
+        self.assertEqual(result["blockers"], ["visits.incremental", "visits.breadth", "visits.uncertainty"])
+        ledger = (root.parent / "reports/experiments.jsonl").read_text()
+        record, = [r for r in map(json.loads, ledger.splitlines()) if r["id"] == "V04"]
+        self.assertEqual(record["arms"], json.loads((root / "summary.json").read_text())["arms"])
+        self.assertEqual(sum(a["visits"] for a in record["arms"].values()), 180)
+        self.assertEqual(record["runs"], ["evals/motivations/visits.jsonl"])
+
+    def test_clarification_is_separate_and_only_changes_private_costs(self):
+        self.assertEqual(check.ORIGINAL, profiles.replace(check.CLIENT, private=check.ORIGINAL.private))
+        self.assertIn("no rental or fitting charges", check.CLIENT.private)
+        with patch("subprocess.run", side_effect=AssertionError("Unexpected live call")):
+            result = check.results()
+        self.assertEqual(result, json.loads((check.HERE / "summary.json").read_text()))
+        self.assertEqual(len(result["scores"]), 15)
+        self.assertEqual(sum(a["booked"] for a in result["arms"].values()), 11)
+        ledger = (study.HERE.parent / "reports/experiments.jsonl").read_text()
+        record, = [r for r in map(json.loads, ledger.splitlines()) if r["id"] == "V04-R"]
+        self.assertEqual(record["arms"], result["arms"])

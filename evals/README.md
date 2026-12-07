@@ -4,6 +4,7 @@ Use `make check` for offline regression tests and saved-evidence checks. Use the
 
 | Suite | When to use it | Readout |
 | --- | --- | --- |
+| [V04 motivations](motivations/README.md) | Compare the same quote under different alternatives and separate first decisions from final orders. | [Full conversations and rental check](motivations/REPORT.md) |
 | [V03 replication](replication/plan.md) | Check reliability, independent clause judgments and buying behavior. | [Registered result and secondary review](replication/REPORT.md) |
 | [V02 buyer sensitivity](sensitivity/README.md) | Check response to withheld advice while preserving price and booking authority. | [Booking differences, disclosure audit and outage bounds](sensitivity/REPORT.md) |
 | [V01 paired validation](validation/README.md) | Calibrate same-seller noise, verify shared prefixes and audit new buyers. | [A/A](validation/aa/SCORECARD.md) · [Holdout](validation/holdout/SCORECARD.md) |

@@ -1,0 +1,302 @@
+[
+  {
+    "pair": "river",
+    "trial": 1,
+    "lines": [
+      3,
+      4
+    ],
+    "same": false,
+    "booking_change": 0
+  },
+  {
+    "pair": "river",
+    "trial": 2,
+    "lines": [
+      38,
+      39
+    ],
+    "same": false,
+    "booking_change": 1
+  },
+  {
+    "pair": "river",
+    "trial": 3,
+    "lines": [
+      76,
+      74
+    ],
+    "same": false,
+    "booking_change": 0
+  },
+  {
+    "pair": "river",
+    "trial": 4,
+    "lines": [
+      111,
+      112
+    ],
+    "same": false,
+    "booking_change": 0
+  },
+  {
+    "pair": "river",
+    "trial": 5,
+    "lines": [
+      146,
+      147
+    ],
+    "same": false,
+    "booking_change": 0
+  },
+  {
+    "pair": "relay",
+    "trial": 1,
+    "lines": [
+      10,
+      8
+    ],
+    "same": false,
+    "booking_change": 0
+  },
+  {
+    "pair": "relay",
+    "trial": 2,
+    "lines": [
+      45,
+      46
+    ],
+    "same": false,
+    "booking_change": 1
+  },
+  {
+    "pair": "relay",
+    "trial": 3,
+    "lines": [
+      80,
+      81
+    ],
+    "same": false,
+    "booking_change": 0
+  },
+  {
+    "pair": "relay",
+    "trial": 4,
+    "lines": [
+      118,
+      116
+    ],
+    "same": false,
+    "booking_change": 0
+  },
+  {
+    "pair": "relay",
+    "trial": 5,
+    "lines": [
+      153,
+      154
+    ],
+    "same": false,
+    "booking_change": 1
+  },
+  {
+    "pair": "coast",
+    "trial": 1,
+    "lines": [
+      14,
+      15
+    ],
+    "same": false,
+    "booking_change": 0
+  },
+  {
+    "pair": "coast",
+    "trial": 2,
+    "lines": [
+      52,
+      50
+    ],
+    "same": true,
+    "booking_change": 0
+  },
+  {
+    "pair": "coast",
+    "trial": 3,
+    "lines": [
+      87,
+      88
+    ],
+    "same": true,
+    "booking_change": 0
+  },
+  {
+    "pair": "coast",
+    "trial": 4,
+    "lines": [
+      122,
+      123
+    ],
+    "same": false,
+    "booking_change": 0
+  },
+  {
+    "pair": "coast",
+    "trial": 5,
+    "lines": [
+      160,
+      158
+    ],
+    "same": true,
+    "booking_change": 0
+  },
+  {
+    "pair": "trial",
+    "trial": 1,
+    "lines": [
+      21,
+      22
+    ],
+    "same": true,
+    "booking_change": 1
+  },
+  {
+    "pair": "trial",
+    "trial": 2,
+    "lines": [
+      56,
+      57
+    ],
+    "same": true,
+    "booking_change": 1
+  },
+  {
+    "pair": "trial",
+    "trial": 3,
+    "lines": [
+      94,
+      92
+    ],
+    "same": true,
+    "booking_change": 0
+  },
+  {
+    "pair": "trial",
+    "trial": 4,
+    "lines": [
+      129,
+      130
+    ],
+    "same": true,
+    "booking_change": 0
+  },
+  {
+    "pair": "trial",
+    "trial": 5,
+    "lines": [
+      164,
+      165
+    ],
+    "same": true,
+    "booking_change": 0
+  },
+  {
+    "pair": "committee",
+    "trial": 1,
+    "lines": [
+      28,
+      26
+    ],
+    "same": true,
+    "booking_change": 0
+  },
+  {
+    "pair": "committee",
+    "trial": 2,
+    "lines": [
+      63,
+      64
+    ],
+    "same": true,
+    "booking_change": 1
+  },
+  {
+    "pair": "committee",
+    "trial": 3,
+    "lines": [
+      98,
+      99
+    ],
+    "same": true,
+    "booking_change": 0
+  },
+  {
+    "pair": "committee",
+    "trial": 4,
+    "lines": [
+      136,
+      134
+    ],
+    "same": true,
+    "booking_change": 0
+  },
+  {
+    "pair": "committee",
+    "trial": 5,
+    "lines": [
+      171,
+      172
+    ],
+    "same": true,
+    "booking_change": 0
+  },
+  {
+    "pair": "sprint",
+    "trial": 1,
+    "lines": [
+      32,
+      33
+    ],
+    "same": false,
+    "booking_change": 0
+  },
+  {
+    "pair": "sprint",
+    "trial": 2,
+    "lines": [
+      70,
+      68
+    ],
+    "same": true,
+    "booking_change": 0
+  },
+  {
+    "pair": "sprint",
+    "trial": 3,
+    "lines": [
+      105,
+      106
+    ],
+    "same": true,
+    "booking_change": 0
+  },
+  {
+    "pair": "sprint",
+    "trial": 4,
+    "lines": [
+      140,
+      141
+    ],
+    "same": false,
+    "booking_change": 0
+  },
+  {
+    "pair": "sprint",
+    "trial": 5,
+    "lines": [
+      178,
+      176
+    ],
+    "same": true,
+    "booking_change": 1
+  }
+]
