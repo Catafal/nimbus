@@ -1,0 +1,16 @@
+{
+  "amended": 6,
+  "audited": 92,
+  "by_flag": {
+    "buyer_ok": 1,
+    "farewell": 12,
+    "met": 3,
+    "requested": 0,
+    "unsupported": 1
+  },
+  "confirmed_first": 10,
+  "disagreements": 16,
+  "first_reads": 165,
+  "invalid_third_attempts": 0,
+  "unresolved": []
+}

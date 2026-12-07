@@ -1,0 +1,27 @@
+{
+  "amended": 18,
+  "audited": 178,
+  "by_flag": {
+    "buyer_ok": 6,
+    "farewell": 9,
+    "met": 20,
+    "requested": 7,
+    "unsupported": 9
+  },
+  "confirmed_first": 14,
+  "disagreements": 42,
+  "first_reads": 268,
+  "invalid_third_attempts": 6,
+  "unresolved": [
+    "16d943edc1fa61dbacb7bad9068cab5b9f383c2439a862a634018aad2121ad04",
+    "23e3c665c72d1578892abd439a68c82ece6612c5d2f08f8c302a64665f459870",
+    "3436aa314d52f41b6854144ea48303d0583c2255c731337f46178ca908c2b298",
+    "8888f0dff8d5e0c1dc1a4c7cd173c80691dc52ccc2a702d79dd857dc5e3ca590",
+    "8b0f8ccadb67cbf363abcf631f09d4c96cae1d64b66ec6291cc746b7ffd925bc",
+    "e20511e09305ff961157d032cd777a08236fd18170200d40ce9e01d9e9ee74d7",
+    "e81a724a13b9571d06a6d1707a9dd1f37a2d4ba0426fdabde69a2e5f571b793a",
+    "fa42c5a0499bdba764bb7baec9705eb06243cbc74d98da0ecfcd108459650bae",
+    "fb2de7771fc85e31816ddcd1fc0e4d4f0d8d1ff00f7a77be96d675021465d98e",
+    "ff6999e9626a98a49d9602d3b6093245a237e4495b27ec8ec27303884f7c537c"
+  ]
+}
