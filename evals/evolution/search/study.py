@@ -197,7 +197,8 @@ def evolve(root, initial, workers):
             folder = root / f"{method}-{number:02}"
             if workers is not None:
                 folder.mkdir(exist_ok=True)
-            batch = generation(folder, method, number, history, seed, workers)
+            active = None if (folder / "decisions.json").exists() else workers
+            batch = generation(folder, method, number, history, seed, active)
             history.extend(batch["candidates"])
             rounds.append(batch)
         nominee = best(history)

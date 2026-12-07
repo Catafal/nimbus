@@ -1,11 +1,13 @@
 """Search outcomes must be recoverable without contacting a model."""
 import json
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 import providers
 from evals.evolution.run import HERE, seller
-from evals.evolution.search import study, visits
+from evals.evolution.search import coach, study, visits
 
 
 def child(name, a, b, **extra):
@@ -48,3 +50,18 @@ class Population(unittest.TestCase):
                 self.assertEqual((len(cases), len(openings)), (12, 6))
                 self.assertEqual(sum(c["target"] == "leave" for c in cases), 6)
                 seen.update(openings)
+
+    def test_fixed_coach_has_one_treatment(self):
+        left = coach._request("logs", [], study.FOCUS)
+        right = coach._request("research", [], study.FOCUS)
+        self.assertEqual([r["id"] for r in right["input"].pop("principles")], ["P02", "P03", "P05"])
+        for key in ("model", "effort", "instructions", "input", "fields"):
+            self.assertEqual(left[key], right[key])
+        for turn in left["input"]["examples"]:
+            self.assertEqual(set(turn), {"turns", "outcome", "earned_g"})
+
+    def test_restart_requires_existing_proof(self):
+        with TemporaryDirectory() as folder, patch.object(study.coach, "propose") as propose:
+            with self.assertRaises(FileNotFoundError):
+                study.proposal(Path(folder), "P01", "search", [], study.FOCUS, True)
+            propose.assert_not_called()
