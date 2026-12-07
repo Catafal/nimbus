@@ -1,0 +1,52 @@
+{
+  "negotiation": {
+    "control_g": {
+      "003": 4435,
+      "X01": 4745,
+      "X06": 5040,
+      "X07-negotiation": 4728,
+      "X08-negotiation": 4800,
+      "X09-negotiation": 4565
+    },
+    "comparisons": 15,
+    "median_abs_delta": 1.2,
+    "range_abs_delta": [
+      0.085,
+      3.025
+    ],
+    "x09_sweep_deltas": [
+      -0.625,
+      1.5,
+      2.875,
+      2.25,
+      -1.375
+    ],
+    "sweep_sd": 1.842637376154082,
+    "original_delta": 0.925,
+    "final_delta": 0.925
+  },
+  "objections": {
+    "control_g": {
+      "006": 3575,
+      "X07-objections": 4337,
+      "X08-objections": 4009,
+      "X09-objections": 4100
+    },
+    "comparisons": 6,
+    "median_abs_delta": 1.9049999999999998,
+    "range_abs_delta": [
+      0.455,
+      3.81
+    ],
+    "x09_sweep_deltas": [
+      -2.325,
+      -0.075,
+      2.6,
+      -3.5,
+      -0.2
+    ],
+    "sweep_sd": 2.345807430289196,
+    "original_delta": 0.115,
+    "final_delta": -0.7
+  }
+}

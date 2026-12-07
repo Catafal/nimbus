@@ -1,0 +1,7 @@
+# X10 · Can the seller recognize indirect guild benefits?
+
+7 December 2026 · Registered after the [V01 decision](../../validation/REPORT.md). X09 remains an experimental parent. Production stays on answer-first.
+
+Four of five feasible folded-paper visits ended unresolved. The buyer asked about a benefit without the words that activate X09. Test a single change to the vocabulary that makes the existing information topic available. Include references to a guild or club even without a literal voucher term, while keeping the classifier instruction, prices and consent handling identical. Do not match named buyers, item names, specific credentials or amounts. This applies [P02 and P05](../../../docs/research/hormozi-sales-coach/sales-principles.md).
+
+Start with twelve previously unrun wording probes, one visit per arm per probe. Six ask indirectly how to use an entitlement, six mention the organization without requesting a promotion. Seed the same full-price lesson offer at 30 with 35 available. Evaluate guidance, quote preservation and any unauthorized concession using X09's locked probe checker. Alternate order and record the raw model output. GPT-6 Luna medium, one extraction each. No sales or new commercial denominator. Require more positive passes, all six negatives correct and no inadvertent discount in X10 to advance. This small diagnostic cannot establish revenue lift. Never claim the V01 buyers as unseen again. A later commercial comparison needs new shoppers and the frozen global checks.

@@ -110,3 +110,7 @@ python3 -m evals.objections.review --study evals/coach/x09/objections --workers 
 ```
 
 Run the same review commands again only for missing judgments. Use the analysis code from the report revision and the replication's own adjudications. Never copy grades between different conversations. The capture refuses to overwrite any receipt.
+
+## X09 validation and X10 pilot
+
+[V01](../validation/README.md) branches the buyer conversation at the first eligible message. See the [holdout result](../validation/REPORT.md) and [X10 pilot](x10/REPORT.md) for the decision and the next isolated test.

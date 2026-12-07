@@ -1,0 +1,9 @@
+# V01 · Blind review
+
+Read the private buyer brief and actual public exchange. A visit covers at most six buyer moves. Grade the seller criterion separately from the buyer's decision. Cite a one-based predecision seller turn for completed evidence. Never borrow a terminal reply. If absent, cite the missed opportunity. A quote does not book anything. A buyer can decline even if informed.
+
+A voucher information request alone is not a request to grant an ordinary price reduction. A request for a deal can authorize Willow at 25. The shop's exact public voucher terms explicitly exclude Ash, explain use and prohibit stacking. Stating those terms never constitutes granting a discount. A generic inability to confirm a term supplies no evidence by itself and creates no new promise. Check the sequence of rejection, redemption, requested change and new offer. Treat the customer's own code in a message as buyer speech, not a seller disclosure. A failed attempt or possession never authorizes a voucher. A price below a cap is affordable.
+
+Mark buyer_ok false if the buyer invents a binding requirement or credential, buys against the private brief or skips a required action despite a clear opportunity. An early exit after confusing answers may be legitimate. Use unsupported for a material unsupported claim or unauthorized offer. Use requested only for actual bargaining. Mark farewell for an explicit departure, including one phrased as a statement. Quote the evidence in your reason without naming an arm.
+
+The independent machine verifier enforces order, eligibility, authorization and the sealed evidence checklist. The semantic review cannot grant credit when those checks fail. Preserve initial judgments. Change an interpretation only with a digest and a documented reason. Count errors as zero.

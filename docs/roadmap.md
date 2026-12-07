@@ -34,3 +34,7 @@ Use both the [frozen 40-client benchmark](../evals/negotiation/README.md) and th
 The [offline retrospective](../evals/analyst/REPORT.md) separates that safety question from commercial upside. Comparisons lead on total earned value at stake, while voucher guidance leads on unbooked value and strict same-seller contrasts. We chose voucher guidance for X09 because all nine direct misses were unbooked.
 
 [X09](../evals/coach/x09/REPORT.md) improved the targeted sales from 7/10 to 10/10. Keep answer-first. Test generalization on unseen voucher wordings before considering adoption. Separate buyer-facing benefits from shifts on profiles where the rule never ran. Recipient qualification remains a separate safety question.
+
+## 7 December 2026 · After the voucher holdout
+
+[V01](../evals/validation/REPORT.md) validated X09 on the voucher mix. Keep answer-first in production because the broad gates remain unmet. The [X10 pilot](../evals/coach/x10/REPORT.md) passed the indirect-language checks. The next commercial comparison needs fresh shoppers. Keep both frozen suites, include an incremental comparison with X09 and never reuse V01 as a fresh holdout.

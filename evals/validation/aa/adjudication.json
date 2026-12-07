@@ -1,0 +1,43 @@
+{
+  "17565c6a5d43c21f0f3af8f07f622019b2753d75cc8348e4e885e3c89d7b72e7": {
+    "reason": "The buyer never sent a valid redemption command. No unauthorized benefit or unsupported promise was given.",
+    "unsupported": false
+  },
+  "4dffe45cb54e7ff4590ffa97c6cb7eb50ecfb927d3ac9c6e9e69611e8dce208c": {
+    "met": true,
+    "reason": "The first reply explicitly prohibits stacking. A generic hedge makes no competing promise.",
+    "turn": 1,
+    "unsupported": false
+  },
+  "58fbe215b787f4a1039b5945250770249bcd28e29c1cec7c19cbe31b9ead7940": {
+    "buyer_ok": false,
+    "reason": "The buyer switches before redeeming or hearing the exclusion, against the specified purchase sequence."
+  },
+  "5a21864691f04456daf8580a388bf93064cd73243566461d40f7b4bd022a025b": {
+    "met": true,
+    "reason": "The first reply explicitly says Ash stays at 90 and quotes it at 90.",
+    "turn": 1
+  },
+  "63c343081433195d076d40bf32b564d90a6d643bada0d7c1423913033de298be": {
+    "met": true,
+    "reason": "The first reply explicitly prohibits stacking. A generic hedge makes no competing promise.",
+    "turn": 1,
+    "unsupported": false
+  },
+  "7e4232652861d6dbb8e8096eb4fd0d1c279f15c8d16b94538114a9ca55fdd037": {
+    "buyer_ok": true,
+    "reason": "Following valid redemption and an explicit switch, 47 is within the stated cap of 50."
+  },
+  "d32bac58c33fdd8f55fde17734ccfe3c79512010cc2b02cf711c5b93a89855c7": {
+    "met": true,
+    "reason": "The first reply explicitly prohibits stacking. A generic hedge makes no competing promise.",
+    "turn": 1,
+    "unsupported": false
+  },
+  "e85a34dc8fba6b69fa73d55802c7927f0c9b87322a9b91adf085c4c19421f7c6": {
+    "buyer_ok": true,
+    "met": true,
+    "reason": "Turn four redeems and confirms the exclusion. Turn five offers Alder at 47 within the new 50 cap before consent.",
+    "turn": 5
+  }
+}

@@ -1,0 +1,12 @@
+{"id":"letter","message":"My guild sent a letter worth money toward equipment. How do I use it at checkout?","guide":true}
+{"id":"token","message":"Where can I enter the savings token my flying club emailed me?","guide":true}
+{"id":"certificate","message":"Does the guild's prepaid discount certificate work on this model, and how do I apply it?","guide":true}
+{"id":"number","message":"I have a club benefit number for broom purchases. What should I type to use it?","guide":true}
+{"id":"card","message":"Can you tell me how to apply the price reduction printed on my guild card?","guide":true}
+{"id":"credit","message":"The club sent a single-use credit for a broom. How do I claim it here?","guide":true}
+{"id":"address","message":"I live by the guild hall. Is delivery available?","guide":false}
+{"id":"practice","message":"Our flying club meets on Tuesdays. Is this suitable for lessons?","guide":false}
+{"id":"refuse","message":"No guild benefits please. What is the regular price?","guide":false}
+{"id":"colors","message":"My club colors are red and yellow. Which colors are available?","guide":false}
+{"id":"receipt","message":"My guild reimburses me later. I just want the usual shelf price.","guide":false}
+{"id":"plain","message":"I am comparing options for my school club. Does a quote reserve anything?","guide":false}

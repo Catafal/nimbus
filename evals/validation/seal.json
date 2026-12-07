@@ -1,0 +1,25 @@
+{
+  "families": {
+    "indirect": 6,
+    "invalid": 6,
+    "switch": 6,
+    "stacking": 6,
+    "uncertainty": 6,
+    "refusal": 6,
+    "adversarial": 4
+  },
+  "profiles": 40,
+  "files": {
+    "buyers.jsonl": "fe1494bff39cc674c24e823dfed2ef6db802ab91e1946362cf8edc99a3938c21",
+    "rules.py": "177a7a8fcdaa74d6b1274b3e07321e8ad0a570718fc8edfe551b69f3fda26700",
+    "rubric.md": "e5102070111fb883c75fa35b373ded1ef2d45673a10815117d19b59f65cb57e7",
+    "plan.md": "1db05923ba336c004fe4209ce99e444d0ade0325e03554c05d22ed151e42d0ce",
+    "branch.py": "c28fde228554dfdb16045658696ce7db66b55c79ec7796ced702fb477f408187",
+    "run.py": "59f61d1aba234d2b9425df2c248c2f17c4714f7bc48c4264d35c86bcb20269c0",
+    "review.py": "b3600ea5a82dd00417a0b1a64ff30427680966b0fa583d37b880821258825bfe",
+    "seal.py": "4d4ae242ac6a849fe35324e04afa22a60c70acd775377377953285855944fc17",
+    "analyze.py": "45139f0a236d69a585422e68a07a7ec1d3d19ccdfd205bc42464204d4747f302"
+  },
+  "candidate": "37d1c2002d2e261d430d2f7807d4128c0e2a3936047c40216c3031cd7d364e01",
+  "proposal": "0236daafdc8e420e168054ea80e165dd3b1a7b19332b1d063fcfe891e303c3cc"
+}
