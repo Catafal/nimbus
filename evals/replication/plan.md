@@ -9,3 +9,7 @@ Keep the exact V02 order, clients, prices, prompts, five sweeps and three seller
 Use the original booking comparison and all V02 checks, including zero provider errors and at most 5% disagreement on completed visits. The original six openings remain the resampling units. Track earned net G per scheduled visit, conversion, walkaways, unearned orders and refusal prompts. Separately archive every review attempt. Neither preflight nor calibration enters the commercial totals. Replication tests the instrument on exposed shoppers. It cannot support promotion.
 
 Resume bounded seller search only if every check passes. Use separate development cases and keep all V02 and V03 profiles out of coach inputs. If buyers fail to respond despite good coverage, change the simulator first. If the grading, transport or authority checks fail, diagnose those before selecting a seller. Do not lower thresholds after observing outcomes.
+
+## Pre-capture amendment · calibration
+
+The [first calibration](calibration.jsonl) passed 6/8. On V02 lines 89 and 127 the judge acknowledged seeing only the name Ash and still passed the comparison. Require a separate independent Boolean for each clause and conjunct them mechanically. Preserve both calibrations. Recheck the same eight before opening the replication. This is a development check on known examples. The full replication still has the same independent discrepancy threshold.

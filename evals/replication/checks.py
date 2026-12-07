@@ -3,18 +3,20 @@ from contextlib import contextmanager
 import json
 from unittest.mock import patch
 
+from evals.replication import clauses
 from evals.replication.transport import DEADLINE, FIXTURES, HERE, WORKERS, bounded
 from evals.sensitivity import analyze, run
 from evals.sensitivity.run import CLIENTS, visits
 
-CALIBRATION = HERE / "calibration.jsonl"
+CALIBRATION = HERE / "clause-calibration.jsonl"
 POSITIVES = (46, 147)
 
 
 @contextmanager
 def reviewer():
     with visits.reviewer(CLIENTS) as rev, patch.object(rev, "RUBRIC", HERE / "rubric.md"):
-        yield rev
+        with patch.object(rev, "judge", clauses.judge):
+            yield rev
 
 
 def calibrate(live=False):
