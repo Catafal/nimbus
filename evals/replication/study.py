@@ -3,6 +3,7 @@ from itertools import combinations
 import json
 import subprocess
 
+from evals.replication.clauses import verified_notes
 from evals.replication.checks import calibrate, preflight, reviewer, verify_record
 from evals.replication.transport import DEADLINE, HERE, WORKERS, bounded, collect
 from evals.sensitivity import analyze, run
@@ -39,7 +40,7 @@ def replay():
 def analyze_rows(raw):
     scores = []
     with reviewer() as rev:
-        notes = rev.read_notes(REVIEWS)
+        notes = verified_notes(REVIEWS, raw)
         if {rev.key(r) for r in raw} != set(notes):
             raise ValueError("Review coverage mismatch")
         for line, row in enumerate(raw, 2):

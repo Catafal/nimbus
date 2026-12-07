@@ -51,3 +51,21 @@ def judge(batch):
             record["error"] = str(exc)
         records.append(record)
     return records
+
+
+def verified_notes(path, rows):
+    indexed = {review.key(row): row for row in rows}
+    notes = review.read_notes(path)
+    accepted = set()
+    for line in path.read_text().splitlines()[1:]:
+        record = json.loads(line)
+        key = record["transcript_sha256"]
+        if key not in indexed or key in accepted:
+            raise ValueError("Stray or duplicate judgment")
+        if "error" not in record:
+            if grade(record["answer"], indexed[key]) != notes[key]:
+                raise ValueError("Judgment does not match the recorded clauses")
+            accepted.add(key)
+    if accepted != set(indexed):
+        raise ValueError("Incomplete blind judgments")
+    return notes

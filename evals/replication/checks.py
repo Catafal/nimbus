@@ -28,7 +28,7 @@ def calibrate(live=False):
         if live:
             with bounded():
                 visits._judge(CALIBRATION, rows, 2)
-        notes = rev.read_notes(CALIBRATION)
+        notes = clauses.verified_notes(CALIBRATION, rows)
         if set(notes) != {rev.key(r) for r in rows} or len(rows) != 8:
             raise ValueError("Incomplete calibration")
         for row, s in zip(rows, cases, strict=True):
