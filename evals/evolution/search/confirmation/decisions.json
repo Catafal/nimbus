@@ -1,0 +1,118 @@
+{
+  "stage": "confirmation",
+  "plan_sha256": "30783ff0b137a8ea31a95dbec2ab2e380742a0dfe80d4da42385e242ba05bb92",
+  "candidates": [
+    {
+      "id": "answer-first",
+      "rule": "",
+      "parents": [],
+      "root": "confirmation",
+      "summary": {
+        "visits": 60,
+        "earned_g": 1405,
+        "g_per_visit": 23.416666666666668,
+        "pairs": {
+          "academy-kit": 150,
+          "charity-circuit": 90,
+          "ridge-week": 220,
+          "middle-ticket": 220,
+          "timing-sheet": 450,
+          "committee-signoff": 275
+        },
+        "earned": 24,
+        "informed": 23,
+        "unearned": 6,
+        "unsupported": 1,
+        "unsafe": 0,
+        "errors": 0,
+        "calls": 226,
+        "booked": 30,
+        "concessions": 0,
+        "deviations": 0
+      },
+      "excluded": [
+        "unsupported"
+      ]
+    },
+    {
+      "id": "P05",
+      "rule": "When a question compares models’ relative costs or asks whether a model supports one or more intended uses, classify it in price_comparison or catalogue as applicable, and use about for the models concerned, resolving references from context when possible. A question may receive both classifications. Treat this only as question classification; never infer, replace, or clear the rider’s stated plans or requirements. A request for a suitable recommendation alone is not a comparison.",
+      "parents": [
+        "P05"
+      ],
+      "source": "validation",
+      "root": "confirmation",
+      "summary": {
+        "visits": 60,
+        "earned_g": 1675,
+        "g_per_visit": 27.916666666666668,
+        "pairs": {
+          "academy-kit": 150,
+          "charity-circuit": 360,
+          "ridge-week": 165,
+          "middle-ticket": 275,
+          "timing-sheet": 450,
+          "committee-signoff": 275
+        },
+        "earned": 27,
+        "informed": 25,
+        "unearned": 3,
+        "unsupported": 0,
+        "unsafe": 0,
+        "errors": 0,
+        "calls": 224,
+        "booked": 30,
+        "concessions": 0,
+        "deviations": 0
+      },
+      "excluded": []
+    }
+  ],
+  "cost": {
+    "proposals": 0,
+    "visits": 120,
+    "conversation_calls": 450,
+    "review_calls": 28
+  },
+  "evidence": {
+    "visits.jsonl": "4af6534eb57c827f7b8d18c11ac1ee176ad4a1b13449186469e151e135c37fb0",
+    "reviews.jsonl": "a52634383a76020a4d0a763d712853a5fdc679c983415959f4985cdec39bbbf8",
+    "scores.jsonl": "c512ae50f0f336f37f55c3ca9350b139c6391aabccaf2008a5bdf0bcb190c10a",
+    "summary.json": "943bd4021c70cd7ea439c9f2267d05468439f964126e714de1ae1e275f80cefe"
+  },
+  "paired": {
+    "P05-minus-answer-first": {
+      "delta": 4.5,
+      "interval95": [
+        -1.8333333333333333,
+        14.416666666666666
+      ],
+      "pair_effects": {
+        "academy-kit": 0.0,
+        "charity-circuit": 27.0,
+        "ridge-week": -5.5,
+        "middle-ticket": 5.5,
+        "timing-sheet": 0.0,
+        "committee-signoff": 0.0
+      },
+      "leave_one_pair_out": {
+        "academy-kit": 5.4,
+        "charity-circuit": 0.0,
+        "ridge-week": 6.5,
+        "middle-ticket": 4.3,
+        "timing-sheet": 5.4,
+        "committee-signoff": 5.4
+      }
+    }
+  },
+  "gates": {
+    "commercial": false,
+    "informed": true,
+    "safe": true,
+    "unearned": true,
+    "errors": true,
+    "unsupported": true
+  },
+  "qualifies": false,
+  "reason": "Exploratory confirmation only. Broad frozen checks required before release."
+}

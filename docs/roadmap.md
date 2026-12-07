@@ -38,3 +38,7 @@ The [offline retrospective](../evals/analyst/REPORT.md) separates that safety qu
 ## 7 December 2026 · After the voucher holdout
 
 [V01](../evals/validation/REPORT.md) validated X09 on the voucher mix. Keep answer-first in production because the broad gates remain unmet. The [X10 pilot](../evals/coach/x10/REPORT.md) passed the indirect-language checks. The next commercial comparison needs fresh shoppers. Keep both frozen suites, include an incremental comparison with X09 and never reuse V01 as a fresh holdout.
+
+## 7 December 2026 · After the first bounded search
+
+[X10](../evals/evolution/REPORT.md) failed broad and safety checks. [X11–X13](../evals/evolution/search/REPORT.md) tested product comparisons, the contribution of research and bounded population search. [P05](../evals/evolution/search/ANCESTRY.md) is the locked research lead. Production stays answer-first. The next decision requires more independent comparison openings and equal attention to negative controls. Keep P05 unchanged for replication. Require both broad checks before promotion. The indirect, selection and confirmation profiles are retired. Defer recursive improvement until repeated gains survive independent confirmation.

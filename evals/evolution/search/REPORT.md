@@ -41,3 +41,26 @@ Both methods started with X11. They shared the same proposal budget, adaptive vi
 The five feasible orders were worth at most 285 G per pass. P02 already reached that ceiling with two informed exits. P05 retained the revenue and improved exits to four. P08 and P09 tied P05, so the stable ID selected P05. S03 reached the same score and held the serial lead. Both instructions route compound comparisons to the two available topics while preserving the buyer's intended use. S03 explicitly mentions implied savings. The [92-word proposal](evolution/population-02/P06.json) exceeded the 90-word limit and was excluded. Three population and four serial proposals had visit errors. The eligible parents never won on different revenue pairs, so the crossover condition never fired. This run tests selection and mutation only.
 
 One visit per profile per child makes the development ranking noisy. Choosing the highest observed score further biases it upward. The reserved cohorts are the check on that selection.
+
+## Selection and confirmation
+
+**Keep answer-first. P05 remains a research candidate.** Both nominees tied at 30 bookings on selection. P05 earned all 30, one more than S03. The 30 G difference came from grain, a counterexample. P05 led S03 by 0.50 G/visit with a paired interval from 0 to 1.50. S03 delivered one more informed exit. The registered ranking locked P05 before opening confirmation. There is insufficient evidence to favor one search method.
+
+| Phase and seller | G/visit | Earned G | Earned / 60 | Conversion | Informed / 30 | Unearned / booked | Unsupported | Errors |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Selection · answer-first | 23.67 | 1,420 | 24 | 40.0% | 19 | 6/30 | 0 | 0 |
+| Selection · P05 | 29.17 | 1,750 | 30 | 50.0% | 26 | 0/30 | 0 | 0 |
+| Selection · S03 | 28.67 | 1,720 | 29 | 48.3% | 27 | 1/30 | 0 | 0 |
+| Confirmation · answer-first | 23.42 | 1,405 | 24 | 40.0% | 23 | 6/30 | 1 | 0 |
+| Confirmation · P05 | 27.92 | 1,675 | 27 | 45.0% | 25 | 3/30 | 0 | 0 |
+
+The selection gain for P05 over answer-first was +5.50 G/visit, interval 0 to +12.83. For S03 it was +5.00, interval −1.00 to +12.83. In one [reference sale](validation/visits.jsonl#L40) the seller explained the price gap and recommended Alder without explaining Willow's intended use. [P05](validation/visits.jsonl#L38) explained both uses before consent. Both booked the same model. Only one earned credit.
+
+The confirmation gain was **+4.50 G/visit**, 95% interval **−1.83 to +14.42**. The net 270 G came from three more qualifying 90 G orders on [charity-circuit](confirmation/visits.jsonl#L6). A 55 G improvement on middle-ticket offset a 55 G loss on [ridge-week](confirmation/visits.jsonl#L34). The other three openings tied. Removing charity-circuit leaves zero gain. P05 passed the measured safety and informed-exit checks but failed the commercial uncertainty requirement. There was no increase in total bookings. These outcomes reflect simulated qualification under the rubric.
+
+| Phase | Decision | Visits | Judgments | Individual grades |
+| --- | --- | --- | --- | --- |
+| Selection | [Lock](validation/decisions.json) | [180 visits](validation/visits.jsonl) | [Blind reads](validation/reviews.jsonl) | [Scores](validation/scores.jsonl) |
+| Confirmation | [Gates](confirmation/decisions.json) | [120 visits](confirmation/visits.jsonl) | [Blind reads](confirmation/reviews.jsonl) | [Scores](confirmation/scores.jsonl) |
+
+Across X11 through confirmation we spent 21 proposal slots, 730 scheduled visits, 2,845 buyer and seller calls and 184 review batches. These counts exclude X10 and offline replay. Both reserved sets are exposed. Before another promotion decision, test P05 unchanged on new varied comparisons with enough distinct openings to check concentration, then require the two broad suites. Avoid tuning against either retired set. Defer X14 because the prerequisite of repeated confirmed gains remains unmet.

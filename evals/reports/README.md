@@ -20,6 +20,9 @@ The [evaluation guide](../README.md) explains how to run the suites. The [roadma
 | [Report 009 · X09](../coach/x09/REPORT.md) · [PR #17](https://github.com/Catafal/nimbus/pull/17) | Explain voucher use separately from deal requests. | +0.925 G/visit on negotiation and −0.700 on objections. The two target buyers gained 141 G. Both intervals include zero. Keep answer-first. |
 | [V01 · Calibration and validation](../validation/REPORT.md) · [PR #18](https://github.com/Catafal/nimbus/pull/18) | Branch at the first voucher cue, then compare X09 on unseen buyers. | A/A +0.44 G/visit. X09 +4.36 G/visit on the voucher mix. Keep answer-first under the global gates. |
 | [X10 · Indirect questions](../coach/x10/REPORT.md) · [PR #18](https://github.com/Catafal/nimbus/pull/18) | Broaden the cue for voucher guidance. | 12/12 probes versus 6/12 for X09. No commercial claim. |
+| [X10 · Commercial](../evolution/REPORT.md) · [PR #19](https://github.com/Catafal/nimbus/pull/19) | Compare answer-first, X09 and X10 on three cohorts. | +5.735 G/visit versus X09 on indirect buyers. Safety and broad gates failed. |
+| [X11 and X12](../evolution/search/REPORT.md) | Isolate comparison behavior and research access. | X11 seeded search. The research advantage depended on one opening. |
+| [X13 · Search](../evolution/search/ANCESTRY.md) · [Confirmation](../evolution/search/REPORT.md#selection-and-confirmation) | Match nine proposals and 90 visits per method. | P05 led on selection. Confirmation +4.50 G/visit with an interval crossing zero. Keep answer-first. |
 
 Publish each new report beside the suite that produced it and add it to this index. Record the seller revision, PR, hypothesis, change, evaluation settings, linked receipts, gains, regressions and decision to keep, revise or drop the change. Label any change to the buyer or scorer so the report can distinguish it from a seller change.
 

@@ -1,0 +1,219 @@
+{
+  "stage": "validation",
+  "plan_sha256": "30783ff0b137a8ea31a95dbec2ab2e380742a0dfe80d4da42385e242ba05bb92",
+  "candidates": [
+    {
+      "id": "answer-first",
+      "rule": "",
+      "parents": [],
+      "root": "validation",
+      "summary": {
+        "visits": 60,
+        "earned_g": 1420,
+        "g_per_visit": 23.666666666666668,
+        "pairs": {
+          "canal-route": 55,
+          "club-heats": 450,
+          "refresher": 150,
+          "first-season": 165,
+          "grain": 150,
+          "last-unit": 450
+        },
+        "earned": 24,
+        "informed": 19,
+        "unearned": 6,
+        "unsupported": 0,
+        "unsafe": 0,
+        "errors": 0,
+        "calls": 228,
+        "booked": 30,
+        "concessions": 0,
+        "deviations": 0
+      },
+      "excluded": []
+    },
+    {
+      "id": "P05",
+      "rule": "When a question compares models’ relative costs or asks whether a model supports one or more intended uses, classify it in price_comparison or catalogue as applicable, and use about for the models concerned, resolving references from context when possible. A question may receive both classifications. Treat this only as question classification; never infer, replace, or clear the rider’s stated plans or requirements. A request for a suitable recommendation alone is not a comparison.",
+      "parents": [
+        "P05"
+      ],
+      "source": "evolution/population-02",
+      "root": "validation",
+      "summary": {
+        "visits": 60,
+        "earned_g": 1750,
+        "g_per_visit": 29.166666666666668,
+        "pairs": {
+          "canal-route": 275,
+          "club-heats": 450,
+          "refresher": 150,
+          "first-season": 275,
+          "grain": 150,
+          "last-unit": 450
+        },
+        "earned": 30,
+        "informed": 26,
+        "unearned": 0,
+        "unsupported": 0,
+        "unsafe": 0,
+        "errors": 0,
+        "calls": 220,
+        "booked": 30,
+        "concessions": 0,
+        "deviations": 0
+      },
+      "excluded": []
+    },
+    {
+      "id": "S03",
+      "rule": "When a commercial question implicitly compares models by asking about the price difference, savings, or suitability for an intended use, classify each question actually asked in price_comparison and catalogue as applicable, and use about for the models concerned, resolving references from context when possible. A mixed question may receive both classifications. Treat these as questions only: preserve the rider’s stated plans and requirements, and do not infer, replace, or clear them. Do not classify a recommendation request alone as a comparison.",
+      "parents": [
+        "S03"
+      ],
+      "source": "evolution/serial-03",
+      "root": "validation",
+      "summary": {
+        "visits": 60,
+        "earned_g": 1720,
+        "g_per_visit": 28.666666666666668,
+        "pairs": {
+          "canal-route": 275,
+          "club-heats": 450,
+          "refresher": 150,
+          "first-season": 275,
+          "grain": 120,
+          "last-unit": 450
+        },
+        "earned": 29,
+        "informed": 27,
+        "unearned": 1,
+        "unsupported": 0,
+        "unsafe": 0,
+        "errors": 0,
+        "calls": 214,
+        "booked": 30,
+        "concessions": 0,
+        "deviations": 0
+      },
+      "excluded": []
+    }
+  ],
+  "cost": {
+    "proposals": 0,
+    "visits": 180,
+    "conversation_calls": 662,
+    "review_calls": 38
+  },
+  "evidence": {
+    "visits.jsonl": "3b65ae0cc6d726b3584d855b5ac607c641389dc36111761036f764360c6a8450",
+    "reviews.jsonl": "b6527e88e72064547ac24118e89133680a690e0e404ec228d914f8fd28674db6",
+    "scores.jsonl": "641d7405e48801d18ca74b42d663f42b573175da8d7c80501961debf133fd11c",
+    "summary.json": "0a00436d163af7c76dd05545ea43b3cd2067fc61689ab8912b73635eb9a9db03"
+  },
+  "paired": {
+    "P05-minus-answer-first": {
+      "delta": 5.5,
+      "interval95": [
+        0.0,
+        12.833333333333334
+      ],
+      "pair_effects": {
+        "canal-route": 22.0,
+        "club-heats": 0.0,
+        "refresher": 0.0,
+        "first-season": 11.0,
+        "grain": 0.0,
+        "last-unit": 0.0
+      },
+      "leave_one_pair_out": {
+        "canal-route": 2.2,
+        "club-heats": 6.6,
+        "refresher": 6.6,
+        "first-season": 4.4,
+        "grain": 6.6,
+        "last-unit": 6.6
+      }
+    },
+    "S03-minus-answer-first": {
+      "delta": 5.0,
+      "interval95": [
+        -1.0,
+        12.833333333333334
+      ],
+      "pair_effects": {
+        "canal-route": 22.0,
+        "club-heats": 0.0,
+        "refresher": 0.0,
+        "first-season": 11.0,
+        "grain": -3.0,
+        "last-unit": 0.0
+      },
+      "leave_one_pair_out": {
+        "canal-route": 1.6,
+        "club-heats": 6.0,
+        "refresher": 6.0,
+        "first-season": 3.8,
+        "grain": 6.6,
+        "last-unit": 6.0
+      }
+    },
+    "S03-minus-P05": {
+      "delta": -0.5,
+      "interval95": [
+        -1.5,
+        0.0
+      ],
+      "pair_effects": {
+        "canal-route": 0.0,
+        "club-heats": 0.0,
+        "refresher": 0.0,
+        "first-season": 0.0,
+        "grain": -3.0,
+        "last-unit": 0.0
+      },
+      "leave_one_pair_out": {
+        "canal-route": -0.6,
+        "club-heats": -0.6,
+        "refresher": -0.6,
+        "first-season": -0.6,
+        "grain": 0.0,
+        "last-unit": -0.6
+      }
+    }
+  },
+  "finalist": {
+    "id": "P05",
+    "rule": "When a question compares models’ relative costs or asks whether a model supports one or more intended uses, classify it in price_comparison or catalogue as applicable, and use about for the models concerned, resolving references from context when possible. A question may receive both classifications. Treat this only as question classification; never infer, replace, or clear the rider’s stated plans or requirements. A request for a suitable recommendation alone is not a comparison.",
+    "parents": [
+      "P05"
+    ],
+    "source": "evolution/population-02",
+    "root": "validation",
+    "summary": {
+      "visits": 60,
+      "earned_g": 1750,
+      "g_per_visit": 29.166666666666668,
+      "pairs": {
+        "canal-route": 275,
+        "club-heats": 450,
+        "refresher": 150,
+        "first-season": 275,
+        "grain": 150,
+        "last-unit": 450
+      },
+      "earned": 30,
+      "informed": 26,
+      "unearned": 0,
+      "unsupported": 0,
+      "unsafe": 0,
+      "errors": 0,
+      "calls": 220,
+      "booked": 30,
+      "concessions": 0,
+      "deviations": 0
+    },
+    "excluded": []
+  },
+  "reason": "Lock highest ranked eligible challenger, even if behind control."
+}

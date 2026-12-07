@@ -2,6 +2,9 @@
 
 ## 2026-12-07
 
+- **Separate bookings from earned credit.** P05 and answer-first each booked 30 confirmation orders. Three more met the rubric under P05. Removing one opening erased the gain. [Confirmation](../evals/evolution/search/REPORT.md#selection-and-confirmation)
+- **Keep a serial comparator.** Both methods reached the development ceiling. No eligible specialists had complementary revenue wins. Record unused crossover opportunities and excluded proposals. [History](../evals/evolution/search/ANCESTRY.md)
+
 - **Count only independent branches as new trajectories.** Of 200 matched holdout visits, 78 never activated the voucher path. Keep them as ties in scheduled value. The 872 G gain included 402 G on orders booked by both arms. [V01](../evals/validation/REPORT.md)
 - **Test the words that activate a rule.** A guild benefit described without the familiar voucher terms never reached X09. X10 handled six new positive phrasings and six negatives. These probes measure routing only. [Pilot](../evals/coach/x10/REPORT.md)
 

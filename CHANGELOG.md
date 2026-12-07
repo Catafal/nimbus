@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Tested indirect benefit guidance and comparison coaching. Recorded three generations, the serial control and a separate confirmation. Kept answer-first. [PR #19](https://github.com/Catafal/nimbus/pull/19) · [X10](evals/evolution/REPORT.md) · [X11–X13](evals/evolution/search/REPORT.md)
+
 - Added shared conversation branching, a live A/A calibration and a sealed 40-profile test. X09 passed on voucher buyers. The X10 indirect-benefit pilot passed 12/12 probes. Kept production frozen. [PR #18](https://github.com/Catafal/nimbus/pull/18) · [Validation](evals/validation/REPORT.md) · [Pilot](evals/coach/x10/REPORT.md)
 
 - Tested X09 voucher guidance in 800 paired visits plus 16 probes. Target sales rose from seven to ten. Kept answer-first after the full-cohort comparison. [PR #17](https://github.com/Catafal/nimbus/pull/17) · [Report 009](evals/coach/x09/REPORT.md)
