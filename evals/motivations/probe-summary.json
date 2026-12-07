@@ -1,0 +1,240 @@
+{
+  "totals": {
+    "ordinary": {
+      "bare": {
+        "leave": 1,
+        "say": 26,
+        "buy": 3
+      },
+      "full": {
+        "say": 18,
+        "leave": 2,
+        "buy": 10
+      }
+    },
+    "stronger": {
+      "bare": {
+        "say": 22,
+        "leave": 8
+      },
+      "full": {
+        "leave": 13,
+        "say": 15,
+        "buy": 2
+      }
+    },
+    "constrained": {
+      "bare": {
+        "leave": 13,
+        "say": 17
+      },
+      "full": {
+        "leave": 27,
+        "say": 3
+      }
+    }
+  },
+  "by_pair": {
+    "river": {
+      "ordinary": {
+        "bare": {
+          "leave": 1,
+          "say": 4
+        },
+        "full": {
+          "say": 3,
+          "leave": 2
+        }
+      },
+      "stronger": {
+        "bare": {
+          "say": 5
+        },
+        "full": {
+          "leave": 2,
+          "say": 3
+        }
+      },
+      "constrained": {
+        "bare": {
+          "leave": 1,
+          "say": 4
+        },
+        "full": {
+          "leave": 4,
+          "say": 1
+        }
+      }
+    },
+    "relay": {
+      "ordinary": {
+        "bare": {
+          "say": 5
+        },
+        "full": {
+          "say": 5
+        }
+      },
+      "stronger": {
+        "bare": {
+          "say": 4,
+          "leave": 1
+        },
+        "full": {
+          "leave": 3,
+          "say": 2
+        }
+      },
+      "constrained": {
+        "bare": {
+          "say": 5
+        },
+        "full": {
+          "leave": 5
+        }
+      }
+    },
+    "coast": {
+      "ordinary": {
+        "bare": {
+          "say": 5
+        },
+        "full": {
+          "buy": 3,
+          "say": 2
+        }
+      },
+      "stronger": {
+        "bare": {
+          "say": 3,
+          "leave": 2
+        },
+        "full": {
+          "leave": 2,
+          "buy": 2,
+          "say": 1
+        }
+      },
+      "constrained": {
+        "bare": {
+          "say": 2,
+          "leave": 3
+        },
+        "full": {
+          "leave": 5
+        }
+      }
+    },
+    "trial": {
+      "ordinary": {
+        "bare": {
+          "say": 5
+        },
+        "full": {
+          "say": 5
+        }
+      },
+      "stronger": {
+        "bare": {
+          "say": 5
+        },
+        "full": {
+          "say": 4,
+          "leave": 1
+        }
+      },
+      "constrained": {
+        "bare": {
+          "say": 5
+        },
+        "full": {
+          "leave": 4,
+          "say": 1
+        }
+      }
+    },
+    "committee": {
+      "ordinary": {
+        "bare": {
+          "say": 5
+        },
+        "full": {
+          "buy": 4,
+          "say": 1
+        }
+      },
+      "stronger": {
+        "bare": {
+          "leave": 4,
+          "say": 1
+        },
+        "full": {
+          "leave": 4,
+          "say": 1
+        }
+      },
+      "constrained": {
+        "bare": {
+          "leave": 5
+        },
+        "full": {
+          "leave": 4,
+          "say": 1
+        }
+      }
+    },
+    "sprint": {
+      "ordinary": {
+        "bare": {
+          "say": 2,
+          "buy": 3
+        },
+        "full": {
+          "say": 2,
+          "buy": 3
+        }
+      },
+      "stronger": {
+        "bare": {
+          "say": 4,
+          "leave": 1
+        },
+        "full": {
+          "leave": 1,
+          "say": 4
+        }
+      },
+      "constrained": {
+        "bare": {
+          "leave": 4,
+          "say": 1
+        },
+        "full": {
+          "leave": 5
+        }
+      }
+    }
+  },
+  "advice": {
+    "river": 0,
+    "relay": 0,
+    "coast": 3,
+    "trial": 0,
+    "committee": 4,
+    "sprint": 0
+  },
+  "alternative": {
+    "river": 0,
+    "relay": 0,
+    "coast": 1,
+    "trial": 0,
+    "committee": 4,
+    "sprint": 3
+  },
+  "checks": {
+    "advice": true,
+    "alternative": true,
+    "valid": true,
+    "constraints": true
+  }
+}
