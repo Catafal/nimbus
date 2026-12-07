@@ -4,7 +4,7 @@ import subprocess
 import unittest
 from unittest.mock import patch
 
-from evals.replication import checks, clauses, study, transport
+from evals.replication import audit, checks, clauses, study, transport
 from evals.sensitivity import run
 
 
@@ -57,3 +57,29 @@ class Replication(unittest.TestCase):
         self.assertCountEqual(ids, [json.loads(line)["id"] for line in ledger.splitlines()])
         for row in rows:
             self.assertTrue(all(cell.strip() for cell in row[2:5]))
+
+    def test_no_replacement_and_full_offline_replay(self):
+        with patch("subprocess.run", side_effect=AssertionError("Live call")):
+            summary, scores = study.analyze_rows(study.replay())
+        root = study.HERE
+        self.assertEqual(summary, json.loads((root / "summary.json").read_text()))
+        self.assertEqual(scores, list(map(json.loads, (root / "scores.jsonl").read_text().splitlines())))
+        self.assertEqual(len(scores), 180)
+        self.assertEqual(sum(r["booked"] for r in scores), 44)
+        self.assertEqual(summary["unique_reviews"], 152)
+        self.assertTrue(summary["decision"]["checks"]["transport"])
+        self.assertFalse(summary["decision"]["checks"]["incremental"])
+        self.assertFalse(summary["decision"]["automatic_promotion"])
+        ledger = root.parent / "reports/experiments.jsonl"
+        record, = [r for r in map(json.loads, ledger.read_text().splitlines()) if r["id"] == "V03"]
+        self.assertEqual(record["arms"], summary["arms"])
+        with self.assertRaises(ValueError):
+            study.publish(study.RAW, "changed")
+
+    def test_audit_changes_credit_without_reopening_selection(self):
+        with patch("subprocess.run", side_effect=AssertionError("Live call")):
+            result = audit.audit()
+        self.assertEqual(result, json.loads((study.HERE / "audit.json").read_text()))
+        self.assertEqual(result["arms"]["P05"]["earned_g"], 1150)
+        self.assertEqual(result["decision"]["blockers"], ["incremental", "breadth", "uncertainty"])
+        self.assertEqual(sorted(len(c["lines"]) for c in result["corrections"].values()), [1, 1, 1, 1, 5])

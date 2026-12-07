@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Repeated all 180 visits with zero provider failures. Added a decision history, per-clause review and an independent audit of the registered scores. Kept search paused. [PR #21](https://github.com/Catafal/nimbus/pull/21) · [V03](evals/replication/REPORT.md)
+
 - Froze P05 as a research reference. Audited confirmation grades and tested buyer sensitivity against an offer-only control. Kept answer-first. [PR #20](https://github.com/Catafal/nimbus/pull/20) · [V02](evals/sensitivity/REPORT.md)
 
 - Tested indirect benefit guidance and comparison coaching. Recorded three generations, the serial control and a separate confirmation. Kept answer-first. [PR #19](https://github.com/Catafal/nimbus/pull/19) · [X10](evals/evolution/REPORT.md) · [X11–X13](evals/evolution/search/REPORT.md)

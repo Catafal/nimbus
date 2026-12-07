@@ -3,6 +3,7 @@
 | What you’re looking for | Where it lives |
 | --- | --- |
 | Find the product question and engineering rationale behind each experiment | [Decision history](decisions.md) |
+| Inspect the V03 replication and corrected sensitivity calculation | [Registered plan](../evals/replication/plan.md) · [Results and audit](../evals/replication/REPORT.md) |
 | Check whether advice changes purchases and audit comparison grades | [Decision](../evals/sensitivity/plan.md) · [Evidence](../evals/sensitivity/REPORT.md) |
 | Trace coaching decisions, specialist selection and confirmation | [Method and replay](../evals/evolution/README.md) · [Ancestry](../evals/evolution/search/ANCESTRY.md) · [Confirmation](../evals/evolution/search/REPORT.md) |
 | Reproduce paired calibration and unseen-buyer validation | [V01 methods](../evals/validation/README.md) · [Results](../evals/validation/REPORT.md) |

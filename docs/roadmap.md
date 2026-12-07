@@ -48,3 +48,7 @@ The [offline retrospective](../evals/analyst/REPORT.md) separates that safety qu
 [Accepted decision and checks](../evals/sensitivity/plan.md). Freeze P05 for comparison and retain answer-first in production. Audit the confirmation grader and test whether uncertain customers change their booking decisions when advice is withheld. Defer more buyers, new generations and recursive coaching until the measurement can distinguish better explanation from new orders. Keep the old suites as regressions.
 
 [V02 result](../evals/sensitivity/REPORT.md). Provider failures interrupted 137 of 180 visits. Verify the subscription runner on unrelated fixtures and reconcile disclosure grading before a separate replication.
+
+## 7 December 2026 · Replication decision
+
+[V03](../evals/replication/REPORT.md) restored complete visits and passed the disclosure agreement threshold. The primary booking gain was four orders on one opening. The original requirement was six across at least two with a positive lower bound. Keep P05 and the incumbent unchanged. Test buyer sensitivity to matched first replies with independent outside options before selecting a new generation. [Decision history](decisions.md)
