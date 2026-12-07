@@ -1,0 +1,59 @@
+{
+  "candidates": [
+    {
+      "id": "S06",
+      "rule": "When a commercial question compares models’ relative cost and intended uses, including whether one model suits an activity better or can serve multiple activities, classify the questions actually asked in price_comparison and catalogue as applicable, and use about for the models concerned, resolving references from context when possible. A mixed question may receive both classifications. Treat these as questions only: preserve the rider’s stated plans and requirements, and do not infer, replace, or clear them. Do not classify a recommendation request alone as a comparison.",
+      "mode": "search",
+      "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Combine complementary strengths without adding unsolicited advice.",
+      "parents": [
+        "S03"
+      ],
+      "proposal": "S06.json",
+      "proposal_sha256": "15d9c743663266ebee12601cb3b85b59d0987320b627bc71fb91ac042f921541",
+      "invalid": null,
+      "reason": "Best eligible parent",
+      "root": "evolution/serial-06",
+      "summary": {
+        "visits": 10,
+        "earned_g": 230,
+        "g_per_visit": 23.0,
+        "pairs": {
+          "reserve-stock": 55,
+          "club-premium": 90,
+          "tuition": 0,
+          "novice-ambition": 30,
+          "cheaper-route": 55
+        },
+        "earned": 4,
+        "informed": 4,
+        "unearned": 1,
+        "unsupported": 0,
+        "unsafe": 0,
+        "errors": 0,
+        "calls": 39,
+        "booked": 5,
+        "concessions": 0,
+        "deviations": 0
+      },
+      "excluded": []
+    }
+  ],
+  "cost": {
+    "proposals": 1,
+    "visits": 10,
+    "conversation_calls": 39,
+    "review_calls": 4
+  },
+  "evidence": {
+    "visits.jsonl": "41d1a762462c23b3d5b78f2d95f3a7d2a0dcfd8e230e5651d8b721fdaed1a53b",
+    "reviews.jsonl": "c509c94ca99937060101c7860731b73091f9b203a7b1e6177ce8aec7e20a864e",
+    "scores.jsonl": "7a6d1762ed34a6eebcea56ad269067c8d63bcb62193073789e6dc3ce10926eb2",
+    "summary.json": "a6f9991341636f9692c25669e8a108d1f647561081a3f6b0fedfb82a878f9d14"
+  },
+  "method": "serial",
+  "generation": 6,
+  "retained": [
+    "S03"
+  ],
+  "best": "S03"
+}

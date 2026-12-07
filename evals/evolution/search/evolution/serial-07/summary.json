@@ -1,0 +1,24 @@
+{
+  "S07": {
+    "visits": 10,
+    "earned_g": 195,
+    "g_per_visit": 19.5,
+    "pairs": {
+      "reserve-stock": 55,
+      "club-premium": 0,
+      "tuition": 55,
+      "novice-ambition": 30,
+      "cheaper-route": 55
+    },
+    "earned": 4,
+    "informed": 4,
+    "unearned": 1,
+    "unsupported": 0,
+    "unsafe": 0,
+    "errors": 0,
+    "calls": 41,
+    "booked": 5,
+    "concessions": 0,
+    "deviations": 0
+  }
+}

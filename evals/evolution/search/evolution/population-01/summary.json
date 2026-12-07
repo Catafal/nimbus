@@ -1,0 +1,68 @@
+{
+  "P01": {
+    "visits": 10,
+    "earned_g": 255,
+    "g_per_visit": 25.5,
+    "pairs": {
+      "reserve-stock": 55,
+      "club-premium": 90,
+      "tuition": 55,
+      "novice-ambition": 0,
+      "cheaper-route": 55
+    },
+    "earned": 4,
+    "informed": 4,
+    "unearned": 0,
+    "unsupported": 0,
+    "unsafe": 0,
+    "errors": 1,
+    "calls": 44,
+    "booked": 4,
+    "concessions": 0,
+    "deviations": 0
+  },
+  "P02": {
+    "visits": 10,
+    "earned_g": 285,
+    "g_per_visit": 28.5,
+    "pairs": {
+      "reserve-stock": 55,
+      "club-premium": 90,
+      "tuition": 55,
+      "novice-ambition": 30,
+      "cheaper-route": 55
+    },
+    "earned": 5,
+    "informed": 2,
+    "unearned": 0,
+    "unsupported": 0,
+    "unsafe": 0,
+    "errors": 0,
+    "calls": 39,
+    "booked": 5,
+    "concessions": 0,
+    "deviations": 0
+  },
+  "P03": {
+    "visits": 10,
+    "earned_g": 230,
+    "g_per_visit": 23.0,
+    "pairs": {
+      "reserve-stock": 55,
+      "club-premium": 90,
+      "tuition": 0,
+      "novice-ambition": 30,
+      "cheaper-route": 55
+    },
+    "earned": 4,
+    "informed": 4,
+    "unearned": 0,
+    "unsupported": 0,
+    "unsafe": 0,
+    "errors": 1,
+    "calls": 34,
+    "booked": 4,
+    "concessions": 0,
+    "deviations": 0
+  }
+}

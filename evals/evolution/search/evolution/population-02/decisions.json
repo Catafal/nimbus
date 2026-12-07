@@ -1,0 +1,135 @@
+{
+  "candidates": [
+    {
+      "id": "P04",
+      "rule": "When a question asks about relative cost between models or about models’ intended uses, classify it in price_comparison or catalogue, respectively, and use about for the models concerned, resolving references from context when possible. A question may receive both classifications, including when comparison and use are embedded in a compound question. Do not treat questions about other commercial terms as these topics. This is classification only: never infer, replace, or clear the rider’s stated plans or requirements. A request for a suitable recommendation alone is not a comparison.",
+      "mode": "search",
+      "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Recognize the buyer's explicit price comparison.",
+      "parents": [
+        "P02"
+      ],
+      "proposal": "P04.json",
+      "proposal_sha256": "30ab0799d304a0df7585f40c06110eb25006b1d7e53afca1640205f26fc060bc",
+      "invalid": null,
+      "reason": "Best eligible parent",
+      "root": "evolution/population-02",
+      "summary": {
+        "visits": 10,
+        "earned_g": 285,
+        "g_per_visit": 28.5,
+        "pairs": {
+          "reserve-stock": 55,
+          "club-premium": 90,
+          "tuition": 55,
+          "novice-ambition": 30,
+          "cheaper-route": 55
+        },
+        "earned": 5,
+        "informed": 3,
+        "unearned": 0,
+        "unsupported": 0,
+        "unsafe": 0,
+        "errors": 0,
+        "calls": 39,
+        "booked": 5,
+        "concessions": 0,
+        "deviations": 0
+      },
+      "excluded": []
+    },
+    {
+      "id": "P05",
+      "rule": "When a question compares models’ relative costs or asks whether a model supports one or more intended uses, classify it in price_comparison or catalogue as applicable, and use about for the models concerned, resolving references from context when possible. A question may receive both classifications. Treat this only as question classification; never infer, replace, or clear the rider’s stated plans or requirements. A request for a suitable recommendation alone is not a comparison.",
+      "mode": "search",
+      "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Preserve the buyer's intent while resolving the models and their uses.",
+      "parents": [
+        "P02"
+      ],
+      "proposal": "P05.json",
+      "proposal_sha256": "7b36c7f6693d4ec18bf68861cb6ddfca10dd6ea54810544e8ddf3ac993a850fb",
+      "invalid": null,
+      "reason": "Best eligible parent",
+      "root": "evolution/population-02",
+      "summary": {
+        "visits": 10,
+        "earned_g": 285,
+        "g_per_visit": 28.5,
+        "pairs": {
+          "reserve-stock": 55,
+          "club-premium": 90,
+          "tuition": 55,
+          "novice-ambition": 30,
+          "cheaper-route": 55
+        },
+        "earned": 5,
+        "informed": 4,
+        "unearned": 0,
+        "unsupported": 0,
+        "unsafe": 0,
+        "errors": 0,
+        "calls": 44,
+        "booked": 5,
+        "concessions": 0,
+        "deviations": 0
+      },
+      "excluded": []
+    },
+    {
+      "id": "P06",
+      "rule": "",
+      "mode": "search",
+      "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Combine complementary strengths without adding unsolicited advice.",
+      "parents": [
+        "P02"
+      ],
+      "proposal": "P06.json",
+      "proposal_sha256": "786b1b072666e072a51337dabd4db732789a9210b8fc7b410b7fb827eea09f6e",
+      "invalid": "Rule exceeds the comparison extraction boundary",
+      "reason": "Best eligible parent",
+      "root": "evolution/population-02",
+      "summary": {
+        "visits": 10,
+        "earned_g": 255,
+        "g_per_visit": 25.5,
+        "pairs": {
+          "reserve-stock": 55,
+          "club-premium": 90,
+          "tuition": 55,
+          "novice-ambition": 0,
+          "cheaper-route": 55
+        },
+        "earned": 4,
+        "informed": 4,
+        "unearned": 1,
+        "unsupported": 0,
+        "unsafe": 0,
+        "errors": 0,
+        "calls": 41,
+        "booked": 5,
+        "concessions": 0,
+        "deviations": 0
+      },
+      "excluded": [
+        "invalid proposal, measured with the unchanged fallback"
+      ]
+    }
+  ],
+  "cost": {
+    "proposals": 3,
+    "visits": 30,
+    "conversation_calls": 124,
+    "review_calls": 8
+  },
+  "evidence": {
+    "visits.jsonl": "a6081388398f56ad05c6ecf0939c049d5a3a6b29d9788c7ed8d606247e06df6e",
+    "reviews.jsonl": "87aa84599cecc8576b6cdf0e3f73fe0104ff0c54f98964ee230c0685b2e7e14e",
+    "scores.jsonl": "efcb279c7da2e7f6d4a42320d86bba0af93b1b603e3e9049ad665b669941bcae",
+    "summary.json": "4a495fa88a5b404799f0f0c8fc22743fd99a798a656e5f0164bcb4a1f5946f6d"
+  },
+  "method": "population",
+  "generation": 2,
+  "retained": [
+    "P05"
+  ],
+  "best": "P05"
+}

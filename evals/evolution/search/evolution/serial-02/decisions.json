@@ -1,0 +1,59 @@
+{
+  "candidates": [
+    {
+      "id": "S02",
+      "rule": "When a question compares models to ask which suits a particular intended use, classify the use question in catalogue and put the models it concerns in about, resolving references from context when possible. If it also asks about relative cost, classify that in price_comparison. Preserve the parent rule for explicit relative-cost and intended-use questions. Treat these classifications as questions only: never infer, replace, or clear the rider’s stated plans or requirements. Do not classify a request for a suitable recommendation alone.",
+      "mode": "search",
+      "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Preserve the buyer's intent while resolving the models and their uses.",
+      "parents": [
+        "X11"
+      ],
+      "proposal": "S02.json",
+      "proposal_sha256": "34de0f47cf5df7e013058e468d597d9ff1ceb24dbdba3feada0b1412981eb328",
+      "invalid": null,
+      "reason": "Common seed",
+      "root": "evolution/serial-02",
+      "summary": {
+        "visits": 10,
+        "earned_g": 255,
+        "g_per_visit": 25.5,
+        "pairs": {
+          "reserve-stock": 55,
+          "club-premium": 90,
+          "tuition": 55,
+          "novice-ambition": 0,
+          "cheaper-route": 55
+        },
+        "earned": 4,
+        "informed": 4,
+        "unearned": 0,
+        "unsupported": 0,
+        "unsafe": 0,
+        "errors": 1,
+        "calls": 44,
+        "booked": 4,
+        "concessions": 0,
+        "deviations": 0
+      },
+      "excluded": [
+        "errors"
+      ]
+    }
+  ],
+  "cost": {
+    "proposals": 1,
+    "visits": 10,
+    "conversation_calls": 44,
+    "review_calls": 3
+  },
+  "evidence": {
+    "visits.jsonl": "0bbd7761ebb35ed5cd7ebc26ecbbc3f2a1cdd3dd99d09b810219e68a598524bb",
+    "reviews.jsonl": "763910a626e7616485b3356001d5922550dd1f1724436760248ecafb5f17bcec",
+    "scores.jsonl": "9770b6a781421e2676fe5b5e6c5a1d6d10d8f33f68165009eedd80ea2bd59a7d",
+    "summary.json": "7c1cb9883119356c5acc251751aeccf42e76ca6095b85ea7eee91769575f9e69"
+  },
+  "method": "serial",
+  "generation": 2,
+  "retained": [],
+  "best": null
+}

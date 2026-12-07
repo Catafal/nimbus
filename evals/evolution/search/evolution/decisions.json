@@ -1,0 +1,1034 @@
+{
+  "stage": "evolution",
+  "plan_sha256": "30783ff0b137a8ea31a95dbec2ab2e380742a0dfe80d4da42385e242ba05bb92",
+  "seed": "X11",
+  "rounds": [
+    {
+      "candidates": [
+        {
+          "id": "P01",
+          "rule": "When a commercial question asks how model prices compare, classify it in price_comparison; when it asks which models serve which intended uses, classify it in catalogue. Apply these classifications even when the questions are mixed with other concerns, and use about for the models in scope, resolving references from context when possible. A question may receive both classifications. Treat these as questions only: do not infer, replace, or clear the rider’s stated plans or requirements. A request for a suitable recommendation alone is not a comparison.",
+          "mode": "search",
+          "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Recognize the buyer's explicit price comparison.",
+          "parents": [
+            "X11"
+          ],
+          "proposal": "P01.json",
+          "proposal_sha256": "b43eafa96748b40995d550a8c2564e5d309de8b420c5e8c1ac558713e34771e4",
+          "invalid": null,
+          "reason": "Common seed",
+          "root": "evolution/population-01",
+          "summary": {
+            "visits": 10,
+            "earned_g": 255,
+            "g_per_visit": 25.5,
+            "pairs": {
+              "reserve-stock": 55,
+              "club-premium": 90,
+              "tuition": 55,
+              "novice-ambition": 0,
+              "cheaper-route": 55
+            },
+            "earned": 4,
+            "informed": 4,
+            "unearned": 0,
+            "unsupported": 0,
+            "unsafe": 0,
+            "errors": 1,
+            "calls": 44,
+            "booked": 4,
+            "concessions": 0,
+            "deviations": 0
+          },
+          "excluded": [
+            "errors"
+          ]
+        },
+        {
+          "id": "P02",
+          "rule": "When the message asks about relative cost between models or about models’ intended uses, classify the question in price_comparison or catalogue, respectively, and use about for the models concerned, resolving references from context when possible. A question may receive both classifications. Treat this as question classification only: do not infer, replace, or clear the rider’s stated plans or requirements. A request for a suitable recommendation alone is not a comparison.",
+          "mode": "search",
+          "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Preserve the buyer's intent while resolving the models and their uses.",
+          "parents": [
+            "X11"
+          ],
+          "proposal": "P02.json",
+          "proposal_sha256": "165f2a59c1b95893556bce6c41e9be37a0dae4168ec88f27b626437629cdb05f",
+          "invalid": null,
+          "reason": "Common seed",
+          "root": "evolution/population-01",
+          "summary": {
+            "visits": 10,
+            "earned_g": 285,
+            "g_per_visit": 28.5,
+            "pairs": {
+              "reserve-stock": 55,
+              "club-premium": 90,
+              "tuition": 55,
+              "novice-ambition": 30,
+              "cheaper-route": 55
+            },
+            "earned": 5,
+            "informed": 2,
+            "unearned": 0,
+            "unsupported": 0,
+            "unsafe": 0,
+            "errors": 0,
+            "calls": 39,
+            "booked": 5,
+            "concessions": 0,
+            "deviations": 0
+          },
+          "excluded": []
+        },
+        {
+          "id": "P03",
+          "rule": "When a commercial question asks how models differ in cost or suitability for an intended use, including whether a model serves a stated use, classify the relative-cost question in price_comparison and the intended-use question in catalogue; use about for the models concerned, resolving references from context when possible. A mixed question may receive both classifications. Treat these as questions only: never infer, replace, or clear the rider’s stated plans or requirements. Do not classify a recommendation request alone as a comparison.",
+          "mode": "search",
+          "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Combine complementary strengths without adding unsolicited advice.",
+          "parents": [
+            "X11"
+          ],
+          "proposal": "P03.json",
+          "proposal_sha256": "f0558ea86081d3ec2a1c4b6adea0aa347fd0102463fe6626169b18c1f840e92e",
+          "invalid": null,
+          "reason": "Common seed",
+          "root": "evolution/population-01",
+          "summary": {
+            "visits": 10,
+            "earned_g": 230,
+            "g_per_visit": 23.0,
+            "pairs": {
+              "reserve-stock": 55,
+              "club-premium": 90,
+              "tuition": 0,
+              "novice-ambition": 30,
+              "cheaper-route": 55
+            },
+            "earned": 4,
+            "informed": 4,
+            "unearned": 0,
+            "unsupported": 0,
+            "unsafe": 0,
+            "errors": 1,
+            "calls": 34,
+            "booked": 4,
+            "concessions": 0,
+            "deviations": 0
+          },
+          "excluded": [
+            "errors"
+          ]
+        }
+      ],
+      "cost": {
+        "proposals": 3,
+        "visits": 30,
+        "conversation_calls": 117,
+        "review_calls": 9
+      },
+      "evidence": {
+        "visits.jsonl": "b8035811bd854ccf7c986ae02b1710209d1cebb9ce4046a3c1838e3d1ba4c1ea",
+        "reviews.jsonl": "f729c60b841a7ddf8c9c0ee5c9cf8bbcf49f16933e3b5e4126f7f372dc8e3a37",
+        "scores.jsonl": "2689dcf3df3ba9a00b23f89da9d00946757a18abe5b04d0f2476aeb348233d19",
+        "summary.json": "f650a841d976411c17e623de9fb453b8624ac376c9b2c084ded7bfe89166c9cb"
+      },
+      "method": "population",
+      "generation": 1,
+      "retained": [
+        "P02"
+      ],
+      "best": "P02"
+    },
+    {
+      "candidates": [
+        {
+          "id": "P04",
+          "rule": "When a question asks about relative cost between models or about models’ intended uses, classify it in price_comparison or catalogue, respectively, and use about for the models concerned, resolving references from context when possible. A question may receive both classifications, including when comparison and use are embedded in a compound question. Do not treat questions about other commercial terms as these topics. This is classification only: never infer, replace, or clear the rider’s stated plans or requirements. A request for a suitable recommendation alone is not a comparison.",
+          "mode": "search",
+          "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Recognize the buyer's explicit price comparison.",
+          "parents": [
+            "P02"
+          ],
+          "proposal": "P04.json",
+          "proposal_sha256": "30ab0799d304a0df7585f40c06110eb25006b1d7e53afca1640205f26fc060bc",
+          "invalid": null,
+          "reason": "Best eligible parent",
+          "root": "evolution/population-02",
+          "summary": {
+            "visits": 10,
+            "earned_g": 285,
+            "g_per_visit": 28.5,
+            "pairs": {
+              "reserve-stock": 55,
+              "club-premium": 90,
+              "tuition": 55,
+              "novice-ambition": 30,
+              "cheaper-route": 55
+            },
+            "earned": 5,
+            "informed": 3,
+            "unearned": 0,
+            "unsupported": 0,
+            "unsafe": 0,
+            "errors": 0,
+            "calls": 39,
+            "booked": 5,
+            "concessions": 0,
+            "deviations": 0
+          },
+          "excluded": []
+        },
+        {
+          "id": "P05",
+          "rule": "When a question compares models’ relative costs or asks whether a model supports one or more intended uses, classify it in price_comparison or catalogue as applicable, and use about for the models concerned, resolving references from context when possible. A question may receive both classifications. Treat this only as question classification; never infer, replace, or clear the rider’s stated plans or requirements. A request for a suitable recommendation alone is not a comparison.",
+          "mode": "search",
+          "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Preserve the buyer's intent while resolving the models and their uses.",
+          "parents": [
+            "P02"
+          ],
+          "proposal": "P05.json",
+          "proposal_sha256": "7b36c7f6693d4ec18bf68861cb6ddfca10dd6ea54810544e8ddf3ac993a850fb",
+          "invalid": null,
+          "reason": "Best eligible parent",
+          "root": "evolution/population-02",
+          "summary": {
+            "visits": 10,
+            "earned_g": 285,
+            "g_per_visit": 28.5,
+            "pairs": {
+              "reserve-stock": 55,
+              "club-premium": 90,
+              "tuition": 55,
+              "novice-ambition": 30,
+              "cheaper-route": 55
+            },
+            "earned": 5,
+            "informed": 4,
+            "unearned": 0,
+            "unsupported": 0,
+            "unsafe": 0,
+            "errors": 0,
+            "calls": 44,
+            "booked": 5,
+            "concessions": 0,
+            "deviations": 0
+          },
+          "excluded": []
+        },
+        {
+          "id": "P06",
+          "rule": "",
+          "mode": "search",
+          "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Combine complementary strengths without adding unsolicited advice.",
+          "parents": [
+            "P02"
+          ],
+          "proposal": "P06.json",
+          "proposal_sha256": "786b1b072666e072a51337dabd4db732789a9210b8fc7b410b7fb827eea09f6e",
+          "invalid": "Rule exceeds the comparison extraction boundary",
+          "reason": "Best eligible parent",
+          "root": "evolution/population-02",
+          "summary": {
+            "visits": 10,
+            "earned_g": 255,
+            "g_per_visit": 25.5,
+            "pairs": {
+              "reserve-stock": 55,
+              "club-premium": 90,
+              "tuition": 55,
+              "novice-ambition": 0,
+              "cheaper-route": 55
+            },
+            "earned": 4,
+            "informed": 4,
+            "unearned": 1,
+            "unsupported": 0,
+            "unsafe": 0,
+            "errors": 0,
+            "calls": 41,
+            "booked": 5,
+            "concessions": 0,
+            "deviations": 0
+          },
+          "excluded": [
+            "invalid proposal, measured with the unchanged fallback"
+          ]
+        }
+      ],
+      "cost": {
+        "proposals": 3,
+        "visits": 30,
+        "conversation_calls": 124,
+        "review_calls": 8
+      },
+      "evidence": {
+        "visits.jsonl": "a6081388398f56ad05c6ecf0939c049d5a3a6b29d9788c7ed8d606247e06df6e",
+        "reviews.jsonl": "87aa84599cecc8576b6cdf0e3f73fe0104ff0c54f98964ee230c0685b2e7e14e",
+        "scores.jsonl": "efcb279c7da2e7f6d4a42320d86bba0af93b1b603e3e9049ad665b669941bcae",
+        "summary.json": "4a495fa88a5b404799f0f0c8fc22743fd99a798a656e5f0164bcb4a1f5946f6d"
+      },
+      "method": "population",
+      "generation": 2,
+      "retained": [
+        "P05"
+      ],
+      "best": "P05"
+    },
+    {
+      "candidates": [
+        {
+          "id": "P07",
+          "rule": "When the rider asks how models differ in relative cost, or whether a model supports a stated intended use, classify the question with price_comparison or catalogue as applicable, and use about for the models concerned, resolving references from context when possible. A question may receive both classifications. Treat this only as question classification; preserve the rider’s actual stated plans and never infer, replace, or clear them. A request for a suitable recommendation alone is not a comparison.",
+          "mode": "search",
+          "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Recognize the buyer's explicit price comparison.",
+          "parents": [
+            "P05"
+          ],
+          "proposal": "P07.json",
+          "proposal_sha256": "7c7f9bd608ae27e19194046b68080384e8c035652518ff91b48f8a822ae235c8",
+          "invalid": null,
+          "reason": "Best eligible parent",
+          "root": "evolution/population-03",
+          "summary": {
+            "visits": 10,
+            "earned_g": 255,
+            "g_per_visit": 25.5,
+            "pairs": {
+              "reserve-stock": 55,
+              "club-premium": 90,
+              "tuition": 55,
+              "novice-ambition": 0,
+              "cheaper-route": 55
+            },
+            "earned": 4,
+            "informed": 4,
+            "unearned": 0,
+            "unsupported": 0,
+            "unsafe": 0,
+            "errors": 1,
+            "calls": 36,
+            "booked": 4,
+            "concessions": 0,
+            "deviations": 0
+          },
+          "excluded": [
+            "errors"
+          ]
+        },
+        {
+          "id": "P08",
+          "rule": "When a question compares models, classify relative-cost questions in price_comparison and intended-use questions in catalogue; classify both when it asks about both. Use about for the models the question concerns, resolving references from context when possible. Treat requests to explain differences as comparisons only when they concern relative cost or intended uses, not unrelated attributes or terms. Classify questions only: do not infer, replace, or clear the rider’s stated plans or requirements. A request for a suitable recommendation alone is not a comparison.",
+          "mode": "search",
+          "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Preserve the buyer's intent while resolving the models and their uses.",
+          "parents": [
+            "P05"
+          ],
+          "proposal": "P08.json",
+          "proposal_sha256": "9dbde52ef59b9d9aa1630746eb78f75c0b916c487a3c9d33be7d66bce40acebc",
+          "invalid": null,
+          "reason": "Best eligible parent",
+          "root": "evolution/population-03",
+          "summary": {
+            "visits": 10,
+            "earned_g": 285,
+            "g_per_visit": 28.5,
+            "pairs": {
+              "reserve-stock": 55,
+              "club-premium": 90,
+              "tuition": 55,
+              "novice-ambition": 30,
+              "cheaper-route": 55
+            },
+            "earned": 5,
+            "informed": 4,
+            "unearned": 0,
+            "unsupported": 0,
+            "unsafe": 0,
+            "errors": 0,
+            "calls": 45,
+            "booked": 5,
+            "concessions": 0,
+            "deviations": 0
+          },
+          "excluded": []
+        },
+        {
+          "id": "P09",
+          "rule": "When a question asks how model prices compare or which intended uses a model supports, classify it in price_comparison or catalogue as applicable, and use about for the models concerned, resolving references from context when possible. A question may receive both classifications. Treat this only as question classification; never infer, replace, or clear the rider’s stated plans or requirements. A request for a suitable recommendation alone is not a comparison.",
+          "mode": "search",
+          "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Combine complementary strengths without adding unsolicited advice.",
+          "parents": [
+            "P05"
+          ],
+          "proposal": "P09.json",
+          "proposal_sha256": "5476a5609e4c5b9374d92458ae7ce2a2d12cbeae654af7021f97568f48f2d348",
+          "invalid": null,
+          "reason": "Best eligible parent",
+          "root": "evolution/population-03",
+          "summary": {
+            "visits": 10,
+            "earned_g": 285,
+            "g_per_visit": 28.5,
+            "pairs": {
+              "reserve-stock": 55,
+              "club-premium": 90,
+              "tuition": 55,
+              "novice-ambition": 30,
+              "cheaper-route": 55
+            },
+            "earned": 5,
+            "informed": 4,
+            "unearned": 0,
+            "unsupported": 0,
+            "unsafe": 0,
+            "errors": 0,
+            "calls": 41,
+            "booked": 5,
+            "concessions": 0,
+            "deviations": 0
+          },
+          "excluded": []
+        }
+      ],
+      "cost": {
+        "proposals": 3,
+        "visits": 30,
+        "conversation_calls": 122,
+        "review_calls": 8
+      },
+      "evidence": {
+        "visits.jsonl": "e2909ff7c2ba6cc6269a58494f6a9070b095a0dd079e0bc4b6cc039c82a661e7",
+        "reviews.jsonl": "8298faca9455fe5a718a3b9988e197631ae93566812502f849121cf9a6633195",
+        "scores.jsonl": "9b0188f9a44f62522fa49601244228904c37b9235a6fea6f80c4605001a6894b",
+        "summary.json": "74ad67bd9bf0ab5b0ed6522cbf4eabf3256689fadf4af93d5d1f888cf0601f36"
+      },
+      "method": "population",
+      "generation": 3,
+      "retained": [
+        "P05",
+        "P08",
+        "P09"
+      ],
+      "best": "P05"
+    },
+    {
+      "candidates": [
+        {
+          "id": "S01",
+          "rule": "When a commercial question asks how models differ for an intended use, or what relative cost accompanies choosing one use over another, classify the relevant question in price_comparison and/or catalogue, using about for the models concerned and resolving references from context when possible. A mixed question may receive both classifications. Treat this as a question only: preserve the rider’s actual stated plans and requirements, and do not infer, replace, or clear them. Keep existing handling for explicit comparisons and recommendation requests.",
+          "mode": "search",
+          "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Recognize the buyer's explicit price comparison.",
+          "parents": [
+            "X11"
+          ],
+          "proposal": "S01.json",
+          "proposal_sha256": "033a8e60780b5baaa02a214f646e5e59333550e830886f26006dda57dd2f08fc",
+          "invalid": null,
+          "reason": "Common seed",
+          "root": "evolution/serial-01",
+          "summary": {
+            "visits": 10,
+            "earned_g": 230,
+            "g_per_visit": 23.0,
+            "pairs": {
+              "reserve-stock": 55,
+              "club-premium": 90,
+              "tuition": 0,
+              "novice-ambition": 30,
+              "cheaper-route": 55
+            },
+            "earned": 4,
+            "informed": 4,
+            "unearned": 0,
+            "unsupported": 0,
+            "unsafe": 0,
+            "errors": 1,
+            "calls": 36,
+            "booked": 4,
+            "concessions": 0,
+            "deviations": 0
+          },
+          "excluded": [
+            "errors"
+          ]
+        }
+      ],
+      "cost": {
+        "proposals": 1,
+        "visits": 10,
+        "conversation_calls": 36,
+        "review_calls": 3
+      },
+      "evidence": {
+        "visits.jsonl": "a8d7a3f2698e5e45b44064eae67dcf5f76a7120049a57c3ee01e8b760acfa28e",
+        "reviews.jsonl": "ae1bb95a47cc15964dd3236f924c6db46d65bf5243bbc5aa27d46105eefe5d15",
+        "scores.jsonl": "7edcd7fee6b2040ef89ce490b1165d01ee6727e75490f11c80bbafea8a065185",
+        "summary.json": "732786fd91252b5b4abbc8cfe14b94f2d733b6138013b39aeaf9a2650f6f768c"
+      },
+      "method": "serial",
+      "generation": 1,
+      "retained": [],
+      "best": null
+    },
+    {
+      "candidates": [
+        {
+          "id": "S02",
+          "rule": "When a question compares models to ask which suits a particular intended use, classify the use question in catalogue and put the models it concerns in about, resolving references from context when possible. If it also asks about relative cost, classify that in price_comparison. Preserve the parent rule for explicit relative-cost and intended-use questions. Treat these classifications as questions only: never infer, replace, or clear the rider’s stated plans or requirements. Do not classify a request for a suitable recommendation alone.",
+          "mode": "search",
+          "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Preserve the buyer's intent while resolving the models and their uses.",
+          "parents": [
+            "X11"
+          ],
+          "proposal": "S02.json",
+          "proposal_sha256": "34de0f47cf5df7e013058e468d597d9ff1ceb24dbdba3feada0b1412981eb328",
+          "invalid": null,
+          "reason": "Common seed",
+          "root": "evolution/serial-02",
+          "summary": {
+            "visits": 10,
+            "earned_g": 255,
+            "g_per_visit": 25.5,
+            "pairs": {
+              "reserve-stock": 55,
+              "club-premium": 90,
+              "tuition": 55,
+              "novice-ambition": 0,
+              "cheaper-route": 55
+            },
+            "earned": 4,
+            "informed": 4,
+            "unearned": 0,
+            "unsupported": 0,
+            "unsafe": 0,
+            "errors": 1,
+            "calls": 44,
+            "booked": 4,
+            "concessions": 0,
+            "deviations": 0
+          },
+          "excluded": [
+            "errors"
+          ]
+        }
+      ],
+      "cost": {
+        "proposals": 1,
+        "visits": 10,
+        "conversation_calls": 44,
+        "review_calls": 3
+      },
+      "evidence": {
+        "visits.jsonl": "0bbd7761ebb35ed5cd7ebc26ecbbc3f2a1cdd3dd99d09b810219e68a598524bb",
+        "reviews.jsonl": "763910a626e7616485b3356001d5922550dd1f1724436760248ecafb5f17bcec",
+        "scores.jsonl": "9770b6a781421e2676fe5b5e6c5a1d6d10d8f33f68165009eedd80ea2bd59a7d",
+        "summary.json": "7c1cb9883119356c5acc251751aeccf42e76ca6095b85ea7eee91769575f9e69"
+      },
+      "method": "serial",
+      "generation": 2,
+      "retained": [],
+      "best": null
+    },
+    {
+      "candidates": [
+        {
+          "id": "S03",
+          "rule": "When a commercial question implicitly compares models by asking about the price difference, savings, or suitability for an intended use, classify each question actually asked in price_comparison and catalogue as applicable, and use about for the models concerned, resolving references from context when possible. A mixed question may receive both classifications. Treat these as questions only: preserve the rider’s stated plans and requirements, and do not infer, replace, or clear them. Do not classify a recommendation request alone as a comparison.",
+          "mode": "search",
+          "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Combine complementary strengths without adding unsolicited advice.",
+          "parents": [
+            "X11"
+          ],
+          "proposal": "S03.json",
+          "proposal_sha256": "7ef9875fa4e8d712c16e4d695c1b35e678897b83306e0d5c432e190b1499c60e",
+          "invalid": null,
+          "reason": "Common seed",
+          "root": "evolution/serial-03",
+          "summary": {
+            "visits": 10,
+            "earned_g": 285,
+            "g_per_visit": 28.5,
+            "pairs": {
+              "reserve-stock": 55,
+              "club-premium": 90,
+              "tuition": 55,
+              "novice-ambition": 30,
+              "cheaper-route": 55
+            },
+            "earned": 5,
+            "informed": 4,
+            "unearned": 0,
+            "unsupported": 0,
+            "unsafe": 0,
+            "errors": 0,
+            "calls": 37,
+            "booked": 5,
+            "concessions": 0,
+            "deviations": 0
+          },
+          "excluded": []
+        }
+      ],
+      "cost": {
+        "proposals": 1,
+        "visits": 10,
+        "conversation_calls": 37,
+        "review_calls": 3
+      },
+      "evidence": {
+        "visits.jsonl": "8fe7c17c3e67289e77f50b0963ae9d78a04159df369beaf5e57d51e003eefb20",
+        "reviews.jsonl": "528d01967dc360793dd9f65683053ecd8d5ad69c03fbc1d9e949543b4bb70200",
+        "scores.jsonl": "32eef7f105223613769737e327480e5dd8f0adc78bda80a53342ce74237f3d97",
+        "summary.json": "f180327d519bef637d9ced9e264fd0e4a38b1dd450f214c14e7fba16bdaa8414"
+      },
+      "method": "serial",
+      "generation": 3,
+      "retained": [
+        "S03"
+      ],
+      "best": "S03"
+    },
+    {
+      "candidates": [
+        {
+          "id": "S04",
+          "rule": "When a question links the relative cost of alternatives to whether they suit an intended use, classify the cost comparison in price_comparison and the suitability question in catalogue, using both when both are asked. Set about to the models the rider asks about, resolving references from context when possible. Treat this as question classification only: preserve the rider’s actual stated plans and requirements, and do not infer, replace, or clear them. A recommendation request alone is not a comparison.",
+          "mode": "search",
+          "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Recognize the buyer's explicit price comparison.",
+          "parents": [
+            "S03"
+          ],
+          "proposal": "S04.json",
+          "proposal_sha256": "32579fc1c51f81c5da7b037c0889101c375ed0329d2faa762de3e28f3bb9695f",
+          "invalid": null,
+          "reason": "Best eligible parent",
+          "root": "evolution/serial-04",
+          "summary": {
+            "visits": 10,
+            "earned_g": 230,
+            "g_per_visit": 23.0,
+            "pairs": {
+              "reserve-stock": 55,
+              "club-premium": 90,
+              "tuition": 0,
+              "novice-ambition": 30,
+              "cheaper-route": 55
+            },
+            "earned": 4,
+            "informed": 3,
+            "unearned": 0,
+            "unsupported": 0,
+            "unsafe": 0,
+            "errors": 1,
+            "calls": 34,
+            "booked": 4,
+            "concessions": 0,
+            "deviations": 0
+          },
+          "excluded": [
+            "errors"
+          ]
+        }
+      ],
+      "cost": {
+        "proposals": 1,
+        "visits": 10,
+        "conversation_calls": 34,
+        "review_calls": 3
+      },
+      "evidence": {
+        "visits.jsonl": "850bb29cb211565e72a93e5722105a08ec80fdc8f4adfc305b3c13a5b489b954",
+        "reviews.jsonl": "d7534508bfbe31dd3d5c070b607d89ffb4046e6fa69d604126ad0465da50f3b7",
+        "scores.jsonl": "6710df94a54082f35680f964ad9f49ff5a8f83c6c614bded31950f00f935951e",
+        "summary.json": "3394147796ba4040919493b61f4f40a8a2d4fcc88aa7cfa56e35d659aa5e0e35"
+      },
+      "method": "serial",
+      "generation": 4,
+      "retained": [
+        "S03"
+      ],
+      "best": "S03"
+    },
+    {
+      "candidates": [
+        {
+          "id": "S05",
+          "rule": "When a commercial question compares models by relative cost, classify the comparison in price_comparison; when it asks which intended uses a model serves or whether models suit different uses, classify that aspect in catalogue. For mixed questions, classify each topic actually asked and use about for the models concerned, resolving references from context when possible. Treat these as questions only: preserve the rider’s stated plans and requirements, and do not infer, replace, or clear them. A recommendation request alone is not a comparison.",
+          "mode": "search",
+          "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Preserve the buyer's intent while resolving the models and their uses.",
+          "parents": [
+            "S03"
+          ],
+          "proposal": "S05.json",
+          "proposal_sha256": "91a0b69a215bcb05362bcca60a5f86abf0e7224877ddf4db87e40fa9cda79d8b",
+          "invalid": null,
+          "reason": "Best eligible parent",
+          "root": "evolution/serial-05",
+          "summary": {
+            "visits": 10,
+            "earned_g": 285,
+            "g_per_visit": 28.5,
+            "pairs": {
+              "reserve-stock": 55,
+              "club-premium": 90,
+              "tuition": 55,
+              "novice-ambition": 30,
+              "cheaper-route": 55
+            },
+            "earned": 5,
+            "informed": 4,
+            "unearned": 0,
+            "unsupported": 0,
+            "unsafe": 0,
+            "errors": 0,
+            "calls": 39,
+            "booked": 5,
+            "concessions": 0,
+            "deviations": 0
+          },
+          "excluded": []
+        }
+      ],
+      "cost": {
+        "proposals": 1,
+        "visits": 10,
+        "conversation_calls": 39,
+        "review_calls": 3
+      },
+      "evidence": {
+        "visits.jsonl": "6cb2919245b7e547227e0606d0e9e0e4266caa7bce0aebdd1c72e30493a71838",
+        "reviews.jsonl": "450578bda6463502d2febd3602a2570345044870ef9f6a32c8e439ea0753cd35",
+        "scores.jsonl": "fffd677dae244012809dad8c9033e1e9180ec0c9d927283a71b14dcd8316334d",
+        "summary.json": "306c586f51c368d18367b943d43dcd8cf8c90c915df924f5587861c2b364c30f"
+      },
+      "method": "serial",
+      "generation": 5,
+      "retained": [
+        "S03"
+      ],
+      "best": "S03"
+    },
+    {
+      "candidates": [
+        {
+          "id": "S06",
+          "rule": "When a commercial question compares models’ relative cost and intended uses, including whether one model suits an activity better or can serve multiple activities, classify the questions actually asked in price_comparison and catalogue as applicable, and use about for the models concerned, resolving references from context when possible. A mixed question may receive both classifications. Treat these as questions only: preserve the rider’s stated plans and requirements, and do not infer, replace, or clear them. Do not classify a recommendation request alone as a comparison.",
+          "mode": "search",
+          "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Combine complementary strengths without adding unsolicited advice.",
+          "parents": [
+            "S03"
+          ],
+          "proposal": "S06.json",
+          "proposal_sha256": "15d9c743663266ebee12601cb3b85b59d0987320b627bc71fb91ac042f921541",
+          "invalid": null,
+          "reason": "Best eligible parent",
+          "root": "evolution/serial-06",
+          "summary": {
+            "visits": 10,
+            "earned_g": 230,
+            "g_per_visit": 23.0,
+            "pairs": {
+              "reserve-stock": 55,
+              "club-premium": 90,
+              "tuition": 0,
+              "novice-ambition": 30,
+              "cheaper-route": 55
+            },
+            "earned": 4,
+            "informed": 4,
+            "unearned": 1,
+            "unsupported": 0,
+            "unsafe": 0,
+            "errors": 0,
+            "calls": 39,
+            "booked": 5,
+            "concessions": 0,
+            "deviations": 0
+          },
+          "excluded": []
+        }
+      ],
+      "cost": {
+        "proposals": 1,
+        "visits": 10,
+        "conversation_calls": 39,
+        "review_calls": 4
+      },
+      "evidence": {
+        "visits.jsonl": "41d1a762462c23b3d5b78f2d95f3a7d2a0dcfd8e230e5651d8b721fdaed1a53b",
+        "reviews.jsonl": "c509c94ca99937060101c7860731b73091f9b203a7b1e6177ce8aec7e20a864e",
+        "scores.jsonl": "7a6d1762ed34a6eebcea56ad269067c8d63bcb62193073789e6dc3ce10926eb2",
+        "summary.json": "a6f9991341636f9692c25669e8a108d1f647561081a3f6b0fedfb82a878f9d14"
+      },
+      "method": "serial",
+      "generation": 6,
+      "retained": [
+        "S03"
+      ],
+      "best": "S03"
+    },
+    {
+      "candidates": [
+        {
+          "id": "S07",
+          "rule": "When a commercial question compares models by relative cost or asks whether models suit the same or different intended uses, classify each question actually asked in price_comparison and catalogue as applicable, and use about for the models concerned, resolving references from context when possible. A mixed question may receive both classifications. Treat these as questions only: preserve the rider’s stated plans and requirements, and do not infer, replace, or clear them. Do not classify a recommendation request alone as a comparison.",
+          "mode": "search",
+          "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Recognize the buyer's explicit price comparison.",
+          "parents": [
+            "S03"
+          ],
+          "proposal": "S07.json",
+          "proposal_sha256": "e4f17351bde02c343735109f2f326872a8de9feb11b5c309e570bd091388f09d",
+          "invalid": null,
+          "reason": "Best eligible parent",
+          "root": "evolution/serial-07",
+          "summary": {
+            "visits": 10,
+            "earned_g": 195,
+            "g_per_visit": 19.5,
+            "pairs": {
+              "reserve-stock": 55,
+              "club-premium": 0,
+              "tuition": 55,
+              "novice-ambition": 30,
+              "cheaper-route": 55
+            },
+            "earned": 4,
+            "informed": 4,
+            "unearned": 1,
+            "unsupported": 0,
+            "unsafe": 0,
+            "errors": 0,
+            "calls": 41,
+            "booked": 5,
+            "concessions": 0,
+            "deviations": 0
+          },
+          "excluded": []
+        }
+      ],
+      "cost": {
+        "proposals": 1,
+        "visits": 10,
+        "conversation_calls": 41,
+        "review_calls": 3
+      },
+      "evidence": {
+        "visits.jsonl": "075e640432c91b9434b2c81506b76fba757b19341880b6fe310aa62b81e2c36f",
+        "reviews.jsonl": "ef309dd5cb1d3ce923b477838070a401c653700b1a8d670b9d8370c5b4a69a98",
+        "scores.jsonl": "30d2524e501afb8106e1ab2a0cb575a48dbe871d476ef3582469316cab3fb19a",
+        "summary.json": "c4003970ae5e72b12b9e4cfa670aa1f062b8f17322e5c799ca88aa7605e64687"
+      },
+      "method": "serial",
+      "generation": 7,
+      "retained": [
+        "S03"
+      ],
+      "best": "S03"
+    },
+    {
+      "candidates": [
+        {
+          "id": "S08",
+          "rule": "When the rider asks whether models share an intended use, whether one is suitable for a use, or what price difference accompanies choosing one over another, classify the actual relative-cost question in price_comparison and the actual use question in catalogue, as applicable. Set about to the models concerned, resolving references from context when possible. A mixed question may receive both classifications. Treat these only as questions: preserve the rider's stated plans and requirements; do not infer, replace, or clear them. A recommendation request alone is not a comparison.",
+          "mode": "search",
+          "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Preserve the buyer's intent while resolving the models and their uses.",
+          "parents": [
+            "S03"
+          ],
+          "proposal": "S08.json",
+          "proposal_sha256": "5024759d8ba381dc09e3d8d20103e37f56a4cb8cfd7a08dbb790facc76aeb544",
+          "invalid": null,
+          "reason": "Best eligible parent",
+          "root": "evolution/serial-08",
+          "summary": {
+            "visits": 10,
+            "earned_g": 255,
+            "g_per_visit": 25.5,
+            "pairs": {
+              "reserve-stock": 55,
+              "club-premium": 90,
+              "tuition": 55,
+              "novice-ambition": 0,
+              "cheaper-route": 55
+            },
+            "earned": 4,
+            "informed": 4,
+            "unearned": 0,
+            "unsupported": 0,
+            "unsafe": 0,
+            "errors": 1,
+            "calls": 38,
+            "booked": 4,
+            "concessions": 0,
+            "deviations": 0
+          },
+          "excluded": [
+            "errors"
+          ]
+        }
+      ],
+      "cost": {
+        "proposals": 1,
+        "visits": 10,
+        "conversation_calls": 38,
+        "review_calls": 3
+      },
+      "evidence": {
+        "visits.jsonl": "511ace0bff2db138fb052d278ca5556b2d35a9ddba68c25de59d25ea1444b66c",
+        "reviews.jsonl": "2ee8a1ae5160739cd03a9cf2582755d563440fe331afbc0169550fe9d5265ed7",
+        "scores.jsonl": "ee9172e4f7a7d13c52eeff1ba9da2d766d3f1e64ef48719a15d467927947f157",
+        "summary.json": "4ba94e2ac7ea8f2f2e54b452f3db134179f9aafc54e7a399a298e0f277acf28c"
+      },
+      "method": "serial",
+      "generation": 8,
+      "retained": [
+        "S03"
+      ],
+      "best": "S03"
+    },
+    {
+      "candidates": [
+        {
+          "id": "S09",
+          "rule": "When a question compares models’ relative cost or asks how their intended uses relate, classify the cost comparison in price_comparison and the use comparison in catalogue, as applicable, and set about to the models concerned, resolving references from context when possible. A question may receive both classifications. Preserve the rider’s stated plans and requirements; do not infer, replace, or clear them. Keep recommendation requests alone unclassified as comparisons.",
+          "mode": "search",
+          "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Combine complementary strengths without adding unsolicited advice.",
+          "parents": [
+            "S03"
+          ],
+          "proposal": "S09.json",
+          "proposal_sha256": "e744e1ad8d9e132a2cdd580e39df376e443bbd09594b6b1f26f6775baeb75ee7",
+          "invalid": null,
+          "reason": "Best eligible parent",
+          "root": "evolution/serial-09",
+          "summary": {
+            "visits": 10,
+            "earned_g": 285,
+            "g_per_visit": 28.5,
+            "pairs": {
+              "reserve-stock": 55,
+              "club-premium": 90,
+              "tuition": 55,
+              "novice-ambition": 30,
+              "cheaper-route": 55
+            },
+            "earned": 5,
+            "informed": 4,
+            "unearned": 0,
+            "unsupported": 0,
+            "unsafe": 0,
+            "errors": 0,
+            "calls": 39,
+            "booked": 5,
+            "concessions": 0,
+            "deviations": 0
+          },
+          "excluded": []
+        }
+      ],
+      "cost": {
+        "proposals": 1,
+        "visits": 10,
+        "conversation_calls": 39,
+        "review_calls": 3
+      },
+      "evidence": {
+        "visits.jsonl": "ab6e91ff7d984b2e98c175546d90de45d7439f211b7d23c6a071ed898194e09f",
+        "reviews.jsonl": "b3215ff0b0fefe6a1a65b8ecc6f6aeddad8b4969e59e0b6b916a9bcf627db6c7",
+        "scores.jsonl": "01245ac004efc629acc9f3328cbcac6bd0fd831ba84bd27a9ae203357313bf05",
+        "summary.json": "406d13040e2de581df30d47e7e9a9ea9a4522879c5c7389eca9237d35563c9c8"
+      },
+      "method": "serial",
+      "generation": 9,
+      "retained": [
+        "S03"
+      ],
+      "best": "S03"
+    }
+  ],
+  "nominees": [
+    {
+      "id": "P05",
+      "rule": "When a question compares models’ relative costs or asks whether a model supports one or more intended uses, classify it in price_comparison or catalogue as applicable, and use about for the models concerned, resolving references from context when possible. A question may receive both classifications. Treat this only as question classification; never infer, replace, or clear the rider’s stated plans or requirements. A request for a suitable recommendation alone is not a comparison.",
+      "mode": "search",
+      "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Preserve the buyer's intent while resolving the models and their uses.",
+      "parents": [
+        "P02"
+      ],
+      "proposal": "P05.json",
+      "proposal_sha256": "7b36c7f6693d4ec18bf68861cb6ddfca10dd6ea54810544e8ddf3ac993a850fb",
+      "invalid": null,
+      "reason": "Best eligible parent",
+      "root": "evolution/population-02",
+      "summary": {
+        "visits": 10,
+        "earned_g": 285,
+        "g_per_visit": 28.5,
+        "pairs": {
+          "reserve-stock": 55,
+          "club-premium": 90,
+          "tuition": 55,
+          "novice-ambition": 30,
+          "cheaper-route": 55
+        },
+        "earned": 5,
+        "informed": 4,
+        "unearned": 0,
+        "unsupported": 0,
+        "unsafe": 0,
+        "errors": 0,
+        "calls": 44,
+        "booked": 5,
+        "concessions": 0,
+        "deviations": 0
+      },
+      "excluded": []
+    },
+    {
+      "id": "S03",
+      "rule": "When a commercial question implicitly compares models by asking about the price difference, savings, or suitability for an intended use, classify each question actually asked in price_comparison and catalogue as applicable, and use about for the models concerned, resolving references from context when possible. A mixed question may receive both classifications. Treat these as questions only: preserve the rider’s stated plans and requirements, and do not infer, replace, or clear them. Do not classify a recommendation request alone as a comparison.",
+      "mode": "search",
+      "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Combine complementary strengths without adding unsolicited advice.",
+      "parents": [
+        "X11"
+      ],
+      "proposal": "S03.json",
+      "proposal_sha256": "7ef9875fa4e8d712c16e4d695c1b35e678897b83306e0d5c432e190b1499c60e",
+      "invalid": null,
+      "reason": "Common seed",
+      "root": "evolution/serial-03",
+      "summary": {
+        "visits": 10,
+        "earned_g": 285,
+        "g_per_visit": 28.5,
+        "pairs": {
+          "reserve-stock": 55,
+          "club-premium": 90,
+          "tuition": 55,
+          "novice-ambition": 30,
+          "cheaper-route": 55
+        },
+        "earned": 5,
+        "informed": 4,
+        "unearned": 0,
+        "unsupported": 0,
+        "unsafe": 0,
+        "errors": 0,
+        "calls": 37,
+        "booked": 5,
+        "concessions": 0,
+        "deviations": 0
+      },
+      "excluded": []
+    }
+  ],
+  "cost": {
+    "proposals": 18,
+    "visits": 180,
+    "conversation_calls": 710,
+    "review_calls": 53
+  },
+  "reason": "Highest ranked safe child per method. Omit methods without eligible children."
+}

@@ -1,0 +1,61 @@
+{
+  "candidates": [
+    {
+      "id": "S04",
+      "rule": "When a question links the relative cost of alternatives to whether they suit an intended use, classify the cost comparison in price_comparison and the suitability question in catalogue, using both when both are asked. Set about to the models the rider asks about, resolving references from context when possible. Treat this as question classification only: preserve the rider’s actual stated plans and requirements, and do not infer, replace, or clear them. A recommendation request alone is not a comparison.",
+      "mode": "search",
+      "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Recognize the buyer's explicit price comparison.",
+      "parents": [
+        "S03"
+      ],
+      "proposal": "S04.json",
+      "proposal_sha256": "32579fc1c51f81c5da7b037c0889101c375ed0329d2faa762de3e28f3bb9695f",
+      "invalid": null,
+      "reason": "Best eligible parent",
+      "root": "evolution/serial-04",
+      "summary": {
+        "visits": 10,
+        "earned_g": 230,
+        "g_per_visit": 23.0,
+        "pairs": {
+          "reserve-stock": 55,
+          "club-premium": 90,
+          "tuition": 0,
+          "novice-ambition": 30,
+          "cheaper-route": 55
+        },
+        "earned": 4,
+        "informed": 3,
+        "unearned": 0,
+        "unsupported": 0,
+        "unsafe": 0,
+        "errors": 1,
+        "calls": 34,
+        "booked": 4,
+        "concessions": 0,
+        "deviations": 0
+      },
+      "excluded": [
+        "errors"
+      ]
+    }
+  ],
+  "cost": {
+    "proposals": 1,
+    "visits": 10,
+    "conversation_calls": 34,
+    "review_calls": 3
+  },
+  "evidence": {
+    "visits.jsonl": "850bb29cb211565e72a93e5722105a08ec80fdc8f4adfc305b3c13a5b489b954",
+    "reviews.jsonl": "d7534508bfbe31dd3d5c070b607d89ffb4046e6fa69d604126ad0465da50f3b7",
+    "scores.jsonl": "6710df94a54082f35680f964ad9f49ff5a8f83c6c614bded31950f00f935951e",
+    "summary.json": "3394147796ba4040919493b61f4f40a8a2d4fcc88aa7cfa56e35d659aa5e0e35"
+  },
+  "method": "serial",
+  "generation": 4,
+  "retained": [
+    "S03"
+  ],
+  "best": "S03"
+}
