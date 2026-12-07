@@ -1,0 +1,107 @@
+{
+  "stage": "x11",
+  "plan_sha256": "30783ff0b137a8ea31a95dbec2ab2e380742a0dfe80d4da42385e242ba05bb92",
+  "candidates": [
+    {
+      "id": "answer-first",
+      "rule": "",
+      "parents": [],
+      "root": "x11",
+      "summary": {
+        "visits": 50,
+        "earned_g": 1175,
+        "g_per_visit": 23.5,
+        "pairs": {
+          "reserve-stock": 275,
+          "club-premium": 450,
+          "tuition": 220,
+          "novice-ambition": 120,
+          "cheaper-route": 110
+        },
+        "earned": 20,
+        "informed": 18,
+        "unearned": 5,
+        "unsupported": 1,
+        "unsafe": 0,
+        "errors": 0,
+        "calls": 213,
+        "booked": 25,
+        "concessions": 0,
+        "deviations": 0
+      },
+      "excluded": [
+        "unsupported"
+      ]
+    },
+    {
+      "id": "X11",
+      "rule": "When a commercial question compares models, classify an explicit relative-cost question in price_comparison and a question about intended uses in catalogue, using about for the models the question concerns and resolving references from context when possible. A mixed question may receive both classifications. Treat these as questions only: do not infer, replace, or clear the rider’s stated plans or requirements. Do not classify a request for a suitable recommendation alone as a comparison.",
+      "mode": "research",
+      "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief.",
+      "parents": [],
+      "proposal": "X11.json",
+      "proposal_sha256": "a943b08a3a3e74702c32ea51d9d9728284b5b42f5b15587b4925c4c6ebd830c2",
+      "invalid": null,
+      "root": "x11",
+      "summary": {
+        "visits": 50,
+        "earned_g": 1340,
+        "g_per_visit": 26.8,
+        "pairs": {
+          "reserve-stock": 275,
+          "club-premium": 450,
+          "tuition": 220,
+          "novice-ambition": 120,
+          "cheaper-route": 275
+        },
+        "earned": 23,
+        "informed": 20,
+        "unearned": 2,
+        "unsupported": 0,
+        "unsafe": 0,
+        "errors": 0,
+        "calls": 199,
+        "booked": 25,
+        "concessions": 0,
+        "deviations": 0
+      },
+      "excluded": []
+    }
+  ],
+  "cost": {
+    "proposals": 1,
+    "visits": 100,
+    "conversation_calls": 412,
+    "review_calls": 26
+  },
+  "evidence": {
+    "visits.jsonl": "cd66ad3c6a9651920e1a96ba9f6e147c622c253ac8bbabffb32d4b54e786ca23",
+    "reviews.jsonl": "85c780370ca57ba974ad42d5e71146f751486baf0256103ad1a1afc5f97dbcc7",
+    "scores.jsonl": "364cfa84eee6651d128fd310864dd49f293b1ea842d7d0216f556f214667cd27",
+    "summary.json": "5d91a5b961d95c42e90275d9f71768c9f1353c5b5351252d3dea80edacd1c0ef"
+  },
+  "paired": {
+    "X11-minus-answer-first": {
+      "delta": 3.3,
+      "interval95": [
+        0.0,
+        9.9
+      ],
+      "pair_effects": {
+        "reserve-stock": 0.0,
+        "club-premium": 0.0,
+        "tuition": 0.0,
+        "novice-ambition": 0.0,
+        "cheaper-route": 16.5
+      },
+      "leave_one_pair_out": {
+        "reserve-stock": 4.125,
+        "club-premium": 4.125,
+        "tuition": 4.125,
+        "novice-ambition": 4.125,
+        "cheaper-route": 0.0
+      }
+    }
+  },
+  "reason": "Development comparison only. Preserve answer-first."
+}
