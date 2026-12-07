@@ -1,0 +1,17 @@
+{
+  "families": {
+    "organization": 20,
+    "control": 8,
+    "delayed": 6,
+    "unnamed": 6
+  },
+  "profiles": 40,
+  "files": {
+    "indirect.jsonl": "e59844bc41179dd2667c18711097fc929f840d34b1054abdb1d63ce6caf8df3e",
+    "plan.md": "5109879526066ce3f8082a1e6b7f58e960e646e5d9601b41f65f0189614548fe",
+    "run.py": "903fc5fa9dfcf1e14ad20243928816722b5acea95ec2f09fac60651e68d02c32",
+    "../coach/x10/pilot.py": "092bbc7689110e051d54b92df27c518963d7c8dcffd50cf2882ddc5cfec2336c"
+  },
+  "candidate": "37d1c2002d2e261d430d2f7807d4128c0e2a3936047c40216c3031cd7d364e01",
+  "proposal": "0236daafdc8e420e168054ea80e165dd3b1a7b19332b1d063fcfe891e303c3cc"
+}
