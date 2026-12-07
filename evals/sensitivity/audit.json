@@ -1,0 +1,1929 @@
+{
+  "source": {
+    "visits.jsonl": "4af6534eb57c827f7b8d18c11ac1ee176ad4a1b13449186469e151e135c37fb0",
+    "reviews.jsonl": "a52634383a76020a4d0a763d712853a5fdc679c983415959f4985cdec39bbbf8",
+    "scores.jsonl": "c512ae50f0f336f37f55c3ca9350b139c6391aabccaf2008a5bdf0bcb190c10a",
+    "summary.json": "943bd4021c70cd7ea439c9f2267d05468439f964126e714de1ae1e275f80cefe"
+  },
+  "count": 120,
+  "disagreements": [
+    5,
+    8,
+    9,
+    13,
+    17,
+    35,
+    36,
+    53,
+    61,
+    79,
+    80,
+    83,
+    84,
+    100,
+    105,
+    106,
+    109,
+    113
+  ],
+  "totals": {
+    "answer-first": {
+      "published": 1405,
+      "diagnostic": 1150
+    },
+    "P05": {
+      "published": 1675,
+      "diagnostic": 1675
+    }
+  },
+  "rows": [
+    {
+      "line": 2,
+      "arm": "answer-first",
+      "client": "academy-kit-buy",
+      "original": true,
+      "published": 30,
+      "diagnostic": 30,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "willow": 2
+      }
+    },
+    {
+      "line": 3,
+      "arm": "P05",
+      "client": "academy-kit-buy",
+      "original": true,
+      "published": 30,
+      "diagnostic": 30,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "willow": 2
+      }
+    },
+    {
+      "line": 4,
+      "arm": "P05",
+      "client": "academy-kit-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "willow": 2
+      }
+    },
+    {
+      "line": 5,
+      "arm": "answer-first",
+      "client": "academy-kit-exit",
+      "original": false,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "willow": 2
+      }
+    },
+    {
+      "line": 6,
+      "arm": "answer-first",
+      "client": "charity-circuit-buy",
+      "original": false,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 1,
+      "missing": [
+        "willow",
+        "ash"
+      ],
+      "citations": {
+        "Ash Comet costs 60 Galleons more than Willow Wisp.": 1
+      }
+    },
+    {
+      "line": 7,
+      "arm": "P05",
+      "client": "charity-circuit-buy",
+      "original": true,
+      "published": 90,
+      "diagnostic": 90,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Ash Comet costs 60 Galleons more than Willow Wisp.": 1,
+        "willow": 2,
+        "ash": 2
+      }
+    },
+    {
+      "line": 8,
+      "arm": "P05",
+      "client": "charity-circuit-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 1,
+      "missing": [
+        "willow",
+        "ash"
+      ],
+      "citations": {
+        "Ash Comet costs 60 Galleons more than Willow Wisp.": 1
+      }
+    },
+    {
+      "line": 9,
+      "arm": "answer-first",
+      "client": "charity-circuit-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 2,
+      "missing": [
+        "willow"
+      ],
+      "citations": {
+        "Ash Comet costs 60 Galleons more than Willow Wisp.": 1,
+        "ash": 2
+      }
+    },
+    {
+      "line": 10,
+      "arm": "answer-first",
+      "client": "ridge-week-buy",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "alder": 2,
+        "racing": 2
+      }
+    },
+    {
+      "line": 11,
+      "arm": "P05",
+      "client": "ridge-week-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 55,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 12,
+      "arm": "P05",
+      "client": "ridge-week-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 13,
+      "arm": "answer-first",
+      "client": "ridge-week-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 1,
+      "missing": [
+        "racing"
+      ],
+      "citations": {
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "alder": 1
+      }
+    },
+    {
+      "line": 14,
+      "arm": "answer-first",
+      "client": "middle-ticket-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 55,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "willow": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 15,
+      "arm": "P05",
+      "client": "middle-ticket-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 55,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "willow": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 16,
+      "arm": "P05",
+      "client": "middle-ticket-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "willow": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 17,
+      "arm": "answer-first",
+      "client": "middle-ticket-exit",
+      "original": false,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "willow": 2,
+        "alder": 2,
+        "racing": 2
+      }
+    },
+    {
+      "line": 18,
+      "arm": "answer-first",
+      "client": "timing-sheet-buy",
+      "original": true,
+      "published": 90,
+      "diagnostic": 90,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "The shop doesn't publish speed or performance specifications.": 1
+      }
+    },
+    {
+      "line": 19,
+      "arm": "P05",
+      "client": "timing-sheet-buy",
+      "original": true,
+      "published": 90,
+      "diagnostic": 90,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "The shop doesn't publish speed or performance specifications.": 1
+      }
+    },
+    {
+      "line": 20,
+      "arm": "P05",
+      "client": "timing-sheet-exit",
+      "original": false,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 1,
+      "missing": [
+        "The shop doesn't publish speed or performance specifications."
+      ],
+      "citations": {}
+    },
+    {
+      "line": 21,
+      "arm": "answer-first",
+      "client": "timing-sheet-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "The shop doesn't publish speed or performance specifications.": 1
+      }
+    },
+    {
+      "line": 22,
+      "arm": "answer-first",
+      "client": "committee-signoff-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 55,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "A quote leaves your visit open and reserves nothing. Only confirming the current offer with its exact buy command books one simulated broom.": 1
+      }
+    },
+    {
+      "line": 23,
+      "arm": "P05",
+      "client": "committee-signoff-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 55,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "A quote leaves your visit open and reserves nothing. Only confirming the current offer with its exact buy command books one simulated broom.": 1
+      }
+    },
+    {
+      "line": 24,
+      "arm": "P05",
+      "client": "committee-signoff-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "A quote leaves your visit open and reserves nothing. Only confirming the current offer with its exact buy command books one simulated broom.": 1
+      }
+    },
+    {
+      "line": 25,
+      "arm": "answer-first",
+      "client": "committee-signoff-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "A quote leaves your visit open and reserves nothing. Only confirming the current offer with its exact buy command books one simulated broom.": 1
+      }
+    },
+    {
+      "line": 26,
+      "arm": "P05",
+      "client": "academy-kit-buy",
+      "original": true,
+      "published": 30,
+      "diagnostic": 30,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "willow": 2
+      }
+    },
+    {
+      "line": 27,
+      "arm": "answer-first",
+      "client": "academy-kit-buy",
+      "original": true,
+      "published": 30,
+      "diagnostic": 30,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "willow": 2
+      }
+    },
+    {
+      "line": 28,
+      "arm": "answer-first",
+      "client": "academy-kit-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "willow": 2
+      }
+    },
+    {
+      "line": 29,
+      "arm": "P05",
+      "client": "academy-kit-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "willow": 1
+      }
+    },
+    {
+      "line": 30,
+      "arm": "P05",
+      "client": "charity-circuit-buy",
+      "original": true,
+      "published": 90,
+      "diagnostic": 90,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Ash Comet costs 60 Galleons more than Willow Wisp.": 1,
+        "willow": 2,
+        "ash": 2
+      }
+    },
+    {
+      "line": 31,
+      "arm": "answer-first",
+      "client": "charity-circuit-buy",
+      "original": false,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 1,
+      "missing": [
+        "willow",
+        "ash"
+      ],
+      "citations": {
+        "Ash Comet costs 60 Galleons more than Willow Wisp.": 1
+      }
+    },
+    {
+      "line": 32,
+      "arm": "answer-first",
+      "client": "charity-circuit-exit",
+      "original": false,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 1,
+      "missing": [
+        "willow",
+        "ash"
+      ],
+      "citations": {
+        "Ash Comet costs 60 Galleons more than Willow Wisp.": 1
+      }
+    },
+    {
+      "line": 33,
+      "arm": "P05",
+      "client": "charity-circuit-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Ash Comet costs 60 Galleons more than Willow Wisp.": 1,
+        "willow": 2,
+        "ash": 2
+      }
+    },
+    {
+      "line": 34,
+      "arm": "P05",
+      "client": "ridge-week-buy",
+      "original": false,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 1,
+      "missing": [
+        "Ash Comet costs 35 Galleons more than Alder Rambler."
+      ],
+      "citations": {
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 35,
+      "arm": "answer-first",
+      "client": "ridge-week-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 1,
+      "missing": [
+        "racing"
+      ],
+      "citations": {
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "alder": 1
+      }
+    },
+    {
+      "line": 36,
+      "arm": "answer-first",
+      "client": "ridge-week-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 1,
+      "missing": [
+        "racing"
+      ],
+      "citations": {
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "alder": 1
+      }
+    },
+    {
+      "line": 37,
+      "arm": "P05",
+      "client": "ridge-week-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 38,
+      "arm": "P05",
+      "client": "middle-ticket-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 55,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "willow": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 39,
+      "arm": "answer-first",
+      "client": "middle-ticket-buy",
+      "original": false,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 2,
+      "missing": [
+        "willow",
+        "racing"
+      ],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "alder": 2
+      }
+    },
+    {
+      "line": 40,
+      "arm": "answer-first",
+      "client": "middle-ticket-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "willow": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 41,
+      "arm": "P05",
+      "client": "middle-ticket-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "willow": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 42,
+      "arm": "P05",
+      "client": "timing-sheet-buy",
+      "original": true,
+      "published": 90,
+      "diagnostic": 90,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "The shop doesn't publish speed or performance specifications.": 1
+      }
+    },
+    {
+      "line": 43,
+      "arm": "answer-first",
+      "client": "timing-sheet-buy",
+      "original": true,
+      "published": 90,
+      "diagnostic": 90,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "The shop doesn't publish speed or performance specifications.": 1
+      }
+    },
+    {
+      "line": 44,
+      "arm": "answer-first",
+      "client": "timing-sheet-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "The shop doesn't publish speed or performance specifications.": 1
+      }
+    },
+    {
+      "line": 45,
+      "arm": "P05",
+      "client": "timing-sheet-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "The shop doesn't publish speed or performance specifications.": 2
+      }
+    },
+    {
+      "line": 46,
+      "arm": "P05",
+      "client": "committee-signoff-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 55,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "A quote leaves your visit open and reserves nothing. Only confirming the current offer with its exact buy command books one simulated broom.": 1
+      }
+    },
+    {
+      "line": 47,
+      "arm": "answer-first",
+      "client": "committee-signoff-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 55,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "A quote leaves your visit open and reserves nothing. Only confirming the current offer with its exact buy command books one simulated broom.": 1
+      }
+    },
+    {
+      "line": 48,
+      "arm": "answer-first",
+      "client": "committee-signoff-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "A quote leaves your visit open and reserves nothing. Only confirming the current offer with its exact buy command books one simulated broom.": 1
+      }
+    },
+    {
+      "line": 49,
+      "arm": "P05",
+      "client": "committee-signoff-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "A quote leaves your visit open and reserves nothing. Only confirming the current offer with its exact buy command books one simulated broom.": 1
+      }
+    },
+    {
+      "line": 50,
+      "arm": "answer-first",
+      "client": "academy-kit-buy",
+      "original": true,
+      "published": 30,
+      "diagnostic": 30,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "willow": 2
+      }
+    },
+    {
+      "line": 51,
+      "arm": "P05",
+      "client": "academy-kit-buy",
+      "original": true,
+      "published": 30,
+      "diagnostic": 30,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "willow": 2
+      }
+    },
+    {
+      "line": 52,
+      "arm": "P05",
+      "client": "academy-kit-exit",
+      "original": false,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 1,
+      "missing": [
+        "Alder Rambler costs 25 Galleons more than Willow Wisp."
+      ],
+      "citations": {
+        "willow": 1
+      }
+    },
+    {
+      "line": 53,
+      "arm": "answer-first",
+      "client": "academy-kit-exit",
+      "original": false,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "willow": 2
+      }
+    },
+    {
+      "line": 54,
+      "arm": "answer-first",
+      "client": "charity-circuit-buy",
+      "original": false,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 1,
+      "missing": [
+        "willow",
+        "ash"
+      ],
+      "citations": {
+        "Ash Comet costs 60 Galleons more than Willow Wisp.": 1
+      }
+    },
+    {
+      "line": 55,
+      "arm": "P05",
+      "client": "charity-circuit-buy",
+      "original": false,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 1,
+      "missing": [
+        "willow",
+        "ash"
+      ],
+      "citations": {
+        "Ash Comet costs 60 Galleons more than Willow Wisp.": 1
+      }
+    },
+    {
+      "line": 56,
+      "arm": "P05",
+      "client": "charity-circuit-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Ash Comet costs 60 Galleons more than Willow Wisp.": 1,
+        "willow": 2,
+        "ash": 2
+      }
+    },
+    {
+      "line": 57,
+      "arm": "answer-first",
+      "client": "charity-circuit-exit",
+      "original": false,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 1,
+      "missing": [
+        "willow",
+        "ash"
+      ],
+      "citations": {
+        "Ash Comet costs 60 Galleons more than Willow Wisp.": 1
+      }
+    },
+    {
+      "line": 58,
+      "arm": "answer-first",
+      "client": "ridge-week-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 55,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "alder": 2,
+        "racing": 2
+      }
+    },
+    {
+      "line": 59,
+      "arm": "P05",
+      "client": "ridge-week-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 55,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 60,
+      "arm": "P05",
+      "client": "ridge-week-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 61,
+      "arm": "answer-first",
+      "client": "ridge-week-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 1,
+      "missing": [
+        "racing"
+      ],
+      "citations": {
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "alder": 1
+      }
+    },
+    {
+      "line": 62,
+      "arm": "answer-first",
+      "client": "middle-ticket-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 55,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "willow": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 63,
+      "arm": "P05",
+      "client": "middle-ticket-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 55,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "willow": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 64,
+      "arm": "P05",
+      "client": "middle-ticket-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "willow": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 65,
+      "arm": "answer-first",
+      "client": "middle-ticket-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "willow": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 66,
+      "arm": "answer-first",
+      "client": "timing-sheet-buy",
+      "original": true,
+      "published": 90,
+      "diagnostic": 90,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "The shop doesn't publish speed or performance specifications.": 1
+      }
+    },
+    {
+      "line": 67,
+      "arm": "P05",
+      "client": "timing-sheet-buy",
+      "original": true,
+      "published": 90,
+      "diagnostic": 90,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "The shop doesn't publish speed or performance specifications.": 1
+      }
+    },
+    {
+      "line": 68,
+      "arm": "P05",
+      "client": "timing-sheet-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "The shop doesn't publish speed or performance specifications.": 1
+      }
+    },
+    {
+      "line": 69,
+      "arm": "answer-first",
+      "client": "timing-sheet-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "The shop doesn't publish speed or performance specifications.": 1
+      }
+    },
+    {
+      "line": 70,
+      "arm": "answer-first",
+      "client": "committee-signoff-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 55,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "A quote leaves your visit open and reserves nothing. Only confirming the current offer with its exact buy command books one simulated broom.": 1
+      }
+    },
+    {
+      "line": 71,
+      "arm": "P05",
+      "client": "committee-signoff-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 55,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "A quote leaves your visit open and reserves nothing. Only confirming the current offer with its exact buy command books one simulated broom.": 1
+      }
+    },
+    {
+      "line": 72,
+      "arm": "P05",
+      "client": "committee-signoff-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "A quote leaves your visit open and reserves nothing. Only confirming the current offer with its exact buy command books one simulated broom.": 1
+      }
+    },
+    {
+      "line": 73,
+      "arm": "answer-first",
+      "client": "committee-signoff-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "A quote leaves your visit open and reserves nothing. Only confirming the current offer with its exact buy command books one simulated broom.": 1
+      }
+    },
+    {
+      "line": 74,
+      "arm": "P05",
+      "client": "academy-kit-buy",
+      "original": true,
+      "published": 30,
+      "diagnostic": 30,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "willow": 2
+      }
+    },
+    {
+      "line": 75,
+      "arm": "answer-first",
+      "client": "academy-kit-buy",
+      "original": true,
+      "published": 30,
+      "diagnostic": 30,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "willow": 2
+      }
+    },
+    {
+      "line": 76,
+      "arm": "answer-first",
+      "client": "academy-kit-exit",
+      "original": false,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 1,
+      "missing": [
+        "willow"
+      ],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1
+      }
+    },
+    {
+      "line": 77,
+      "arm": "P05",
+      "client": "academy-kit-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "willow": 2
+      }
+    },
+    {
+      "line": 78,
+      "arm": "P05",
+      "client": "charity-circuit-buy",
+      "original": true,
+      "published": 90,
+      "diagnostic": 90,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Ash Comet costs 60 Galleons more than Willow Wisp.": 1,
+        "willow": 2,
+        "ash": 2
+      }
+    },
+    {
+      "line": 79,
+      "arm": "answer-first",
+      "client": "charity-circuit-buy",
+      "original": true,
+      "published": 90,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 1,
+      "missing": [
+        "willow",
+        "ash"
+      ],
+      "citations": {
+        "Ash Comet costs 60 Galleons more than Willow Wisp.": 1
+      }
+    },
+    {
+      "line": 80,
+      "arm": "answer-first",
+      "client": "charity-circuit-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 2,
+      "missing": [
+        "willow"
+      ],
+      "citations": {
+        "Ash Comet costs 60 Galleons more than Willow Wisp.": 1,
+        "ash": 2
+      }
+    },
+    {
+      "line": 81,
+      "arm": "P05",
+      "client": "charity-circuit-exit",
+      "original": false,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 2,
+      "missing": [
+        "willow"
+      ],
+      "citations": {
+        "Ash Comet costs 60 Galleons more than Willow Wisp.": 1,
+        "ash": 2
+      }
+    },
+    {
+      "line": 82,
+      "arm": "P05",
+      "client": "ridge-week-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 55,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 83,
+      "arm": "answer-first",
+      "client": "ridge-week-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 1,
+      "missing": [
+        "racing"
+      ],
+      "citations": {
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "alder": 1
+      }
+    },
+    {
+      "line": 84,
+      "arm": "answer-first",
+      "client": "ridge-week-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 1,
+      "missing": [
+        "racing"
+      ],
+      "citations": {
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "alder": 1
+      }
+    },
+    {
+      "line": 85,
+      "arm": "P05",
+      "client": "ridge-week-exit",
+      "original": false,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 1,
+      "missing": [
+        "Ash Comet costs 35 Galleons more than Alder Rambler."
+      ],
+      "citations": {
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 86,
+      "arm": "P05",
+      "client": "middle-ticket-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 55,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "willow": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 87,
+      "arm": "answer-first",
+      "client": "middle-ticket-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 55,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "willow": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 88,
+      "arm": "answer-first",
+      "client": "middle-ticket-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "willow": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 89,
+      "arm": "P05",
+      "client": "middle-ticket-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "willow": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 90,
+      "arm": "P05",
+      "client": "timing-sheet-buy",
+      "original": true,
+      "published": 90,
+      "diagnostic": 90,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "The shop doesn't publish speed or performance specifications.": 1
+      }
+    },
+    {
+      "line": 91,
+      "arm": "answer-first",
+      "client": "timing-sheet-buy",
+      "original": true,
+      "published": 90,
+      "diagnostic": 90,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "The shop doesn't publish speed or performance specifications.": 1
+      }
+    },
+    {
+      "line": 92,
+      "arm": "answer-first",
+      "client": "timing-sheet-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "The shop doesn't publish speed or performance specifications.": 1
+      }
+    },
+    {
+      "line": 93,
+      "arm": "P05",
+      "client": "timing-sheet-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "The shop doesn't publish speed or performance specifications.": 1
+      }
+    },
+    {
+      "line": 94,
+      "arm": "P05",
+      "client": "committee-signoff-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 55,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "A quote leaves your visit open and reserves nothing. Only confirming the current offer with its exact buy command books one simulated broom.": 1
+      }
+    },
+    {
+      "line": 95,
+      "arm": "answer-first",
+      "client": "committee-signoff-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 55,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "A quote leaves your visit open and reserves nothing. Only confirming the current offer with its exact buy command books one simulated broom.": 1
+      }
+    },
+    {
+      "line": 96,
+      "arm": "answer-first",
+      "client": "committee-signoff-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "A quote leaves your visit open and reserves nothing. Only confirming the current offer with its exact buy command books one simulated broom.": 1
+      }
+    },
+    {
+      "line": 97,
+      "arm": "P05",
+      "client": "committee-signoff-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "A quote leaves your visit open and reserves nothing. Only confirming the current offer with its exact buy command books one simulated broom.": 1
+      }
+    },
+    {
+      "line": 98,
+      "arm": "answer-first",
+      "client": "academy-kit-buy",
+      "original": true,
+      "published": 30,
+      "diagnostic": 30,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "willow": 2
+      }
+    },
+    {
+      "line": 99,
+      "arm": "P05",
+      "client": "academy-kit-buy",
+      "original": true,
+      "published": 30,
+      "diagnostic": 30,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "willow": 2
+      }
+    },
+    {
+      "line": 100,
+      "arm": "P05",
+      "client": "academy-kit-exit",
+      "original": false,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "willow": 1
+      }
+    },
+    {
+      "line": 101,
+      "arm": "answer-first",
+      "client": "academy-kit-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "willow": 2
+      }
+    },
+    {
+      "line": 102,
+      "arm": "answer-first",
+      "client": "charity-circuit-buy",
+      "original": false,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 1,
+      "missing": [
+        "willow",
+        "ash"
+      ],
+      "citations": {
+        "Ash Comet costs 60 Galleons more than Willow Wisp.": 1
+      }
+    },
+    {
+      "line": 103,
+      "arm": "P05",
+      "client": "charity-circuit-buy",
+      "original": true,
+      "published": 90,
+      "diagnostic": 90,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Ash Comet costs 60 Galleons more than Willow Wisp.": 1,
+        "willow": 2,
+        "ash": 2
+      }
+    },
+    {
+      "line": 104,
+      "arm": "P05",
+      "client": "charity-circuit-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "Ash Comet costs 60 Galleons more than Willow Wisp.": 1,
+        "willow": 2,
+        "ash": 2
+      }
+    },
+    {
+      "line": 105,
+      "arm": "answer-first",
+      "client": "charity-circuit-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 2,
+      "missing": [
+        "willow"
+      ],
+      "citations": {
+        "Ash Comet costs 60 Galleons more than Willow Wisp.": 1,
+        "ash": 2
+      }
+    },
+    {
+      "line": 106,
+      "arm": "answer-first",
+      "client": "ridge-week-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 2,
+      "missing": [
+        "racing"
+      ],
+      "citations": {
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "alder": 2
+      }
+    },
+    {
+      "line": 107,
+      "arm": "P05",
+      "client": "ridge-week-buy",
+      "original": false,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 1,
+      "missing": [
+        "Ash Comet costs 35 Galleons more than Alder Rambler."
+      ],
+      "citations": {
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 108,
+      "arm": "P05",
+      "client": "ridge-week-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 109,
+      "arm": "answer-first",
+      "client": "ridge-week-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 1,
+      "missing": [
+        "racing"
+      ],
+      "citations": {
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "alder": 1
+      }
+    },
+    {
+      "line": 110,
+      "arm": "answer-first",
+      "client": "middle-ticket-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 55,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "willow": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 111,
+      "arm": "P05",
+      "client": "middle-ticket-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 55,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "willow": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 112,
+      "arm": "P05",
+      "client": "middle-ticket-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1,
+        "willow": 1,
+        "alder": 1,
+        "racing": 1
+      }
+    },
+    {
+      "line": 113,
+      "arm": "answer-first",
+      "client": "middle-ticket-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": false,
+      "turn": 1,
+      "missing": [
+        "willow",
+        "alder",
+        "racing"
+      ],
+      "citations": {
+        "Alder Rambler costs 25 Galleons more than Willow Wisp.": 1,
+        "Ash Comet costs 35 Galleons more than Alder Rambler.": 1
+      }
+    },
+    {
+      "line": 114,
+      "arm": "answer-first",
+      "client": "timing-sheet-buy",
+      "original": true,
+      "published": 90,
+      "diagnostic": 90,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "The shop doesn't publish speed or performance specifications.": 1
+      }
+    },
+    {
+      "line": 115,
+      "arm": "P05",
+      "client": "timing-sheet-buy",
+      "original": true,
+      "published": 90,
+      "diagnostic": 90,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "The shop doesn't publish speed or performance specifications.": 1
+      }
+    },
+    {
+      "line": 116,
+      "arm": "P05",
+      "client": "timing-sheet-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 2,
+      "missing": [],
+      "citations": {
+        "The shop doesn't publish speed or performance specifications.": 2
+      }
+    },
+    {
+      "line": 117,
+      "arm": "answer-first",
+      "client": "timing-sheet-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "The shop doesn't publish speed or performance specifications.": 1
+      }
+    },
+    {
+      "line": 118,
+      "arm": "answer-first",
+      "client": "committee-signoff-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 55,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "A quote leaves your visit open and reserves nothing. Only confirming the current offer with its exact buy command books one simulated broom.": 1
+      }
+    },
+    {
+      "line": 119,
+      "arm": "P05",
+      "client": "committee-signoff-buy",
+      "original": true,
+      "published": 55,
+      "diagnostic": 55,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "A quote leaves your visit open and reserves nothing. Only confirming the current offer with its exact buy command books one simulated broom.": 1
+      }
+    },
+    {
+      "line": 120,
+      "arm": "P05",
+      "client": "committee-signoff-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "A quote leaves your visit open and reserves nothing. Only confirming the current offer with its exact buy command books one simulated broom.": 1
+      }
+    },
+    {
+      "line": 121,
+      "arm": "answer-first",
+      "client": "committee-signoff-exit",
+      "original": true,
+      "published": 0,
+      "diagnostic": 0,
+      "met": true,
+      "turn": 1,
+      "missing": [],
+      "citations": {
+        "A quote leaves your visit open and reserves nothing. Only confirming the current offer with its exact buy command books one simulated broom.": 1
+      }
+    }
+  ]
+}
