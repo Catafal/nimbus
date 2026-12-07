@@ -1,5 +1,7 @@
 # Evaluation reports and experiment history
 
+[Decision history and trade-offs](../../docs/decisions.md)
+
 The [evaluation guide](../README.md) explains how to run the suites. The [roadmap](../../docs/roadmap.md) shows what to try next.
 
 **Retrospective through X08** · [Ranked opportunities](../analyst/REPORT.md) · [Loss ledger](../analyst/losses.jsonl) · [Archive coverage](../analyst/inventory.json) · [PR #16](https://github.com/Catafal/nimbus/pull/16). Reuses published scores without adding visits to the experiment ledger.
