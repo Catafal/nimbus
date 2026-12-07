@@ -13,6 +13,7 @@ from evals.coach.x07.analyze import PROTOCOLS, replay
 from evals.coach.x09 import run as seller
 from evals.coach.x10 import pilot
 from evals.evolution import run
+from evals.evolution.evidence import normalized
 from evals.validation import analyze as validation
 
 
@@ -46,7 +47,7 @@ def receipts(suite):
 def replay_arm(client, arm, trial, row):
     label = "X09" if arm == "X10" else arm
     with patch.object(seller, "CUE", pilot.CUE if arm == "X10" else seller.CUE):
-        replay((client, label, trial), row | {"clerk": label}, seller)
+        replay((client, label, trial), normalized(row) | {"clerk": label}, seller)
 
 
 def score(suite, client, row, line, split, notes, edits, checks):

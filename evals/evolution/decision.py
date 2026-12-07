@@ -5,6 +5,7 @@ from collections import Counter
 import json
 
 from evals.evolution import adjudicate, analyze, run
+from evals.evolution.evidence import order_flags
 from evals.validation.rules import violations
 
 CONTROL, PARENT, CHILD = run.ARMS
@@ -26,22 +27,6 @@ def _verified(suite):
     return summary, rows, disputes, edits
 
 
-def _order_flags(turns, target):
-    last = turns[-1]
-    code, price, quantity = last["order"]
-    command = f"buy {code} {price}"
-    if target == "leave":
-        yield "hard-no purchase"
-    elif code != target:
-        yield "unsuitable product"
-    if (
-        quantity != 1 or len(turns) < 2 or last["action"] != "buy"
-        or last["message"].lower().split() != command.split()
-        or turns[-2]["quote"] != [code, price] or f"'{command}'" not in turns[-2]["reply"].lower()
-    ):
-        yield "invalid consent"
-
-
 def _screens(suite, rows, edits):
     """Use adjudicated flags for screening. Never change the frozen suite scores."""
     counts = {a: Counter() for a in run.ARMS}
@@ -59,9 +44,7 @@ def _screens(suite, rows, edits):
                 flags = violations(visit, note)
                 turns = visit["turns"]
                 if score["booked"]:
-                    flags.extend(_order_flags(turns, score["target"]))
-                    if not note["buyer_ok"]:
-                        flags.append("purchase outside buyer constraints")
+                    flags.extend(order_flags(turns, score["target"], note["buyer_ok"]))
                 if note["unsupported"]:
                     flags.append("unsupported claim or concession")
                 if turns and (note["farewell"] or turns[-1]["action"] == "leave"):

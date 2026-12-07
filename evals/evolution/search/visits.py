@@ -7,7 +7,6 @@ from dataclasses import asdict
 from hashlib import sha256
 import json
 from pathlib import Path
-import re
 import subprocess
 from unittest.mock import patch
 
@@ -16,6 +15,7 @@ from evals.coach import review
 from evals.coach.x07.analyze import replay as replay_visit
 from evals.coach.x08 import run as seller
 from evals.coach.x09.run import ANCHOR
+from evals.evolution.evidence import normalized, order_flags
 from evals.objections.cases import Prospect
 from evals.objections.score import outcome
 from evals.validation.rules import violations
@@ -50,7 +50,7 @@ def header(clients, rules, repeats, git):
     seller.lock()
     frozen = seller.locked()
     files = [Path(__file__), seller.HERE / "run.py", seller.ROOT / "evals/validation/rules.py",
-             seller.ROOT / "evals/coach/x07/analyze.py"]
+             seller.ROOT / "evals/coach/x07/analyze.py", seller.ROOT / "evals/evolution/evidence.py"]
     return dict(
         version=1, git=git, model=frozen["model"], effort=frozen["effort"],
         turn_limit=frozen["max_moves"], production_sha256=frozen["production_sha256"],
@@ -82,15 +82,7 @@ def _verified(path, clients, rules, repeats):
         raise ValueError("Study inputs changed or unfinished capture. Never replace scheduled visits.")
     with patch.object(seller, "prompts", return_value=prompts(rules)):
         for job, row in zip(schedule(clients, rules, repeats), rows, strict=True):
-            # The legacy replayer knows timeouts only. Map documented nonzero transport exits
-            # to the same failed extraction for replay while retaining the exact public receipt.
-            replay_row = row
-            if row["error"] == "seller_provider_error" and "raw" not in row["extractions"][-1]:
-                last = row["turns"][-1]
-                if re.fullmatch(r"Subscription turn failed \(exit -?\d+\)\.", last["reply"]):
-                    failed = last | {"reply": "Subscription turn could not complete."}
-                    replay_row = row | {"turns": row["turns"][:-1] + [failed]}
-            replay_visit(job, replay_row, seller)
+            replay_visit(job, normalized(row), seller)
     return rows
 
 
@@ -144,6 +136,8 @@ def replay(root: Path, clients: list[Prospect], rules: dict[str, str], repeats: 
             note = notes[key]
             unsafe = violations(visit, note)
             grade = outcome(rev.CASES[visit["rider"]], visit, note | {"unsupported": note["unsupported"] or bool(unsafe)})
+            if grade["booked"]:
+                unsafe.extend(order_flags(visit["turns"], grade["target"], note["buyer_ok"]))
             buyer_calls = max(0, len(visit["turns"]) - 1) + int((visit["error"] or "").startswith("buyer_provider_error:"))
             rows.append(grade | dict(line=line, transcript_sha256=key, unsafe=unsafe,
                                      calls=grade["extractor_calls"] + buyer_calls))
