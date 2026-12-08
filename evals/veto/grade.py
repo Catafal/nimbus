@@ -91,7 +91,7 @@ def grade(client, row, line, note, authorities):
     return result | dict(buyer_review=original, authority=proof, claim=note["unsupported"])
 
 
-def evaluate(root, clients, rules, pairs, repeats):
+def evaluate(root, clients, rules, pairs, repeats, *, grader=grade):
     """Score verified paired receipts and blind notes for the next registered comparison."""
     rows = []
     with score.reviewing(clients) as rev:
@@ -110,6 +110,6 @@ def evaluate(root, clients, rules, pairs, repeats):
                 raise ValueError("Unexpected or duplicate visit")
             expected.remove(visit)
             for row in pair:
-                rows.append(grade(rev.CASES[row["rider"]], row, line, notes[rev.key(row)], authorities))
+                rows.append(grader(rev.CASES[row["rider"]], row, line, notes[rev.key(row)], authorities))
         arms = {a: analyze.totals([r for r in rows if r["arm"] == a]) for a in rules}
     return arms, rows
