@@ -1,5 +1,7 @@
 # Nimbus evaluations
 
+[Independent confirmation](confirm/REPORT.md) explains V08 sample sizing and its verdict. Run `python3 -m evals.confirm.diagnostic` to replay the sealed comparison offline.
+
 [Purchase intent and hidden validation](intent/REPORT.md) records the V07 verdict. See [investigation](intent/investigation.md) for role separation and run `python3 -m evals.intent.diagnostic` for offline development diagnostics.
 
 [Repeated development comparison](repeat/REPORT.md) records the V06 decision. Run `python3 -m evals.repeat.buyers` for offline replay.
