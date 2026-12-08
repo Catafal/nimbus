@@ -56,3 +56,7 @@ The [offline retrospective](../evals/analyst/REPORT.md) separates that safety qu
 ## 7 December 2026 · Buyer motivation check
 
 [V04 and V04-R](../evals/motivations/REPORT.md) show that first decisions respond to advice and outside options. The main conversation comparison still lacks breadth. Preserve the frozen sellers and use the clarified alternative-cost language on independent buyers. Check actual buyer understanding before treating any higher conversion as a seller gain. Human calibration remains open.
+
+## 8 December 2026 · Proposed confirmation before further selection
+
+[Why pause with a 74% gain?](decisions.md#8-december-2026--why-pause-with-a-74-gain) Separate P05's commercial value from the buyer calibration question. Compare the locked sellers on fresh situations with shared buyer actions until the conversation diverges. Keep V04's decision unchanged.
