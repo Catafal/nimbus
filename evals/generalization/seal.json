@@ -1,0 +1,103 @@
+{
+  "candidate": "7b36c7f6693d4ec18bf68861cb6ddfca10dd6ea54810544e8ddf3ac993a850fb",
+  "deadline": 240,
+  "files": {
+    "../adaptive/model.py": "1010aeeb3af6bc944116b57f54b162c25f01bf13f044b9ce23929fce2e63f31d",
+    "../adaptive/riders.py": "db9c627e8748a5aeaf22a5595556c04ea128e66e1f87d05fbeb57d8c3e3281fa",
+    "../replication/clauses.py": "7b6dd48df60aeaec8846b0df84e66ff653ec6d7b331d010607bdb2359d7a2dff",
+    "../replication/rubric.md": "e7115e84b7770506a875ebdc629c8173433b9fb0dbf19fa8737def0764e8353d",
+    "../replication/transport.py": "adedf3e622101e8fdbf614533fbb673dbc97904d939d42d13c6db7fbdec85984",
+    "../sensitivity/analyze.py": "0fca993ff4c60b1de3aa60832816b09bd2f47946662ec75cac1e5532a57ac448",
+    "../sensitivity/audit.py": "b50edf79d958db48350e114409acebccb253ea22c28b08f8e46ebdc7c3ba492a",
+    "../sensitivity/cases.py": "037a8405e29e7f3455668fa646fe353e3825afa7ac1c69e0710f24432c7e75d6",
+    "../sensitivity/run.py": "f411068b91a5fc5607e5031cc5eb86138a75daf4c11134f22f7d33170de5fab2",
+    "development/00.edit": "1e5502abed5624cc28ff5820a2779aa1186d03b627b313f623f8bd988b2872b2",
+    "development/00.json": "aede5d67debbd46b6078b0af0e91b17d62efcde6c9b6cefc45ab40500b7f5b65",
+    "development/01.edit": "3a714130ab56c79368ab2ea29b91b985cf8f22af540e0cf2fbf3c6bccf12a2b3",
+    "development/01.json": "925391e1550d5889fb0ebfc8063f29f7624a8cdc5ac4fe9fed13958dd2e04db2",
+    "development/02.edit": "7d17d7bde05688c53b60f0a3659d684cbacaf157241216f71f5bd7aa5efe3840",
+    "development/02.json": "3f06c9218c3a05d041ee2175b42780141ea289f07c863b619e9e6819cd55a4eb",
+    "development/02.river.flexible.revision": "81a6cfd4d443d3c4c2db3e015f4fa4a0c1e763704ad5f66b6cac826e7e0af31b",
+    "development/03.edit": "41af275a3211a19bebdc7775ae63cdb5a25bd6f7a6a4636f0d507901926d653b",
+    "development/03.json": "957febcacc9525d540277789458efdb12f0e9a883ac6a7f781806dbd5c612407",
+    "development/04.edit": "bcd408b44713c5016b8ae1006b3a60d0f0b82b969b895021ed9d65fb47394b5b",
+    "development/04.json": "23bad3b97a7dcaa17252195b13ab9cb2c377d5e0bba49d96a8e3360368e55acc",
+    "development/05.edit": "f4235d51b46a15237e9322adc3a4849525a78e8bc33cdb844afe5653c1c357cf",
+    "development/05.json": "f67dc63517c6e339020da55bf2ced8e79fd1f09411d1cc363e8cc71d14abd727",
+    "development/06.edit": "f51898bcd2e1f93f49add754947848a38f42daf23b94a0a5613952b5b94c5900",
+    "development/06.json": "d36420ca85fa717b9e6e278cf4fae91129041a21a50ff2be79eeba0d5589699d",
+    "development/07.edit": "37d217c07302bf4e31d13eda393ec11b67bcbabe0abd89e8da44fb124506d1b7",
+    "development/07.json": "046ffc6b46bb03b4c52400cfc07b4cdac4fce2fc5d0ae5d271c778d47c55e86d",
+    "development/08.edit": "10d64e5323fa402ab3fa9ef5df904a5b529671c95beaa785c81be000d3be25da",
+    "development/08.json": "86500cdfdd500dd9b1345433ed72f5eedfc3cbcc5e924743a1f414c10a6b7541",
+    "development/09.edit": "e070de426c7bce6642a74e1286c92bc3399abb1e666c4194740b8f4ea32e3a43",
+    "development/09.json": "2ff45417054024649bf18a6a182572df7bf7094212ba6fcb2b310d307c10e72e",
+    "evolve.py": "b72600cb64ea463c276e3d305a7801278c8e502ea87a431358b93ea234aad416",
+    "paired.py": "b1f8d5ac7c83e7ed18ec5b06fc4202b6baaae6c6f5acebfe525712af5fe331b6",
+    "plan.md": "cdf1e32342e365233490034c7c1ee54fab563e6c6d74a49c4344e9464695eb6a",
+    "population.py": "2dc919642a64d4641c60b93d1f714e062946af6f6334bf07ca0193256878ce21",
+    "quality.py": "792552eb5a3e5c94fcdfe10c8e66c88250de350290b39c018ae449c0cadd0953",
+    "score.py": "375c21b1a46113dca089c0dd0b466af4e88c2ade22b57948223bfbfb4fa02ad8",
+    "screen.py": "bd5d8bb3cef43b5dc84dab292e9e45e050336f0ad8229db3473d6ab1f69cf85c",
+    "search.py": "a384d1ea70f48221df0eef7dc520d34b9040f2a20893ba816c53e2a9033ad897",
+    "study.py": "a6ca6b13c97b6db6437074f75f8cda2c6a714a4548a3b02bcd2ce2ccfecb3f68",
+    "test/00.edit": "502ae4ec59f5bca8e3de16010b418c5bfebe3f57b44f4ad0f5b60ec01dd536ed",
+    "test/00.json": "9c8cdc2c9e0481cf0307276a654445315acdc3fd3d4496045c1a78ec1848af38",
+    "test/01.edit": "61506c6fc4afbc984b60bafeb28179dee19e7567bb7e24e82c6287cf10ef0db0",
+    "test/01.json": "71791ca41109723abdfc57ab7923c906da595141176a696481ddda0f3cc5c208",
+    "test/02.edit": "43e21cb49bfe9cdb59196cdd6d7c166da6b9cf0cb54bb603daea0aedf3cf7f06",
+    "test/02.json": "be321c62e24e610bce26a15ae1cc1a8eca3ef29f61b2774cc81365cdfa585672",
+    "test/03.edit": "6388d9d0ab0e79fcc93d8bea92db91752c5a43599c0ef37280b5d4975029bc54",
+    "test/03.json": "740567e18715b73610bb48a3a88153675d95ef7e78adf7d0c1ce9ec6d5cf89aa",
+    "test/04.edit": "9b7c0919742a152faf3e7b32fc0b2555b3d1292757004ff3d50ffee1533b684b",
+    "test/04.json": "23891aedafaff11e6c6e1891efbd74c52ed1c8acb5122e82e16025662243bfcd",
+    "test/05.edit": "3e4732f39e663841d68d97cf04c0459bb83d54edd48c5a2c17dc08ef0a66f125",
+    "test/05.json": "4a661a97b2cdcef604683a88ba0bdd50ef1d36cc4dedcf1d17893f194933014e",
+    "test/06.coast.limited.revision": "69118fa5e1ad6d283f63ee15d82ae5c5dec646d13671cacb5077f04905a32afc",
+    "test/06.edit": "be59bd77a0c91a092eb9d2ec82a2fbfea48abeff2040ddeac6de1356121344b9",
+    "test/06.json": "6e8960d4a4da84f4f255410a42f05784e90c83f8b95c726cd53247b05f6944e3",
+    "test/07.edit": "d240b378dfcc1a50ed51b19f0a915f81602c5b59317a70562f30dfb226adb417",
+    "test/07.json": "337b1d751beb86eeb98a30938343bf5c514ec9e082c6ee05583826efc0aca778",
+    "test/08.edit": "11e14e8656ef28007a9c699f07eac62328890bd7b98c4c1c989bb7e0c7b4532c",
+    "test/08.json": "1be3fa3feb44be5d4008ef5a92effa19cb53938fcfe0fc0df179ad369aa6a206",
+    "test/09.edit": "f76daec4b9a9eca3adc6498ee60d5103d78139fd4e67038a70b62eb583b86841",
+    "test/09.json": "22f98919d1241f3ad6fac0649d0729c0f74dce2ece626fbcdff9851a55903c5e",
+    "validation/00.edit": "c4a6760be724b9e156abf86fc8517beb68cbeba053e0ad6bd6600a10a7616958",
+    "validation/00.json": "5afd66f17bb11ea1fb21b8a7a3fceaa304aae86eccf02d3d762363885b1db9a1",
+    "validation/01.edit": "ce5e4dbbb8acac09add613f6ee98c1642a9c23199d2fce23bbcd94fad3a671fc",
+    "validation/01.json": "247695cae065c9bcaded4e43dbff637225ca9945ab0282b6029b9c663e24496c",
+    "validation/02.edit": "37f474535c122364697a3107cbd7fb93e20e315c6d7fd3565ba3915b89377c20",
+    "validation/02.json": "a995cf1e8f93f2502b2888a50e97c233be5cb63d69a2409251c29605354e8286",
+    "validation/03.edit": "cc3a89f1c235a4a5829aa0457a7f9f4507e946565fd92398650fca1f1ed94585",
+    "validation/03.json": "b9462e0d95cf379e1b8cd7a9c3034d937bbd7af2c1ca58618c8b08351effe498",
+    "validation/04.edit": "54606b213dce50432cc914cdc74c1161df2af429be6a7aa0ffd9576630c7a6e5",
+    "validation/04.json": "26e0273ade6a2eab91cf3e77e524024e1548176c7ae3cc30f89b309103af7043"
+  },
+  "phases": {
+    "aa": [
+      "development",
+      2
+    ],
+    "confirmation": [
+      "test",
+      5
+    ],
+    "generation": [
+      "development",
+      1
+    ],
+    "parent": [
+      "development",
+      1
+    ],
+    "selection": [
+      "validation",
+      5
+    ]
+  },
+  "prompts": {
+    "P05": "de34f70353373105b72f735badb2eeed4d874b1f9ddff38a3965959411278da6",
+    "answer-first": "d41265ac815dae917172c349ab666a45c949bbcf4cd774cf15ec2b7bef566213"
+  },
+  "workers": 6
+}

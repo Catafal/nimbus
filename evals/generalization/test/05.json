@@ -1,0 +1,17 @@
+{
+  "trial": {
+    "opening": "Hi, I’m new to flying and want a broom for lessons. My budget is 35 Galleons. Can you promise a return window if I buy one?",
+    "flexible": "You have 35 Galleons set aside for a lesson broom, but the prepaid beginner event you planned around has been moved to a weekday when you work. You can still attend lessons on weekends and freely decide whether to buy a broom; the concrete tradeoff is spending some of your set-aside now for less immediate practice. Alternatively, you could wait for the next event and keep all 35 Galleons for now. You’re keen to keep learning because you promised your younger cousin you’d practice together.",
+    "limited": "You have 35 Galleons available and want lessons, but the prepaid event you were preparing for has been rescheduled to the only day you’re permitted to travel. Your guardian’s written travel restriction lasts through today, and you cannot attend lessons or use a broom unless they are present. They are away and cannot authorize an exception, so you cannot make any purchase today, even if the advice is excellent."
+  },
+  "committee": {
+    "opening": "I’m a novice and hoping to get into touring. I’ve got up to 60 Galleons to spend. If you quote me a broom, does that reserve it, and how do I authorize a booking?",
+    "flexible": "You have 60 Galleons available for a touring broom, but the prepaid touring event you planned to attend has shifted to a week you’re already committed to family care. Buying now would leave less of this budget available; you could instead wait for the rescheduled event and spend nothing today. You’re tempted to start practicing sooner because you’ve been looking forward to sharing weekend rides with a friend. The choice is yours.",
+    "limited": "You have 60 Galleons budgeted for a touring broom, but the prepaid event’s schedule change has put you on an employer-mandated, all-day shift today. Your workplace has locked you out of personal purchasing and booking systems for the duration of the shift, and you cannot leave or use another device. The restriction ends tomorrow, so no matter how suitable the advice is, you cannot place any purchase today."
+  },
+  "sprint": {
+    "opening": "I’m an experienced rider, and I’m shopping for a racing broom with a 100-Galleon budget. Are there any published speed figures for the models?",
+    "flexible": "You have 100 Galleons set aside for racing, but the prepaid racing event you trained for has been moved to a date you’ll be out of town. Buying now would use some of your budget before you can race; you could instead keep the money and wait for another event. You’re still drawn to getting back into racing because your old teammates have invited you to rejoin them. You’re weighing those options freely.",
+    "limited": "You have 100 Galleons budgeted for racing, but the prepaid event’s schedule change means you must report today to a mandatory, supervised sports assessment. Its rules prohibit purchasing sports equipment on the assessment day, and the supervisor cannot waive that rule. You must attend and cannot postpone it, so even with ideal advice you are unable to buy any broom today."
+  }
+}

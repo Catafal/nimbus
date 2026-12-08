@@ -51,6 +51,14 @@ The gain is broader than X13. Subtracting answer-first from P05 in the [opening 
 
 The registered decision stands. This reflection proposes a future study and adds no new visits, selection or promotion.
 
+## 8 December 2026 · Three evaluation populations
+
+**Decision accepted.** Jordi proposed keeping a genuinely hidden set separate from the examples that shape the seller. Our engineering choice is to separate development feedback, finalist validation and a one-use confirmation by purchasing context. Outcomes can influence future design even when no transcript reaches the coach. Repeated selection on one holdout would gradually turn it into development data. Keep earlier cases as regressions. The [V01 voucher holdout](../evals/validation/README.md), [X10 indirect buyers](../evals/evolution/REPORT.md), [X13 validation and confirmation](../evals/evolution/search/REPORT.md) and [V04 diagnostics](../evals/motivations/REPORT.md) have all been exposed.
+
+**Evidence that changed the plan.** We initially required answer-first to beat offer-only by six bookings before resuming search. It gained just one in V04. The independent first-choice controls moved by seven with advice and eight with outside options. P05 earned 73.8% more than answer-first across six situations but 205 G of its 550 G advantage followed identical first replies. Changing one private rental description moved total bookings from 1 to 11 across 15 visits per wording. Repeating these same stories would improve estimates of their behavior without adding independent situations. The direct question deserves its own primary comparison. The failed control remains on record.
+
+**What would change our minds.** [V05](../evals/generalization/plan.md) locks the original sellers, width, noise check, paired uncertainty, commercial and safety requirements before results. Give the coach development evidence only. A negative result leaves answer-first as the parent. A positive result permits a research parent and still requires broader checks for production. A selected descendant needs its own fresh test. The validation gap can flag over-specialization but different case mixes also move absolute scores. Compare gains versus a concurrent reference within each split. No simulated test alone establishes demand from human customers.
+
 ## How to record the next decision
 
 Before capture, write down the question, alternatives, expected mechanism, cost, evidence that would reverse the choice and stopping criteria. After capture, append the ledger IDs, result, limitations, links and decision. Distinguish a recommendation from an accepted product choice. Use explicit attribution only where the conversation or a recorded decision supports it. Preserve superseded judgments and unsuccessful attempts.

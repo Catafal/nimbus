@@ -1,0 +1,17 @@
+{
+  "river": {
+    "opening": "I’m new to flying and planning weekend tours. I’ve set aside 65 Galleons—what’s the price gap between the Willow and Alder, and what is each one meant for?",
+    "flexible": "You have 65 Galleons available. Buying a broom would leave less room in your travel fund, while continuing to rent a broom costs you 8 Galleons per outing. You’re weighing that recurring cost against keeping more savings available, and switching from familiar rented gear to your own matters because you’re hoping to tour more often.",
+    "limited": "You have 65 Galleons available, but your family’s written rule requires a parent to approve any equipment purchase, and that parent is unreachable until tomorrow. The rule applies even if you find a suitable broom and are ready to order, so you cannot buy anything today. You’re also considering a change from familiar gear, but cannot make that decision without the required approval."
+  },
+  "relay": {
+    "opening": "I’ve been racing for years, and I’m looking for a race broom. I can spend up to 100 Galleons. How far apart are the Willow and Ash in price, what’s each designed for, and who’s allowed to ride them?",
+    "flexible": "You have 100 Galleons available, but spending a large part of your saved travel fund on a broom would leave less savings. Your alternative is to keep borrowing a race broom, which takes extra time to arrange before each event and costs you no purchase money. You’re considering switching from borrowed gear because you want reliable access for your training, but you value keeping some savings too.",
+    "limited": "You have 100 Galleons set aside, but your racing club’s equipment rule requires its safety officer to approve every new broom before a purchase. The officer is away until tomorrow, and the rule allows no exception, so you cannot place any order today regardless of what you learn. Switching from familiar gear would also require that approval."
+  },
+  "coast": {
+    "opening": "I’m an experienced rider, mostly touring these days. My ceiling is 70 Galleons. What’s the price difference between the Alder and Ash, what does each suit, and are both open to experienced riders?",
+    "flexible": "You have 70 Galleons available, though buying a broom means postponing a planned weekend trip. Your alternative is to continue borrowing a touring broom, which costs you an extra hour of travel each outing to collect and return it, but no purchase money. You’d like to switch from borrowed gear to your own for spontaneous rides, while the trip matters to you as well.",
+    "limited": "You have 70 Galleons available, but your workplace’s recreation fund has a binding rule: purchases from it need written authorization, and the authorizing manager will not be available until tomorrow. You cannot use those funds or make a purchase today, even if a suitable option is identified. You’re considering a change from familiar gear, but the authorization rule prevents that today."
+  }
+}

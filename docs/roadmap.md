@@ -60,3 +60,12 @@ The [offline retrospective](../evals/analyst/REPORT.md) separates that safety qu
 ## 8 December 2026 · Proposed confirmation before further selection
 
 [Why pause with a 74% gain?](decisions.md#8-december-2026--why-pause-with-a-74-gain) Separate P05's commercial value from the buyer calibration question. Compare the locked sellers on fresh situations with shared buyer actions until the conversation diverges. Keep V04's decision unchanged.
+
+## 8 December 2026 · Accepted split for generalization
+
+[Decision and evidence](decisions.md#8-december-2026--three-evaluation-populations) · [V05 registration](../evals/generalization/plan.md)
+
+1. Keep all prior suites as regressions. Use 60 development buyers for learning, 30 validation buyers only for a locked finalist and 60 one-use test buyers for the already frozen P05 comparison. Split by purchasing context before writing dialogue.
+2. Compare answer-first with itself, then compare P05 directly with answer-first. Reuse buyer responses while the full visible history matches. Measure earned G per visit and report variation by independent purchasing family.
+3. Retire that confirmation cohort. Run a bounded development generation using only public development feedback. Select on development evidence and send at most one nominee to validation. Never coach on validation outcomes.
+4. Commission a fresh, independent test for a new winner and require broad regressions before deployment. Keep a human check on customer realism separate from simulated generalization.

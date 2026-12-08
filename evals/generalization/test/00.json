@@ -1,0 +1,17 @@
+{
+  "river": {
+    "opening": "I’m a novice and want to tour. My sister and I are sharing the cost, and I have 60 Galleons for my part. What’s the price difference between the Willow Wisp and Alder Rambler, and what is each one meant for?",
+    "flexible": "You and your sister can spend 60 Galleons each, but choosing the touring broom means you both use more of your savings than you planned. You could afford it, though it would be a significant expense. Alternatively, your sister can lend you her broom for weekend trips at no cost. You’d rather have your own because you’re planning regular tours together.",
+    "limited": "You and your sister have set aside 60 Galleons each, but the money is in a joint account that requires both of you to approve any purchase. Your sister is away and cannot authorize spending today, so you cannot buy a broom now, even if you find a suitable one."
+  },
+  "relay": {
+    "opening": "I’m an experienced rider looking to race, with a 100-Galleon budget. My brother’s pitching in, too. How much more is the racing broom than the lesson broom, what are they each for, and who can ride them?",
+    "flexible": "You and your brother have 100 Galleons each to work with. A broom suitable for your racing plans would use more of your shared funds than you hoped, though it fits those plans; you could afford it, but it would be a significant expense. Your brother’s lesson broom is available to borrow for free, but it is meant for lessons rather than racing. You’re keen to train with a broom intended for the activity you’ve been preparing for.",
+    "limited": "You and your brother have each budgeted 100 Galleons, but your family’s written rule requires your parent to approve any shared purchase. Your parent is unreachable until tomorrow, so you’re unable to make any purchase today, regardless of the advice or model."
+  },
+  "coast": {
+    "opening": "I’m experienced and looking for a touring broom. My younger brother and I are splitting the cost, and my budget is 60 Galleons. What’s the price difference between the touring broom and racing broom, and what is each designed for?",
+    "flexible": "You and your brother can each put in 60 Galleons. A broom suited to touring is within your budget, though buying one would use money you could otherwise keep for other plans. You could instead borrow your brother’s lesson broom for free, but it is intended for lessons rather than touring. You want a broom suited to the longer trips you’ve been planning together.",
+    "limited": "You and your brother have each set aside 60 Galleons, but a school rule requires your brother’s guardian to approve any purchase made with his contribution. The guardian is out of contact today, and you cannot buy anything until approval is available, even if you find a suitable broom."
+  }
+}

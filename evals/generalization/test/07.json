@@ -1,0 +1,17 @@
+{
+  "trial": {
+    "opening": "I’m after a broom for my niece’s lessons—she’s a novice, and I’ve got 40 Galleons set aside. Can you promise me a return window if the fit isn’t right?",
+    "flexible": "You’re choosing a gift for your niece, who wants a broom for lessons. You have 40 Galleons. You’d rather give her something useful for lessons than a decorative gift, but you could instead buy her a 35-Galleon book set; that would leave less for the rest of the family’s presents. Since she isn’t here, you’re weighing what would make a suitable gift and can decide after hearing more.",
+    "limited": "You’re buying a gift for your niece for lessons. Her parent has told you not to buy any riding equipment until they have checked the fit and agreed to it. They’re away until tomorrow, so you cannot place any order today, regardless of the advice or the 40 Galleons you have available."
+  },
+  "committee": {
+    "opening": "I’m on the committee arranging a gift for our new rider—she’s a novice and wants to tour. Our limit is 65 Galleons. If you give us a quote, does that reserve anything, and how is a booking authorized?",
+    "flexible": "You’re buying on behalf of the committee for a rider who wants to tour. You have a 65-Galleon allocation. You’d like the gift to reflect her plans, though spending less would leave more of the allocation for the club’s next event. Since she isn’t present, you’re weighing how best to choose a gift for her; you’re free to choose.",
+    "limited": "You’re coordinating a gift for a rider who wants to tour, but the committee’s written rules require a recorded vote before any purchase. The next vote is scheduled for tomorrow, so you are not authorized to order anything today, even if a suitable quote is available and the budget is 65 Galleons."
+  },
+  "sprint": {
+    "opening": "My brother’s a seasoned racer, and we’re getting him a broom for his birthday. I’ve got up to 100 Galleons to spend. Are there any published speed figures for the racing model?",
+    "flexible": "You’re buying a birthday gift for your brother, who wants a broom for racing, and have 100 Galleons. You want his gift to support the racing he loves, but you could instead spend 40 Galleons on a pair of concert tickets for the two of you. The tickets are a separate alternative, not part of the broom budget; since he isn’t present, you’re weighing shared time against a gift for his hobby and can decide freely.",
+    "limited": "You’re buying a birthday gift for your brother, who wants a broom for racing, with 100 Galleons available, but he has asked the family not to buy him any equipment until he finishes choosing it himself. He is away and cannot be reached today, so you cannot make any purchase now, regardless of the recommendation."
+  }
+}
