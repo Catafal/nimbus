@@ -2,6 +2,7 @@
 
 | What you’re looking for | Where it lives |
 | --- | --- |
+| Inspect five matched development sweeps and the nomination decision | [V06 report](../evals/repeat/REPORT.md) · [Buyer histories](../evals/repeat/development/buyers.jsonl) |
 | Audit seller claims and understand the development tie | [Claim replay](../evals/claims/REPORT.md) · [Evidence](../evals/claims/audit.json) |
 | Check buyer authority and trace revised sales credit | [Buyer veto replay](../evals/veto/REPORT.md) · [Evidence](../evals/veto/audit.json) |
 | Find the product question and engineering rationale behind each experiment | [Decision history](decisions.md) |

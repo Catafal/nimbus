@@ -23,6 +23,7 @@ The first entries reconstruct the design rationale from Jordi's requests and the
 | V04-R | Does the simulated buyer understand the economic choice? | During V04 we found a cost ambiguity. Test one private wording change without replacing the original run. | [Rental check](../evals/motivations/REPORT.md#v04-r--a-buyer-description-changed-the-economics). Explicit double counts fell from seven to zero in 15 visits per wording. Adopt the clarification for future studies only. |
 | V05-aa, V05-confirmation | Does the 74% gain survive genuinely unseen situations? | Separate families and share buyer moves to reduce noise. Lock the candidate before testing, then retire the cohort. | [P05 gained 16%](../evals/generalization/REPORT.md), but the interval crossed zero and safety flags increased. Keep answer-first. |
 | V05-parent, V05-generation | Can evolution continue without coaching on test cases? | Limit feedback to development shoppers and validate only a safe improving nominee. | [Two children improved qualification](../evals/generalization/REPORT.md#v05--one-bounded-development-generation). All arms had safety flags. No validation visits were consumed. |
+| V06-development | Does the tie persist across five sweeps? | Compare all three sellers on matched shopper histories and predeclare the tie rule. | [G02 led by 265 G over G01](../evals/repeat/REPORT.md). Product flags and one invalid extraction blocked validation. |
 
 ## 8 December 2026 · Why pause with a 74% gain?
 
@@ -80,3 +81,9 @@ Jordi chose to examine the remaining seller flags before changing the agent. The
 [Decision criteria](../evals/claims/plan.md) · [Calibration and paired replay](../evals/claims/REPORT.md) · [Evidence](../evals/claims/audit.json) · [PR #25](https://github.com/Catafal/nimbus/pull/25)
 
 Both children earned 855 G versus 610 for answer-first over 60 development visits each. All three booked 15 orders. The two children matched on every buyer's outcome. Reversing their order reversed the selection, so the apparent winner depended on input order. Keep answer-first and leave validation unused until a fresh, locked development comparison resolves the tie under a rule chosen in advance. The earlier published results and nomination stand. This is a retrospective measurement change with no new visits.
+
+## 8 December 2026 · Repeat before validation
+
+Jordi approved five fresh sweeps because the claim replay tied both children on all 60 outcomes and the old selector broke ties by input order. We registered a shorter-instruction tie-break after safety, earned value, informed exits and unearned orders. A tie with the incumbent keeps the incumbent. [Plan](../evals/repeat/plan.md) · [Run and receipts](../evals/repeat/REPORT.md) · [PR #26](https://github.com/Catafal/nimbus/pull/26)
+
+G02 earned 5,080 G, G01 earned 4,815 and answer-first earned 2,595 over 300 visits each. Both children beat the reference in all five sweeps. One buyer's private instructions allow a lesson broom while the grader accepts only a tourer. That conflict accounts for four flagged orders. The reference also emitted one contradictory field update. Keep the no-nomination result because both the clean-reference and clean-candidate conditions failed. Preserve the 30 validation buyers. Before another comparison, distinguish changing a goal from asking about an alternative and check contradictory updates separately.

@@ -2,6 +2,8 @@
 
 ## 2026-12-08
 
+- **Check the buyer’s allowed goals.** The V06 buyer could start with lessons, yet the scorer accepted only a touring broom. Distinguish an explicit decision to switch from a question about another product. [Four flagged bookings](../evals/repeat/REPORT.md#why-validation-stayed-closed)
+
 - **Check input order before declaring a winner.** G01 and G02 agreed on all 60 outcomes. Reversing their order reversed the selection. Declare a tie rule before the next comparison. [Claim audit](../evals/claims/REPORT.md)
 
 - **Separate buyer authority from seller claims.** Correcting a shared veto restored 55 G per development arm. A second correction restored no credit because an independent claim flag remained. [Replay](../evals/veto/REPORT.md)
