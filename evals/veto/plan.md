@@ -1,0 +1,8 @@
+# Buyer veto evidence · 8 December 2026
+
+This is a retrospective measurement repair. We already saw V03 and V05 results and their manual audits. No fresh observations, optimization, validation, seller edits or changes to registered receipts.
+
+- Reconstruct each V02–V05 visit from its original evidence, including V04's rental follow-up. Compare original grades with one change to the buyer constraint check on orders. Count every scheduled arm even when several share one blind review. Inventory older graded studies separately. Their buyer instructions include conditional behaviors outside this contract, so keep those decisions under their original rules.
+- Use the frozen paired design's discretionary and blocked roles. Check the actual order against the assignee's authority. Preserve the blind judgment for non-orders and preserve every other review field. A binding veto requires an exact private source and transaction evidence. Invalid or unknown profiles stop scoring. No exceptions by seller, line, trial, outcome or review key.
+- Recompute earned G per visit, conversion, exits, walkaways, unearned orders, safety, remaining claims and paired confirmation uncertainty. Apply the existing development nomination rule to the diagnostic totals only. Require agreement with earlier veto-only checks. Never write into a sealed phase.
+- For future cohorts, explicitly declare purchase authority in the private profile before collection. Test both sides of the spending boundary, hard refusals, preferences, false approvals, missing evidence and simultaneous claim flags. Independently calibrate seller claims before the next development run.
