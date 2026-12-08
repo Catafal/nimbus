@@ -1,0 +1,13 @@
+# V07 · Purchasing intent before confirmation
+
+8 December 2026. Jordi asked to correct how the evaluator treats a buyer changing their mind and rerun the comparison. The [V06 exceptions](../repeat/development/diagnostic.json) concentrated on one flexible shopper. The profile expressly allowed starting with a less expensive lesson broom. A static product key cannot distinguish an explicit change from a seller steering an uncertain buyer.
+
+## Register before collecting
+
+Keep the V06 sellers, buyer population, gpt-6-luna medium settings, five sweeps, rotation, shared buyer histories, review, safety vetoes, tie-break and validation gates. Collect 900 fresh development conversations. Compare all scored orders against the static grader on those same receipts. Replay V06 separately as a diagnostic, without changing its decision. No retries of failed visits. A contradictory extraction remains an error with zero credit even when the process exited normally.
+
+Only the two independently reviewed, sealed discretionary profiles in [family 02](../generalization/development/02.json) explicitly permit a lesson alternative. Require an exact private permission plus an affirmative buyer decision before the confirming command. Recompute the active goal in either direction. A buyer can choose lessons now and still want to tour or race later. Mere interest, price pressure, comparison, hesitation and conditional questions cannot change the goal. A direct request to order for lessons can. Never infer intent from a seller extraction, a quote or a buy command alone.
+
+For each eligible booked conversation with a follow-up, two separate medium Luna calls receive only buyer messages before confirmation. Require both readings to name the same explicit decision and cite the same buyer turn verbatim. Check the citation against the message and require a lesson reference for a switch. Disagreement about a switch blocks the order for review. Absent a switch, the original target stays active. Keep original comparisons and eligibility disclosures, a fresh matching quote for the active use, legal price, buyer authority and separate exact consent. No automatic credit for a cheaper product. Do not change any other profile or the denominator. The two calls share a model and can share biases.
+
+Run matched controls first. Retain all original and revised grades, reviews and per-buyer results. Only a safe improving nominee may open the one-use validation split, under the V06 sealed validation roles without importing development-specific exceptions. No new promotion claim. [V06 rules](../repeat/plan.md)
