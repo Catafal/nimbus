@@ -2,6 +2,8 @@
 
 ## 2026-12-08
 
+- **Separate buyer authority from seller claims.** Correcting a shared veto restored 55 G per development arm. A second correction restored no credit because an independent claim flag remained. [Replay](../evals/veto/REPORT.md)
+
 - **Compare across purchasing situations.** P05 had one extra booking across 300 visits per seller. Of the 760 G earned advantage, 550 G came from less disallowed order value. Four of ten families improved, four declined and two tied. [V05](../evals/generalization/REPORT.md)
 - **Require evidence for a veto.** One shared judgment disqualified all three development sellers for a purchase the buyer was free to make. Keep the judgment for audit and check its stated restriction before using a new grader. [Line 38](../evals/generalization/generation/visits.jsonl#L38)
 

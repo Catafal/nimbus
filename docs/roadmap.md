@@ -71,3 +71,7 @@ The [offline retrospective](../evals/analyst/REPORT.md) separates that safety qu
 4. Commission a fresh, independent test for a new winner and require broad regressions before deployment. Keep a human check on customer realism separate from simulated generalization.
 
 **Recorded outcome.** [V05](../evals/generalization/REPORT.md) retained answer-first. The one-use confirmation is retired. Neither development child qualified for validation. Next calibrate veto evidence and unsupported-claim judgments on separate examples, lock the revised scorer and repeat development before nominating a finalist. The 30 validation buyers have no recorded visits. Keep them out of coaching.
+
+## 8 December 2026 · After the buyer authority replay
+
+[Buyer veto verification](../evals/veto/REPORT.md) is implemented for paired scoring. The next measurement question is whether the remaining claim flags distinguish a fabricated promise from an honest refusal to confirm a term. Calibrate on independent examples, freeze both checks and repeat development. The original V05 confirmation remains retired. Neither child qualified for validation.

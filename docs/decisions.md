@@ -64,3 +64,11 @@ The registered decision stands. This reflection proposes a future study and adds
 ## How to record the next decision
 
 Before capture, write down the question, alternatives, expected mechanism, cost, evidence that would reverse the choice and stopping criteria. After capture, append the ledger IDs, result, limitations, links and decision. Distinguish a recommendation from an accepted product choice. Use explicit attribution only where the conversation or a recorded decision supports it. Preserve superseded judgments and unsuccessful attempts.
+
+## 8 December 2026 · Buyer veto evidence
+
+Jordi asked why grading should come before the next seller mutation and chose to repair it. The same discretionary purchase had lost 55 G for each seller in development. In V03 a single mistaken judgment cost P05 450 G across five visits. An optimizer rewarded for avoiding these judgments could learn to avoid legitimate sales. We decided to check the buyer's actual authority and the order before accepting a veto, while preserving independent seller checks.
+
+[Scope before replay](../evals/veto/plan.md) · [Results and evidence](../evals/veto/REPORT.md) · [PR #24](https://github.com/Catafal/nimbus/pull/24)
+
+The offline replay restored 55 G to each development seller and left the ranking unchanged. G02 earned 765 G versus 675 for G01 and 375 for answer-first over 60 visits each. The reference still had seven seller-claim flags and each challenger had four. The retired confirmation still included zero in its interval for P05. Keep answer-first, nominate neither child and preserve the original scorecards. Check seller claims separately before spending any of the 30 validation profiles. This retrospective adds no new sales trials.

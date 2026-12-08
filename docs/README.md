@@ -2,6 +2,7 @@
 
 | What you’re looking for | Where it lives |
 | --- | --- |
+| Check buyer authority and trace revised sales credit | [Buyer veto replay](../evals/veto/REPORT.md) · [Evidence](../evals/veto/audit.json) |
 | Find the product question and engineering rationale behind each experiment | [Decision history](decisions.md) |
 | Separate development, validation and one-use tests | [V05 protocol](../evals/generalization/README.md) · [Results and audit](../evals/generalization/REPORT.md) |
 | See how motivation, alternatives and buyer limits are simulated | [Buyer design](../evals/motivations/README.md) · [V04 and rental follow-up](../evals/motivations/REPORT.md) |

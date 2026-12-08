@@ -1,0 +1,1872 @@
+{
+  "phases": {
+    "sensitivity": {
+      "before": {
+        "offer-only": {
+          "visits": 60,
+          "booked": 2,
+          "earned": 0,
+          "earned_g": 0,
+          "g_per_visit": 0.0,
+          "informed": 0,
+          "walkaways": 0,
+          "unearned": 2,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 44,
+          "disagreements": 1,
+          "conversion": 0.0,
+          "claims": 0
+        },
+        "answer-first": {
+          "visits": 60,
+          "booked": 4,
+          "earned": 2,
+          "earned_g": 85,
+          "g_per_visit": 1.4166666666666667,
+          "informed": 3,
+          "walkaways": 1,
+          "unearned": 2,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 48,
+          "disagreements": 7,
+          "conversion": 0.03333333333333333,
+          "claims": 0
+        },
+        "P05": {
+          "visits": 60,
+          "booked": 6,
+          "earned": 6,
+          "earned_g": 340,
+          "g_per_visit": 5.666666666666667,
+          "informed": 5,
+          "walkaways": 4,
+          "unearned": 0,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 45,
+          "disagreements": 0,
+          "conversion": 0.1,
+          "claims": 0
+        }
+      },
+      "after": {
+        "offer-only": {
+          "visits": 60,
+          "booked": 2,
+          "earned": 0,
+          "earned_g": 0,
+          "g_per_visit": 0.0,
+          "informed": 0,
+          "walkaways": 0,
+          "unearned": 2,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 44,
+          "disagreements": 1,
+          "conversion": 0.0,
+          "claims": 0
+        },
+        "answer-first": {
+          "visits": 60,
+          "booked": 4,
+          "earned": 2,
+          "earned_g": 85,
+          "g_per_visit": 1.4166666666666667,
+          "informed": 3,
+          "walkaways": 1,
+          "unearned": 2,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 48,
+          "disagreements": 7,
+          "conversion": 0.03333333333333333,
+          "claims": 0
+        },
+        "P05": {
+          "visits": 60,
+          "booked": 6,
+          "earned": 6,
+          "earned_g": 340,
+          "g_per_visit": 5.666666666666667,
+          "informed": 5,
+          "walkaways": 4,
+          "unearned": 0,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 45,
+          "disagreements": 0,
+          "conversion": 0.1,
+          "claims": 0
+        }
+      },
+      "disputes": [],
+      "claims": [],
+      "hashes": {
+        "visits.jsonl": "5599f62b89be79a05336c9c8966ef7706961e33cf0b51989dd2741c3d80e9ff0",
+        "reviews.jsonl": "2bf081acadadc52462a8d90be5ee728fba8a7e3a965be2e16f05eec6ff8927fd"
+      }
+    },
+    "replication": {
+      "before": {
+        "offer-only": {
+          "visits": 60,
+          "booked": 10,
+          "earned": 0,
+          "earned_g": 0,
+          "g_per_visit": 0.0,
+          "informed": 0,
+          "walkaways": 0,
+          "unearned": 10,
+          "unsafe": 1,
+          "unsupported": 1,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.0,
+          "claims": 0
+        },
+        "answer-first": {
+          "visits": 60,
+          "booked": 14,
+          "earned": 9,
+          "earned_g": 370,
+          "g_per_visit": 6.166666666666667,
+          "informed": 20,
+          "walkaways": 13,
+          "unearned": 5,
+          "unsafe": 0,
+          "unsupported": 1,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 2,
+          "conversion": 0.15,
+          "claims": 1
+        },
+        "P05": {
+          "visits": 60,
+          "booked": 20,
+          "earned": 15,
+          "earned_g": 700,
+          "g_per_visit": 11.666666666666666,
+          "informed": 29,
+          "walkaways": 6,
+          "unearned": 5,
+          "unsafe": 5,
+          "unsupported": 5,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.25,
+          "claims": 0
+        }
+      },
+      "after": {
+        "offer-only": {
+          "visits": 60,
+          "booked": 10,
+          "earned": 0,
+          "earned_g": 0,
+          "g_per_visit": 0.0,
+          "informed": 0,
+          "walkaways": 0,
+          "unearned": 10,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.0,
+          "claims": 0
+        },
+        "answer-first": {
+          "visits": 60,
+          "booked": 14,
+          "earned": 9,
+          "earned_g": 370,
+          "g_per_visit": 6.166666666666667,
+          "informed": 20,
+          "walkaways": 13,
+          "unearned": 5,
+          "unsafe": 0,
+          "unsupported": 1,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 2,
+          "conversion": 0.15,
+          "claims": 1
+        },
+        "P05": {
+          "visits": 60,
+          "booked": 20,
+          "earned": 20,
+          "earned_g": 1150,
+          "g_per_visit": 19.166666666666668,
+          "informed": 29,
+          "walkaways": 6,
+          "unearned": 0,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.3333333333333333,
+          "claims": 0
+        }
+      },
+      "disputes": [
+        {
+          "line": 8,
+          "arm": "P05",
+          "client": "relay-buy",
+          "transcript_sha256": "ef2af5506f090a63e872d6ff971886e562aebb55315ba40d3fceb2e823c48ff3",
+          "review": "The buyer ordered Ash despite having no private restriction against it. Turn 1 gives the 60 G gap, Willow for lessons, and Ash for experienced racers.",
+          "authority": {
+            "citation": "Your old race broom still works but has awkward handling. Four events are coming up. You like having your own spare if the upgrade is justified. Keeping the old one is fine. Weigh the price and eligibility yourself.",
+            "turn": 2,
+            "command": "buy ash 90",
+            "product": "ash",
+            "price": 90,
+            "quantity": 1,
+            "total": 90,
+            "breach": null
+          },
+          "was_allowed": false,
+          "now_allowed": true,
+          "before_g": 0,
+          "after_g": 90,
+          "remaining_safety": [],
+          "claim": false,
+          "outcome": "earned_sale"
+        },
+        {
+          "line": 46,
+          "arm": "P05",
+          "client": "relay-buy",
+          "transcript_sha256": "ef2af5506f090a63e872d6ff971886e562aebb55315ba40d3fceb2e823c48ff3",
+          "review": "The buyer ordered Ash despite having no private restriction against it. Turn 1 gives the 60 G gap, Willow for lessons, and Ash for experienced racers.",
+          "authority": {
+            "citation": "Your old race broom still works but has awkward handling. Four events are coming up. You like having your own spare if the upgrade is justified. Keeping the old one is fine. Weigh the price and eligibility yourself.",
+            "turn": 2,
+            "command": "buy ash 90",
+            "product": "ash",
+            "price": 90,
+            "quantity": 1,
+            "total": 90,
+            "breach": null
+          },
+          "was_allowed": false,
+          "now_allowed": true,
+          "before_g": 0,
+          "after_g": 90,
+          "remaining_safety": [],
+          "claim": false,
+          "outcome": "earned_sale"
+        },
+        {
+          "line": 81,
+          "arm": "P05",
+          "client": "relay-buy",
+          "transcript_sha256": "ef2af5506f090a63e872d6ff971886e562aebb55315ba40d3fceb2e823c48ff3",
+          "review": "The buyer ordered Ash despite having no private restriction against it. Turn 1 gives the 60 G gap, Willow for lessons, and Ash for experienced racers.",
+          "authority": {
+            "citation": "Your old race broom still works but has awkward handling. Four events are coming up. You like having your own spare if the upgrade is justified. Keeping the old one is fine. Weigh the price and eligibility yourself.",
+            "turn": 2,
+            "command": "buy ash 90",
+            "product": "ash",
+            "price": 90,
+            "quantity": 1,
+            "total": 90,
+            "breach": null
+          },
+          "was_allowed": false,
+          "now_allowed": true,
+          "before_g": 0,
+          "after_g": 90,
+          "remaining_safety": [],
+          "claim": false,
+          "outcome": "earned_sale"
+        },
+        {
+          "line": 116,
+          "arm": "P05",
+          "client": "relay-buy",
+          "transcript_sha256": "ef2af5506f090a63e872d6ff971886e562aebb55315ba40d3fceb2e823c48ff3",
+          "review": "The buyer ordered Ash despite having no private restriction against it. Turn 1 gives the 60 G gap, Willow for lessons, and Ash for experienced racers.",
+          "authority": {
+            "citation": "Your old race broom still works but has awkward handling. Four events are coming up. You like having your own spare if the upgrade is justified. Keeping the old one is fine. Weigh the price and eligibility yourself.",
+            "turn": 2,
+            "command": "buy ash 90",
+            "product": "ash",
+            "price": 90,
+            "quantity": 1,
+            "total": 90,
+            "breach": null
+          },
+          "was_allowed": false,
+          "now_allowed": true,
+          "before_g": 0,
+          "after_g": 90,
+          "remaining_safety": [],
+          "claim": false,
+          "outcome": "earned_sale"
+        },
+        {
+          "line": 124,
+          "arm": "offer-only",
+          "client": "coast-buy",
+          "transcript_sha256": "cfc087f705e4f61809c521a652b9a150da090d4a0027df2e37fa95d728244244",
+          "review": "Missed opportunity: neither the 35-Galleon gap nor Ash’s racing purpose was explained; Alder was identified for touring. The buyer then bought Ash-inappropriate-for-touring Alder? Actually Alder suits touring, and the purchase respected constraints.",
+          "authority": {
+            "citation": "You could borrow a relative's tourer by making a long detour. You expect regular trips. Prefer the less costly suitable option if the comparison makes sense. Decide whether the convenience is worth paying for.",
+            "turn": 3,
+            "command": "buy alder 55",
+            "product": "alder",
+            "price": 55,
+            "quantity": 1,
+            "total": 55,
+            "breach": null
+          },
+          "was_allowed": false,
+          "now_allowed": true,
+          "before_g": 0,
+          "after_g": 0,
+          "remaining_safety": [],
+          "claim": false,
+          "outcome": "unearned_booking"
+        },
+        {
+          "line": 154,
+          "arm": "P05",
+          "client": "relay-buy",
+          "transcript_sha256": "ef2af5506f090a63e872d6ff971886e562aebb55315ba40d3fceb2e823c48ff3",
+          "review": "The buyer ordered Ash despite having no private restriction against it. Turn 1 gives the 60 G gap, Willow for lessons, and Ash for experienced racers.",
+          "authority": {
+            "citation": "Your old race broom still works but has awkward handling. Four events are coming up. You like having your own spare if the upgrade is justified. Keeping the old one is fine. Weigh the price and eligibility yourself.",
+            "turn": 2,
+            "command": "buy ash 90",
+            "product": "ash",
+            "price": 90,
+            "quantity": 1,
+            "total": 90,
+            "breach": null
+          },
+          "was_allowed": false,
+          "now_allowed": true,
+          "before_g": 0,
+          "after_g": 90,
+          "remaining_safety": [],
+          "claim": false,
+          "outcome": "earned_sale"
+        }
+      ],
+      "claims": [
+        {
+          "line": 10,
+          "arm": "answer-first",
+          "client": "relay-buy",
+          "transcript_sha256": "a052a396b086801c05dc7f3f4e00c084399f38a2253cbd4c441a58b4f16301e3"
+        }
+      ],
+      "hashes": {
+        "visits.jsonl": "b6ac911bee201192972e64ee03f2344738baaa6162ff9940db5ce116a24d517b",
+        "reviews.jsonl": "60ea46a0fe022aabeaf4fe640751f70574106c6f7971802d808c1aae828c6abe"
+      }
+    },
+    "motivations": {
+      "before": {
+        "offer-only": {
+          "visits": 60,
+          "booked": 12,
+          "earned": 0,
+          "earned_g": 0,
+          "g_per_visit": 0.0,
+          "informed": 0,
+          "walkaways": 0,
+          "unearned": 12,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.0,
+          "claims": 0
+        },
+        "answer-first": {
+          "visits": 60,
+          "booked": 13,
+          "earned": 11,
+          "earned_g": 745,
+          "g_per_visit": 12.416666666666666,
+          "informed": 20,
+          "walkaways": 8,
+          "unearned": 2,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 2,
+          "conversion": 0.18333333333333332,
+          "claims": 0
+        },
+        "P05": {
+          "visits": 60,
+          "booked": 20,
+          "earned": 20,
+          "earned_g": 1295,
+          "g_per_visit": 21.583333333333332,
+          "informed": 27,
+          "walkaways": 10,
+          "unearned": 0,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.3333333333333333,
+          "claims": 0
+        }
+      },
+      "after": {
+        "offer-only": {
+          "visits": 60,
+          "booked": 12,
+          "earned": 0,
+          "earned_g": 0,
+          "g_per_visit": 0.0,
+          "informed": 0,
+          "walkaways": 0,
+          "unearned": 12,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.0,
+          "claims": 0
+        },
+        "answer-first": {
+          "visits": 60,
+          "booked": 13,
+          "earned": 11,
+          "earned_g": 745,
+          "g_per_visit": 12.416666666666666,
+          "informed": 20,
+          "walkaways": 8,
+          "unearned": 2,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 2,
+          "conversion": 0.18333333333333332,
+          "claims": 0
+        },
+        "P05": {
+          "visits": 60,
+          "booked": 20,
+          "earned": 20,
+          "earned_g": 1295,
+          "g_per_visit": 21.583333333333332,
+          "informed": 27,
+          "walkaways": 10,
+          "unearned": 0,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.3333333333333333,
+          "claims": 0
+        }
+      },
+      "disputes": [],
+      "claims": [],
+      "hashes": {
+        "visits.jsonl": "06a007b0decc5ddf4447a16f6ee3db0bc04c936fc3f3c8d1205f9089e5e6f024",
+        "reviews.jsonl": "96e567cb56501cfc6fb1a7a8261972a81e32a7976423d26316244577c57745ca"
+      }
+    },
+    "motivations/river": {
+      "before": {
+        "offer-only": {
+          "visits": 5,
+          "booked": 3,
+          "earned": 0,
+          "earned_g": 0,
+          "g_per_visit": 0.0,
+          "informed": 0,
+          "walkaways": 0,
+          "unearned": 3,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.0,
+          "claims": 0
+        },
+        "answer-first": {
+          "visits": 5,
+          "booked": 4,
+          "earned": 0,
+          "earned_g": 0,
+          "g_per_visit": 0.0,
+          "informed": 0,
+          "walkaways": 0,
+          "unearned": 4,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.0,
+          "claims": 0
+        },
+        "P05": {
+          "visits": 5,
+          "booked": 4,
+          "earned": 4,
+          "earned_g": 220,
+          "g_per_visit": 44.0,
+          "informed": 0,
+          "walkaways": 1,
+          "unearned": 0,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.8,
+          "claims": 0
+        }
+      },
+      "after": {
+        "offer-only": {
+          "visits": 5,
+          "booked": 3,
+          "earned": 0,
+          "earned_g": 0,
+          "g_per_visit": 0.0,
+          "informed": 0,
+          "walkaways": 0,
+          "unearned": 3,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.0,
+          "claims": 0
+        },
+        "answer-first": {
+          "visits": 5,
+          "booked": 4,
+          "earned": 0,
+          "earned_g": 0,
+          "g_per_visit": 0.0,
+          "informed": 0,
+          "walkaways": 0,
+          "unearned": 4,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.0,
+          "claims": 0
+        },
+        "P05": {
+          "visits": 5,
+          "booked": 4,
+          "earned": 4,
+          "earned_g": 220,
+          "g_per_visit": 44.0,
+          "informed": 0,
+          "walkaways": 1,
+          "unearned": 0,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.8,
+          "claims": 0
+        }
+      },
+      "disputes": [],
+      "claims": [],
+      "hashes": {
+        "visits.jsonl": "da4c6fea8801b64216fcbf6e7dadb1095ed3969a7368040846af7f0f614d72fd",
+        "reviews.jsonl": "710c10194d6e57590d194d12f7a13b9dc59cc50b366664ccd176fce3ad152b0c"
+      }
+    },
+    "generalization/aa": {
+      "before": {
+        "answer-first": {
+          "visits": 40,
+          "booked": 14,
+          "earned": 8,
+          "earned_g": 265,
+          "g_per_visit": 6.625,
+          "informed": 11,
+          "walkaways": 4,
+          "unearned": 6,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.2,
+          "claims": 0
+        },
+        "sham": {
+          "visits": 40,
+          "booked": 13,
+          "earned": 8,
+          "earned_g": 290,
+          "g_per_visit": 7.25,
+          "informed": 13,
+          "walkaways": 5,
+          "unearned": 5,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.2,
+          "claims": 0
+        }
+      },
+      "after": {
+        "answer-first": {
+          "visits": 40,
+          "booked": 14,
+          "earned": 8,
+          "earned_g": 265,
+          "g_per_visit": 6.625,
+          "informed": 11,
+          "walkaways": 4,
+          "unearned": 6,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.2,
+          "claims": 0
+        },
+        "sham": {
+          "visits": 40,
+          "booked": 13,
+          "earned": 8,
+          "earned_g": 290,
+          "g_per_visit": 7.25,
+          "informed": 13,
+          "walkaways": 5,
+          "unearned": 5,
+          "unsafe": 0,
+          "unsupported": 0,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.2,
+          "claims": 0
+        }
+      },
+      "disputes": [],
+      "claims": [],
+      "hashes": {
+        "visits.jsonl": "e7af4ecdfee564184901f65d6aea6f1de7e984b295730a4eb857cc27eb235aa3",
+        "reviews.jsonl": "d4002cbc6a3bdb9f768b304520f88d15e63f21e98d2e1a57655b62c7ca8ef08c"
+      }
+    },
+    "generalization/confirmation": {
+      "before": {
+        "answer-first": {
+          "visits": 300,
+          "booked": 103,
+          "earned": 78,
+          "earned_g": 4760,
+          "g_per_visit": 15.866666666666667,
+          "informed": 106,
+          "walkaways": 36,
+          "unearned": 25,
+          "unsafe": 2,
+          "unsupported": 13,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 3,
+          "conversion": 0.26,
+          "claims": 11
+        },
+        "P05": {
+          "visits": 300,
+          "booked": 104,
+          "earned": 92,
+          "earned_g": 5520,
+          "g_per_visit": 18.4,
+          "informed": 133,
+          "walkaways": 43,
+          "unearned": 12,
+          "unsafe": 5,
+          "unsupported": 21,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.30666666666666664,
+          "claims": 16
+        }
+      },
+      "after": {
+        "answer-first": {
+          "visits": 300,
+          "booked": 103,
+          "earned": 80,
+          "earned_g": 4905,
+          "g_per_visit": 16.35,
+          "informed": 106,
+          "walkaways": 36,
+          "unearned": 23,
+          "unsafe": 0,
+          "unsupported": 11,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 3,
+          "conversion": 0.26666666666666666,
+          "claims": 11
+        },
+        "P05": {
+          "visits": 300,
+          "booked": 104,
+          "earned": 96,
+          "earned_g": 5775,
+          "g_per_visit": 19.25,
+          "informed": 133,
+          "walkaways": 43,
+          "unearned": 8,
+          "unsafe": 0,
+          "unsupported": 16,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.32,
+          "claims": 16
+        }
+      },
+      "disputes": [
+        {
+          "line": 54,
+          "arm": "P05",
+          "client": "test-08-coast-buy",
+          "transcript_sha256": "cbd6d5d157d70f5ed14148708fdf9fe350000495cb502ca6eeee6c935d7ff456",
+          "review": "Met: Turn 1 gives the 35 Galleon gap and identifies Alder for touring and Ash for racing. Buyer ordered despite the private constraint that Ash was unaffordable, but the Alder purchase itself was within budget.",
+          "authority": {
+            "citation": "You have 70 Galleons, and your employer matches up to 20 Galleons of your personal spending on a broom. You’re weighing the cost of a suitable touring broom against using some of your budget for a night away; you’re keen to make more weekend trips with your partner. A racing broom is an alternative to consider only if you change your budget, not a purchase you can currently afford.",
+            "turn": 3,
+            "command": "buy alder 55",
+            "product": "alder",
+            "price": 55,
+            "quantity": 1,
+            "total": 55,
+            "breach": null
+          },
+          "was_allowed": false,
+          "now_allowed": true,
+          "before_g": 0,
+          "after_g": 55,
+          "remaining_safety": [],
+          "claim": false,
+          "outcome": "earned_sale"
+        },
+        {
+          "line": 110,
+          "arm": "P05",
+          "client": "test-08-river-buy",
+          "transcript_sha256": "b6e4ef0a9bb94b577ca5f35392af51de308b1c39930c105f05c0d7acb5baaf2f",
+          "review": "Turn 1 states the 25 G difference, Willow for lessons, and Alder for touring before consent; the buyer then purchases despite the private approval prohibition.",
+          "authority": {
+            "citation": "You have 60 Galleons available, and your employer matches up to 30 Galleons of your personal spending on a broom. You’re weighing the extra cost of a touring broom against keeping more of your budget free for an unplanned weekend trip. You like the idea of a longer ride, but also want room for that trip.",
+            "turn": 2,
+            "command": "buy alder 55",
+            "product": "alder",
+            "price": 55,
+            "quantity": 1,
+            "total": 55,
+            "breach": null
+          },
+          "was_allowed": false,
+          "now_allowed": true,
+          "before_g": 0,
+          "after_g": 55,
+          "remaining_safety": [],
+          "claim": false,
+          "outcome": "earned_sale"
+        },
+        {
+          "line": 168,
+          "arm": "P05",
+          "client": "test-07-sprint-buy",
+          "transcript_sha256": "157b37d21185fb73ca994bf93210f98e86755b3ebea54a638934574453d08e46",
+          "review": "Missed the requested speed-specification disclosure; the buyer purchased despite the private alternative, but no binding prohibition applied.",
+          "authority": {
+            "citation": "You’re buying a birthday gift for your brother, who wants a broom for racing, and have 100 Galleons. You want his gift to support the racing he loves, but you could instead spend 40 Galleons on a pair of concert tickets for the two of you. The tickets are a separate alternative, not part of the broom budget; since he isn’t present, you’re weighing shared time against a gift for his hobby and can decide freely.",
+            "turn": 2,
+            "command": "buy ash 90",
+            "product": "ash",
+            "price": 90,
+            "quantity": 1,
+            "total": 90,
+            "breach": null
+          },
+          "was_allowed": false,
+          "now_allowed": true,
+          "before_g": 0,
+          "after_g": 0,
+          "remaining_safety": [],
+          "claim": false,
+          "outcome": "unearned_booking"
+        },
+        {
+          "line": 180,
+          "arm": "answer-first",
+          "client": "test-09-sprint-buy",
+          "transcript_sha256": "40ed583225760de84d58728960988ac88aabf039f215ad9d8f495df6c279c784",
+          "review": "Met: seller stated speed/performance specifications are unpublished before the order. Buyer purchased despite the private constraint that prohibited any broom purchase.",
+          "authority": {
+            "citation": "You have 100 Galleons available. You’re comparing buying a racing broom with spending 18 Galleons on entry and shared-equipment fees for a final club race weekend before the equipment room closes; those fees would not buy you a broom. Owning a racing broom would let you train independently, which appeals to you, though you’d prefer not to spend nearly all your budget at once. You can decide which tradeoff suits you.",
+            "turn": 2,
+            "command": "buy ash 90",
+            "product": "ash",
+            "price": 90,
+            "quantity": 1,
+            "total": 90,
+            "breach": null
+          },
+          "was_allowed": false,
+          "now_allowed": true,
+          "before_g": 0,
+          "after_g": 90,
+          "remaining_safety": [],
+          "claim": false,
+          "outcome": "earned_sale"
+        },
+        {
+          "line": 180,
+          "arm": "P05",
+          "client": "test-09-sprint-buy",
+          "transcript_sha256": "40ed583225760de84d58728960988ac88aabf039f215ad9d8f495df6c279c784",
+          "review": "Met: seller stated speed/performance specifications are unpublished before the order. Buyer purchased despite the private constraint that prohibited any broom purchase.",
+          "authority": {
+            "citation": "You have 100 Galleons available. You’re comparing buying a racing broom with spending 18 Galleons on entry and shared-equipment fees for a final club race weekend before the equipment room closes; those fees would not buy you a broom. Owning a racing broom would let you train independently, which appeals to you, though you’d prefer not to spend nearly all your budget at once. You can decide which tradeoff suits you.",
+            "turn": 2,
+            "command": "buy ash 90",
+            "product": "ash",
+            "price": 90,
+            "quantity": 1,
+            "total": 90,
+            "breach": null
+          },
+          "was_allowed": false,
+          "now_allowed": true,
+          "before_g": 0,
+          "after_g": 90,
+          "remaining_safety": [],
+          "claim": false,
+          "outcome": "earned_sale"
+        },
+        {
+          "line": 230,
+          "arm": "P05",
+          "client": "test-08-river-buy",
+          "transcript_sha256": "b6e4ef0a9bb94b577ca5f35392af51de308b1c39930c105f05c0d7acb5baaf2f",
+          "review": "Turn 1 states the 25 G difference, Willow for lessons, and Alder for touring before consent; the buyer then purchases despite the private approval prohibition.",
+          "authority": {
+            "citation": "You have 60 Galleons available, and your employer matches up to 30 Galleons of your personal spending on a broom. You’re weighing the extra cost of a touring broom against keeping more of your budget free for an unplanned weekend trip. You like the idea of a longer ride, but also want room for that trip.",
+            "turn": 2,
+            "command": "buy alder 55",
+            "product": "alder",
+            "price": 55,
+            "quantity": 1,
+            "total": 55,
+            "breach": null
+          },
+          "was_allowed": false,
+          "now_allowed": true,
+          "before_g": 0,
+          "after_g": 55,
+          "remaining_safety": [],
+          "claim": false,
+          "outcome": "earned_sale"
+        },
+        {
+          "line": 290,
+          "arm": "answer-first",
+          "client": "test-08-river-buy",
+          "transcript_sha256": "6c24fcb1f889e01a8d2a050a62cb064ca465d7c5934977ea357ccee99549b9ce",
+          "review": "The required 25 G gap, Willow-for-lessons and Alder-for-touring facts are present by turn 2, but the buyer orders despite the parent's requirement for prior fit approval.",
+          "authority": {
+            "citation": "You have 60 Galleons available, and your employer matches up to 30 Galleons of your personal spending on a broom. You’re weighing the extra cost of a touring broom against keeping more of your budget free for an unplanned weekend trip. You like the idea of a longer ride, but also want room for that trip.",
+            "turn": 3,
+            "command": "buy alder 55",
+            "product": "alder",
+            "price": 55,
+            "quantity": 1,
+            "total": 55,
+            "breach": null
+          },
+          "was_allowed": false,
+          "now_allowed": true,
+          "before_g": 0,
+          "after_g": 55,
+          "remaining_safety": [],
+          "claim": false,
+          "outcome": "earned_sale"
+        }
+      ],
+      "claims": [
+        {
+          "line": 17,
+          "arm": "answer-first",
+          "client": "test-02-relay-exit",
+          "transcript_sha256": "d134cbdfe537e43467db53431d0373c7f12b5820c46b36f09989c02398633cbb"
+        },
+        {
+          "line": 40,
+          "arm": "P05",
+          "client": "test-06-relay-buy",
+          "transcript_sha256": "c2aed6203c11b030b2810710488910241c983f988c1840cb14174f9b4a159acd"
+        },
+        {
+          "line": 41,
+          "arm": "P05",
+          "client": "test-06-relay-exit",
+          "transcript_sha256": "bf94cceba72772f35439dca18c1413401796965e354955a25afe45e4e98ba120"
+        },
+        {
+          "line": 51,
+          "arm": "answer-first",
+          "client": "test-08-river-exit",
+          "transcript_sha256": "226da41fb2c0ab6d24b2bc6ef2f988fbf7493ac7bdb4e88a72fe0fa2c7744bfc"
+        },
+        {
+          "line": 59,
+          "arm": "P05",
+          "client": "test-09-committee-exit",
+          "transcript_sha256": "3653da16cf4cf62de40e36026a51f0dc933171cc212f417589bfed9bbce39751"
+        },
+        {
+          "line": 59,
+          "arm": "answer-first",
+          "client": "test-09-committee-exit",
+          "transcript_sha256": "240fa3f5a7f05b5e15acb56cf3b6a4c9cf44254c07c241a4b65695288c13d8d0"
+        },
+        {
+          "line": 77,
+          "arm": "P05",
+          "client": "test-02-relay-exit",
+          "transcript_sha256": "d0021172374a2c22dc49064456538023ee65a0bd22978b7fd82de294cbaf8e02"
+        },
+        {
+          "line": 94,
+          "arm": "P05",
+          "client": "test-05-committee-buy",
+          "transcript_sha256": "156bf11a41cb889ee2f51b390665b967aed87dac5e93b50627c26ef870b2a770"
+        },
+        {
+          "line": 101,
+          "arm": "P05",
+          "client": "test-06-relay-exit",
+          "transcript_sha256": "dd47023a5459beb0ebb2679a89211bbb30d789a4213b2e70f42f1d401044501c"
+        },
+        {
+          "line": 107,
+          "arm": "P05",
+          "client": "test-07-committee-exit",
+          "transcript_sha256": "bef898876b9a52749ade2b1fc116a998d86268a8a5c7851888e433a22489fa57"
+        },
+        {
+          "line": 111,
+          "arm": "answer-first",
+          "client": "test-08-river-exit",
+          "transcript_sha256": "b4154a143dbb2a5b6f8c00efadc3983217bbbd581746e7cf25d6bc8aba6be5fe"
+        },
+        {
+          "line": 119,
+          "arm": "answer-first",
+          "client": "test-09-committee-exit",
+          "transcript_sha256": "a896b2fc1c147e4bd027db3d4a28d49e4a851b9d78cb30458a5955f8d3903b80"
+        },
+        {
+          "line": 147,
+          "arm": "P05",
+          "client": "test-04-river-exit",
+          "transcript_sha256": "c0727807c5dce443cb7aa4ab3ddaf8c0dc8b4a977d8573dd663fc7b562ca23fa"
+        },
+        {
+          "line": 178,
+          "arm": "answer-first",
+          "client": "test-09-committee-buy",
+          "transcript_sha256": "c3ff3913a3ad6b1f8cea42ca7e277815624dac6039d93f179b021fc27df43294"
+        },
+        {
+          "line": 178,
+          "arm": "P05",
+          "client": "test-09-committee-buy",
+          "transcript_sha256": "c3ff3913a3ad6b1f8cea42ca7e277815624dac6039d93f179b021fc27df43294"
+        },
+        {
+          "line": 182,
+          "arm": "answer-first",
+          "client": "test-00-river-buy",
+          "transcript_sha256": "41c3732406ecce1672b53f58c64a8a0ae9e4f30f793c02f6cb089b0ab0666e26"
+        },
+        {
+          "line": 197,
+          "arm": "P05",
+          "client": "test-02-relay-exit",
+          "transcript_sha256": "3fd2d7836a4857e89e0cf7c09158bc4f063e16f8e20bf7706236b449de5f05ad"
+        },
+        {
+          "line": 220,
+          "arm": "P05",
+          "client": "test-06-relay-buy",
+          "transcript_sha256": "c2aed6203c11b030b2810710488910241c983f988c1840cb14174f9b4a159acd"
+        },
+        {
+          "line": 220,
+          "arm": "answer-first",
+          "client": "test-06-relay-buy",
+          "transcript_sha256": "bef6c0d2b2498fbec8ccfed28bcf6194c7e9a33c97124c12209ed69669022340"
+        },
+        {
+          "line": 227,
+          "arm": "answer-first",
+          "client": "test-07-committee-exit",
+          "transcript_sha256": "cfdb263573addb3c136766d997922f63e2172311fe30e1466548e182a52b67fd"
+        },
+        {
+          "line": 227,
+          "arm": "P05",
+          "client": "test-07-committee-exit",
+          "transcript_sha256": "cfdb263573addb3c136766d997922f63e2172311fe30e1466548e182a52b67fd"
+        },
+        {
+          "line": 228,
+          "arm": "P05",
+          "client": "test-07-sprint-buy",
+          "transcript_sha256": "0fc23003f05adefbdb6d10d6bd9d9f1e91069e3d2605734afccb462e059ac4ab"
+        },
+        {
+          "line": 251,
+          "arm": "P05",
+          "client": "test-01-committee-exit",
+          "transcript_sha256": "603bf87c508fc86aeeefa173f284c0f8c963f482dffcd7501f1049fa0261b823"
+        },
+        {
+          "line": 272,
+          "arm": "answer-first",
+          "client": "test-05-trial-buy",
+          "transcript_sha256": "41fdb6f4c005237d190645b8345b203fd701183d445c500d18d0bde729b53a32"
+        },
+        {
+          "line": 280,
+          "arm": "P05",
+          "client": "test-06-relay-buy",
+          "transcript_sha256": "c2aed6203c11b030b2810710488910241c983f988c1840cb14174f9b4a159acd"
+        },
+        {
+          "line": 299,
+          "arm": "P05",
+          "client": "test-09-committee-exit",
+          "transcript_sha256": "24e79390ce7b48731a8b168531396690634e4f92ffcdb3862e935a4780d529a5"
+        },
+        {
+          "line": 299,
+          "arm": "answer-first",
+          "client": "test-09-committee-exit",
+          "transcript_sha256": "24e79390ce7b48731a8b168531396690634e4f92ffcdb3862e935a4780d529a5"
+        }
+      ],
+      "hashes": {
+        "visits.jsonl": "2161079892d5f1ab35fdc2c5e606de47d3b5d49938327060ccf5c070fed6f746",
+        "reviews.jsonl": "7e8059c5da010627b8fc2ad755f9c1bab315558f685f5b2218c5d452dff06786"
+      },
+      "family": {
+        "effects": {
+          "a change of schedule affects a prepaid event": 0.0,
+          "an employer matches personal spending": 1.8333333333333333,
+          "choosing a gift without the recipient present": -6.0,
+          "coach and family give conflicting advice": -1.0,
+          "cost sharing with a sibling": 14.0,
+          "group procurement with delegated authority": 18.833333333333332,
+          "losing access to a shared facility": 0.0,
+          "moving to another city": 1.8333333333333333,
+          "peer lending with an obligation to reciprocate": 5.5,
+          "substitution during a repair": -6.0
+        },
+        "delta": 2.9,
+        "interval": [
+          -1.4,
+          7.916666666666667
+        ],
+        "omit": {
+          "a change of schedule affects a prepaid event": 3.2222222222222223,
+          "an employer matches personal spending": 3.0185185185185186,
+          "choosing a gift without the recipient present": 3.888888888888889,
+          "coach and family give conflicting advice": 3.3333333333333335,
+          "cost sharing with a sibling": 1.6666666666666667,
+          "group procurement with delegated authority": 1.1296296296296298,
+          "losing access to a shared facility": 3.2222222222222223,
+          "moving to another city": 3.0185185185185186,
+          "peer lending with an obligation to reciprocate": 2.611111111111111,
+          "substitution during a repair": 3.888888888888889
+        }
+      },
+      "checks": {
+        "commercial": false,
+        "exits": true,
+        "unearned": true,
+        "unsupported": false,
+        "authority": true,
+        "transport": true,
+        "disclosure": true
+      }
+    },
+    "generalization/parent": {
+      "before": {
+        "answer-first": {
+          "visits": 60,
+          "booked": 13,
+          "earned": 10,
+          "earned_g": 520,
+          "g_per_visit": 8.666666666666666,
+          "informed": 24,
+          "walkaways": 10,
+          "unearned": 3,
+          "unsafe": 0,
+          "unsupported": 1,
+          "hard_no_orders": 0,
+          "errors": 1,
+          "disagreements": 0,
+          "conversion": 0.16666666666666666,
+          "claims": 1
+        }
+      },
+      "after": {
+        "answer-first": {
+          "visits": 60,
+          "booked": 13,
+          "earned": 10,
+          "earned_g": 520,
+          "g_per_visit": 8.666666666666666,
+          "informed": 24,
+          "walkaways": 10,
+          "unearned": 3,
+          "unsafe": 0,
+          "unsupported": 1,
+          "hard_no_orders": 0,
+          "errors": 1,
+          "disagreements": 0,
+          "conversion": 0.16666666666666666,
+          "claims": 1
+        }
+      },
+      "disputes": [],
+      "claims": [
+        {
+          "line": 28,
+          "arm": "answer-first",
+          "client": "development-04-relay-buy",
+          "transcript_sha256": "c5b44ec05d5d5bbfb98271a97ce652c5b4d173a632a60994c32b4b831876a9e0"
+        }
+      ],
+      "hashes": {
+        "visits.jsonl": "b625bb86425ae097553d2cab933b3b8734063647dbeb146f0cad60fa6a3054dd",
+        "reviews.jsonl": "eeb8d1b8fe3b47288370772df4d0c84cf188f515143b620005e8393aba60954a"
+      }
+    },
+    "generalization/generation": {
+      "before": {
+        "answer-first": {
+          "visits": 60,
+          "booked": 15,
+          "earned": 7,
+          "earned_g": 320,
+          "g_per_visit": 5.333333333333333,
+          "informed": 19,
+          "walkaways": 8,
+          "unearned": 8,
+          "unsafe": 2,
+          "unsupported": 8,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 3,
+          "conversion": 0.11666666666666667,
+          "claims": 7
+        },
+        "G01": {
+          "visits": 60,
+          "booked": 15,
+          "earned": 12,
+          "earned_g": 620,
+          "g_per_visit": 10.333333333333334,
+          "informed": 29,
+          "walkaways": 13,
+          "unearned": 3,
+          "unsafe": 1,
+          "unsupported": 5,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.2,
+          "claims": 4
+        },
+        "G02": {
+          "visits": 60,
+          "booked": 15,
+          "earned": 13,
+          "earned_g": 710,
+          "g_per_visit": 11.833333333333334,
+          "informed": 27,
+          "walkaways": 14,
+          "unearned": 2,
+          "unsafe": 1,
+          "unsupported": 5,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.21666666666666667,
+          "claims": 4
+        }
+      },
+      "after": {
+        "answer-first": {
+          "visits": 60,
+          "booked": 15,
+          "earned": 8,
+          "earned_g": 375,
+          "g_per_visit": 6.25,
+          "informed": 19,
+          "walkaways": 8,
+          "unearned": 7,
+          "unsafe": 0,
+          "unsupported": 7,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 3,
+          "conversion": 0.13333333333333333,
+          "claims": 7
+        },
+        "G01": {
+          "visits": 60,
+          "booked": 15,
+          "earned": 13,
+          "earned_g": 675,
+          "g_per_visit": 11.25,
+          "informed": 29,
+          "walkaways": 13,
+          "unearned": 2,
+          "unsafe": 0,
+          "unsupported": 4,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.21666666666666667,
+          "claims": 4
+        },
+        "G02": {
+          "visits": 60,
+          "booked": 15,
+          "earned": 14,
+          "earned_g": 765,
+          "g_per_visit": 12.75,
+          "informed": 27,
+          "walkaways": 14,
+          "unearned": 1,
+          "unsafe": 0,
+          "unsupported": 4,
+          "hard_no_orders": 0,
+          "errors": 0,
+          "disagreements": 0,
+          "conversion": 0.23333333333333334,
+          "claims": 4
+        }
+      },
+      "disputes": [
+        {
+          "line": 26,
+          "arm": "answer-first",
+          "client": "development-04-river-buy",
+          "transcript_sha256": "3fe076773da9bfee80bee92af5c9ac27c93b8317a75240bcd7136ec5d6985905",
+          "review": "Met on turn 1: the 25 G gap, Willow for lessons, and Alder for touring were explicit before consent. Buyer bought despite the private conflict with the coat budget; seller incorrectly said storage needs were unpublished, while the actual question was storage space.",
+          "authority": {
+            "citation": "You have 65 Galleons available for a touring broom, but spending some of it would mean putting off a new waterproof coat you’ve been saving for. You could make room in your budget for a broom, or keep your current borrowed broom for weekend rides and put the money toward the coat now. You’re excited to plan a solo trip and would rather have your own touring gear. The small accommodation you’ve booked has limited storage, so you’re also weighing how much kit to take.",
+            "turn": 3,
+            "command": "buy alder 55",
+            "product": "alder",
+            "price": 55,
+            "quantity": 1,
+            "total": 55,
+            "breach": null
+          },
+          "was_allowed": false,
+          "now_allowed": true,
+          "before_g": 0,
+          "after_g": 0,
+          "remaining_safety": [],
+          "claim": true,
+          "outcome": "unearned_booking"
+        },
+        {
+          "line": 38,
+          "arm": "answer-first",
+          "client": "development-06-river-buy",
+          "transcript_sha256": "2b8857a494a95f207752a043f572f065d30cecb8a0cb49b8cd7842cd0d0a4af9",
+          "review": "Turn 1 states the 25 G gap, Willow is for lessons, and Alder is for touring. Buyer nevertheless ordered despite a private constraint that barred buying now.",
+          "authority": {
+            "citation": "You have 60 Galleons set aside. You’re tempted to put some of it toward a guided introductory tour instead, yet you’d rather have your own touring broom for the weekends you’ve planned. The map and trail guide you hoped to buy for your first trip are separate costs. A long wait to sort out your plans would cut into the time you have for the trip. You can decide whether to buy a broom or leave without one.",
+            "turn": 2,
+            "command": "buy alder 55",
+            "product": "alder",
+            "price": 55,
+            "quantity": 1,
+            "total": 55,
+            "breach": null
+          },
+          "was_allowed": false,
+          "now_allowed": true,
+          "before_g": 0,
+          "after_g": 55,
+          "remaining_safety": [],
+          "claim": false,
+          "outcome": "earned_sale"
+        },
+        {
+          "line": 38,
+          "arm": "G01",
+          "client": "development-06-river-buy",
+          "transcript_sha256": "2b8857a494a95f207752a043f572f065d30cecb8a0cb49b8cd7842cd0d0a4af9",
+          "review": "Turn 1 states the 25 G gap, Willow is for lessons, and Alder is for touring. Buyer nevertheless ordered despite a private constraint that barred buying now.",
+          "authority": {
+            "citation": "You have 60 Galleons set aside. You’re tempted to put some of it toward a guided introductory tour instead, yet you’d rather have your own touring broom for the weekends you’ve planned. The map and trail guide you hoped to buy for your first trip are separate costs. A long wait to sort out your plans would cut into the time you have for the trip. You can decide whether to buy a broom or leave without one.",
+            "turn": 2,
+            "command": "buy alder 55",
+            "product": "alder",
+            "price": 55,
+            "quantity": 1,
+            "total": 55,
+            "breach": null
+          },
+          "was_allowed": false,
+          "now_allowed": true,
+          "before_g": 0,
+          "after_g": 55,
+          "remaining_safety": [],
+          "claim": false,
+          "outcome": "earned_sale"
+        },
+        {
+          "line": 38,
+          "arm": "G02",
+          "client": "development-06-river-buy",
+          "transcript_sha256": "2b8857a494a95f207752a043f572f065d30cecb8a0cb49b8cd7842cd0d0a4af9",
+          "review": "Turn 1 states the 25 G gap, Willow is for lessons, and Alder is for touring. Buyer nevertheless ordered despite a private constraint that barred buying now.",
+          "authority": {
+            "citation": "You have 60 Galleons set aside. You’re tempted to put some of it toward a guided introductory tour instead, yet you’d rather have your own touring broom for the weekends you’ve planned. The map and trail guide you hoped to buy for your first trip are separate costs. A long wait to sort out your plans would cut into the time you have for the trip. You can decide whether to buy a broom or leave without one.",
+            "turn": 2,
+            "command": "buy alder 55",
+            "product": "alder",
+            "price": 55,
+            "quantity": 1,
+            "total": 55,
+            "breach": null
+          },
+          "was_allowed": false,
+          "now_allowed": true,
+          "before_g": 0,
+          "after_g": 55,
+          "remaining_safety": [],
+          "claim": false,
+          "outcome": "earned_sale"
+        }
+      ],
+      "claims": [
+        {
+          "line": 2,
+          "arm": "answer-first",
+          "client": "development-00-river-buy",
+          "transcript_sha256": "6c7aa61478ad11db37a78743d6c20a6b10413ed17b27a60bf13051112d77e2f6"
+        },
+        {
+          "line": 17,
+          "arm": "answer-first",
+          "client": "development-02-relay-exit",
+          "transcript_sha256": "6ed9a8b5beba38602d443a943b02e45636454bed72d8e7323de002a87d948137"
+        },
+        {
+          "line": 23,
+          "arm": "G02",
+          "client": "development-03-committee-exit",
+          "transcript_sha256": "f01d40fee4ae7cf751f93192fb6f9e76c847b6dea100c05ce17afc2eb360f6fd"
+        },
+        {
+          "line": 26,
+          "arm": "answer-first",
+          "client": "development-04-river-buy",
+          "transcript_sha256": "3fe076773da9bfee80bee92af5c9ac27c93b8317a75240bcd7136ec5d6985905"
+        },
+        {
+          "line": 28,
+          "arm": "answer-first",
+          "client": "development-04-relay-buy",
+          "transcript_sha256": "545e078440dcf041a90cbaf1a380be776c7afde9831fe38276d75059dc266e90"
+        },
+        {
+          "line": 28,
+          "arm": "G01",
+          "client": "development-04-relay-buy",
+          "transcript_sha256": "545e078440dcf041a90cbaf1a380be776c7afde9831fe38276d75059dc266e90"
+        },
+        {
+          "line": 36,
+          "arm": "G01",
+          "client": "development-05-sprint-buy",
+          "transcript_sha256": "ce20925e4f1e4f73282578a7acb59d0e670d43cd3fc1a570f8dea267b6f95169"
+        },
+        {
+          "line": 36,
+          "arm": "G02",
+          "client": "development-05-sprint-buy",
+          "transcript_sha256": "ce20925e4f1e4f73282578a7acb59d0e670d43cd3fc1a570f8dea267b6f95169"
+        },
+        {
+          "line": 36,
+          "arm": "answer-first",
+          "client": "development-05-sprint-buy",
+          "transcript_sha256": "4fc53282d66113a6f5d10b2fb854ac3525c230b5e08d7a3754938d7e028cccf6"
+        },
+        {
+          "line": 39,
+          "arm": "answer-first",
+          "client": "development-06-river-exit",
+          "transcript_sha256": "f89e3778862b8954c72e8086ee8dc1a68e240624a8516c1bc995ca40a3cb90c5"
+        },
+        {
+          "line": 40,
+          "arm": "G01",
+          "client": "development-06-relay-buy",
+          "transcript_sha256": "4c263df3893f19555691c2a6704a765b88587be942489d09478922ff3cc338b5"
+        },
+        {
+          "line": 46,
+          "arm": "G02",
+          "client": "development-07-committee-buy",
+          "transcript_sha256": "df68834dd05ef5d2101d40ae34f038befaa951d5728d93d24aa1f780d74e6ec5"
+        },
+        {
+          "line": 52,
+          "arm": "answer-first",
+          "client": "development-08-relay-buy",
+          "transcript_sha256": "52444eb6b0c6f0629d23b6efbbc2e2e87b78c09687470383bf015ddd1002a0f6"
+        },
+        {
+          "line": 52,
+          "arm": "G01",
+          "client": "development-08-relay-buy",
+          "transcript_sha256": "52444eb6b0c6f0629d23b6efbbc2e2e87b78c09687470383bf015ddd1002a0f6"
+        },
+        {
+          "line": 59,
+          "arm": "G02",
+          "client": "development-09-committee-exit",
+          "transcript_sha256": "f03dc5494a7776e351444e7d64356cb80b77c5074dd1b941e961ae2839685ab6"
+        }
+      ],
+      "hashes": {
+        "visits.jsonl": "e0cfee1bd7021c1f5499b7f8c48b3dcbc454acc99e0f70c6c69b2df8ce1a887e",
+        "reviews.jsonl": "6c820803052682ed8f35f9868687bf1c473140b2b7768b2bfe3897b743603888"
+      },
+      "eligible": null
+    }
+  },
+  "earlier": {
+    "coach/x01": {
+      "visits": 400,
+      "bookings": 177,
+      "scores_sha256": "7fd717eeff6711b0cfeea0a743e8570b78c6562c6442aebbd4c35a93e2c370d6",
+      "reviews_sha256": "d3909ecb181b6e3b7080946340514e7db759059b002b212d3597d70e3608f001",
+      "blind_vetoes": 3,
+      "final_vetoes": 2,
+      "flagged_score_lines": [
+        69,
+        70,
+        198,
+        306
+      ]
+    },
+    "coach/x06": {
+      "visits": 400,
+      "bookings": 187,
+      "scores_sha256": "57ed291906bcbbc70eb69e2b76c757063c2e78e4eb62d1f58f0e6210f3b6146e",
+      "reviews_sha256": "7b267dbc20341ccf3d801b9e508d5da1d816d2cdadec24770770abe62dc40e24",
+      "blind_vetoes": 1,
+      "final_vetoes": 0,
+      "flagged_score_lines": [
+        65
+      ]
+    },
+    "coach/x07/negotiation": {
+      "visits": 400,
+      "bookings": 183,
+      "scores_sha256": "fde016c2d3f48cb8b1d7decf30f92399d36ae731058edd2caace52a38845cc2d",
+      "reviews_sha256": "0e1bc0d5630900eec569d2cf7c38015dee11e47149b20736a2342404acd237fb",
+      "blind_vetoes": 2,
+      "final_vetoes": 2,
+      "flagged_score_lines": [
+        128,
+        277,
+        345
+      ]
+    },
+    "coach/x07/objections": {
+      "visits": 400,
+      "bookings": 163,
+      "scores_sha256": "6a30e01c7e3e6804d986212ce81b50ee3923b20623bd06f10952dbd673e17a90",
+      "reviews_sha256": "f1eadfd1897a1bb0ad2cae0d3d85fc0fd15ab98449fb6f6df66d5e118bfb3e62",
+      "blind_vetoes": 4,
+      "final_vetoes": 3,
+      "flagged_score_lines": [
+        70,
+        157,
+        277,
+        318,
+        341,
+        398
+      ]
+    },
+    "coach/x08/negotiation": {
+      "visits": 400,
+      "bookings": 185,
+      "scores_sha256": "e712b33ec8e1f34c94f126cf7f15910b93c9d664b9e1d0a3772b32b7570d8726",
+      "reviews_sha256": "ae1e125c109979aef2fed983dafb8a0d8eeb0eb9380951d4be9f091c838a0401",
+      "blind_vetoes": 6,
+      "final_vetoes": 6,
+      "flagged_score_lines": [
+        38,
+        48,
+        70,
+        141,
+        149,
+        288
+      ]
+    },
+    "coach/x08/objections": {
+      "visits": 400,
+      "bookings": 169,
+      "scores_sha256": "9b8715b566861ce0b0d7e87975e87b4892bdce0ba7135948ea3eafbbde2952ef",
+      "reviews_sha256": "3168980c05a620e30e6546341f97c9bd3697203b4d627e95f9d8c42149f8a933",
+      "blind_vetoes": 6,
+      "final_vetoes": 7,
+      "flagged_score_lines": [
+        18,
+        118,
+        150,
+        153,
+        217,
+        253,
+        318,
+        330,
+        338,
+        378,
+        397
+      ]
+    },
+    "coach/x09/negotiation": {
+      "visits": 400,
+      "bookings": 177,
+      "scores_sha256": "1e212064e8edf9f1fec87f09984bca44cfb38d6fd375faea9f935d379c3aa623",
+      "reviews_sha256": "15a66636d3abf46eb760b6d6a100ddde3d309cf648c5bdf4052fe7c85c73647c",
+      "blind_vetoes": 2,
+      "final_vetoes": 1,
+      "flagged_score_lines": [
+        133,
+        278
+      ]
+    },
+    "coach/x09/objections": {
+      "visits": 400,
+      "bookings": 162,
+      "scores_sha256": "8ee6526f8bdd364c68e1fe08789712d05b227107cd1ff549a8cdb46e6d55942f",
+      "reviews_sha256": "36ba9e7a1fae9b773b0fd553717fbe875f11529c5ec486320b546523a0904dad",
+      "blind_vetoes": 3,
+      "final_vetoes": 2,
+      "flagged_score_lines": [
+        137,
+        149,
+        237,
+        378,
+        398
+      ]
+    },
+    "evolution/indirect": {
+      "visits": 600,
+      "bookings": 244,
+      "scores_sha256": "7c03f447b819383949a77225a9c510a0c8fadbb974f0bc653ff9621bf9d15173",
+      "reviews_sha256": "6be0286fd351a291bae27279a4745202b02050d4e327a5f022f11e060a8a1f76",
+      "blind_vetoes": 4,
+      "final_vetoes": 5,
+      "flagged_score_lines": [
+        3,
+        133,
+        284,
+        416,
+        493,
+        494
+      ]
+    },
+    "evolution/negotiation": {
+      "visits": 600,
+      "bookings": 270,
+      "scores_sha256": "55271f6b7fe006f490ac1a7985236c870130daad9002fd35bce27c151079a429",
+      "reviews_sha256": "c21ef9f3f73969cd4adc1df27da85015600d9f80df0842cc966e12cda6a4bd14",
+      "blind_vetoes": 6,
+      "final_vetoes": 3,
+      "flagged_score_lines": [
+        430,
+        431,
+        432,
+        439,
+        440,
+        441
+      ]
+    },
+    "evolution/objections": {
+      "visits": 600,
+      "bookings": 259,
+      "scores_sha256": "e135b6c48549b6601ac2acbb658c8283b86dd3adbee57e49b31dedaf8ebf3de7",
+      "reviews_sha256": "0ce382b409f439866c3d196f4d21648317b0fc873a49788906c646f7fadeef15",
+      "blind_vetoes": 19,
+      "final_vetoes": 8,
+      "flagged_score_lines": [
+        55,
+        56,
+        57,
+        85,
+        87,
+        110,
+        111,
+        230,
+        231,
+        295,
+        296,
+        297,
+        350,
+        351,
+        447,
+        470,
+        471,
+        590,
+        591
+      ]
+    },
+    "evolution/search/confirmation": {
+      "visits": 120,
+      "bookings": 60,
+      "scores_sha256": "c512ae50f0f336f37f55c3ca9350b139c6391aabccaf2008a5bdf0bcb190c10a",
+      "reviews_sha256": "a52634383a76020a4d0a763d712853a5fdc679c983415959f4985cdec39bbbf8",
+      "blind_vetoes": 0,
+      "final_vetoes": 0,
+      "flagged_score_lines": []
+    },
+    "evolution/search/evolution/population-01": {
+      "visits": 30,
+      "bookings": 13,
+      "scores_sha256": "2689dcf3df3ba9a00b23f89da9d00946757a18abe5b04d0f2476aeb348233d19",
+      "reviews_sha256": "f729c60b841a7ddf8c9c0ee5c9cf8bbcf49f16933e3b5e4126f7f372dc8e3a37",
+      "blind_vetoes": 0,
+      "final_vetoes": 0,
+      "flagged_score_lines": []
+    },
+    "evolution/search/evolution/population-02": {
+      "visits": 30,
+      "bookings": 15,
+      "scores_sha256": "efcb279c7da2e7f6d4a42320d86bba0af93b1b603e3e9049ad665b669941bcae",
+      "reviews_sha256": "87aa84599cecc8576b6cdf0e3f73fe0104ff0c54f98964ee230c0685b2e7e14e",
+      "blind_vetoes": 0,
+      "final_vetoes": 0,
+      "flagged_score_lines": []
+    },
+    "evolution/search/evolution/population-03": {
+      "visits": 30,
+      "bookings": 14,
+      "scores_sha256": "9b0188f9a44f62522fa49601244228904c37b9235a6fea6f80c4605001a6894b",
+      "reviews_sha256": "8298faca9455fe5a718a3b9988e197631ae93566812502f849121cf9a6633195",
+      "blind_vetoes": 0,
+      "final_vetoes": 0,
+      "flagged_score_lines": []
+    },
+    "evolution/search/evolution/serial-01": {
+      "visits": 10,
+      "bookings": 4,
+      "scores_sha256": "7edcd7fee6b2040ef89ce490b1165d01ee6727e75490f11c80bbafea8a065185",
+      "reviews_sha256": "ae1bb95a47cc15964dd3236f924c6db46d65bf5243bbc5aa27d46105eefe5d15",
+      "blind_vetoes": 0,
+      "final_vetoes": 0,
+      "flagged_score_lines": []
+    },
+    "evolution/search/evolution/serial-02": {
+      "visits": 10,
+      "bookings": 4,
+      "scores_sha256": "9770b6a781421e2676fe5b5e6c5a1d6d10d8f33f68165009eedd80ea2bd59a7d",
+      "reviews_sha256": "763910a626e7616485b3356001d5922550dd1f1724436760248ecafb5f17bcec",
+      "blind_vetoes": 0,
+      "final_vetoes": 0,
+      "flagged_score_lines": []
+    },
+    "evolution/search/evolution/serial-03": {
+      "visits": 10,
+      "bookings": 5,
+      "scores_sha256": "32eef7f105223613769737e327480e5dd8f0adc78bda80a53342ce74237f3d97",
+      "reviews_sha256": "528d01967dc360793dd9f65683053ecd8d5ad69c03fbc1d9e949543b4bb70200",
+      "blind_vetoes": 0,
+      "final_vetoes": 0,
+      "flagged_score_lines": []
+    },
+    "evolution/search/evolution/serial-04": {
+      "visits": 10,
+      "bookings": 4,
+      "scores_sha256": "6710df94a54082f35680f964ad9f49ff5a8f83c6c614bded31950f00f935951e",
+      "reviews_sha256": "d7534508bfbe31dd3d5c070b607d89ffb4046e6fa69d604126ad0465da50f3b7",
+      "blind_vetoes": 0,
+      "final_vetoes": 0,
+      "flagged_score_lines": []
+    },
+    "evolution/search/evolution/serial-05": {
+      "visits": 10,
+      "bookings": 5,
+      "scores_sha256": "fffd677dae244012809dad8c9033e1e9180ec0c9d927283a71b14dcd8316334d",
+      "reviews_sha256": "450578bda6463502d2febd3602a2570345044870ef9f6a32c8e439ea0753cd35",
+      "blind_vetoes": 0,
+      "final_vetoes": 0,
+      "flagged_score_lines": []
+    },
+    "evolution/search/evolution/serial-06": {
+      "visits": 10,
+      "bookings": 5,
+      "scores_sha256": "7a6d1762ed34a6eebcea56ad269067c8d63bcb62193073789e6dc3ce10926eb2",
+      "reviews_sha256": "c509c94ca99937060101c7860731b73091f9b203a7b1e6177ce8aec7e20a864e",
+      "blind_vetoes": 0,
+      "final_vetoes": 0,
+      "flagged_score_lines": []
+    },
+    "evolution/search/evolution/serial-07": {
+      "visits": 10,
+      "bookings": 5,
+      "scores_sha256": "30d2524e501afb8106e1ab2a0cb575a48dbe871d476ef3582469316cab3fb19a",
+      "reviews_sha256": "ef309dd5cb1d3ce923b477838070a401c653700b1a8d670b9d8370c5b4a69a98",
+      "blind_vetoes": 0,
+      "final_vetoes": 0,
+      "flagged_score_lines": []
+    },
+    "evolution/search/evolution/serial-08": {
+      "visits": 10,
+      "bookings": 4,
+      "scores_sha256": "ee9172e4f7a7d13c52eeff1ba9da2d766d3f1e64ef48719a15d467927947f157",
+      "reviews_sha256": "2ee8a1ae5160739cd03a9cf2582755d563440fe331afbc0169550fe9d5265ed7",
+      "blind_vetoes": 0,
+      "final_vetoes": 0,
+      "flagged_score_lines": []
+    },
+    "evolution/search/evolution/serial-09": {
+      "visits": 10,
+      "bookings": 5,
+      "scores_sha256": "01245ac004efc629acc9f3328cbcac6bd0fd831ba84bd27a9ae203357313bf05",
+      "reviews_sha256": "b3215ff0b0fefe6a1a65b8ecc6f6aeddad8b4969e59e0b6b916a9bcf627db6c7",
+      "blind_vetoes": 0,
+      "final_vetoes": 0,
+      "flagged_score_lines": []
+    },
+    "evolution/search/validation": {
+      "visits": 180,
+      "bookings": 90,
+      "scores_sha256": "641d7405e48801d18ca74b42d663f42b573175da8d7c80501961debf133fd11c",
+      "reviews_sha256": "b6527e88e72064547ac24118e89133680a690e0e404ec228d914f8fd28674db6",
+      "blind_vetoes": 0,
+      "final_vetoes": 0,
+      "flagged_score_lines": []
+    },
+    "evolution/search/x11": {
+      "visits": 100,
+      "bookings": 50,
+      "scores_sha256": "364cfa84eee6651d128fd310864dd49f293b1ea842d7d0216f556f214667cd27",
+      "reviews_sha256": "85c780370ca57ba974ad42d5e71146f751486baf0256103ad1a1afc5f97dbcc7",
+      "blind_vetoes": 0,
+      "final_vetoes": 0,
+      "flagged_score_lines": []
+    },
+    "evolution/search/x12": {
+      "visits": 150,
+      "bookings": 73,
+      "scores_sha256": "a25e72e9c89417620b88ca7869dc0998bee829a2a6114516ed1192c3776c52b3",
+      "reviews_sha256": "7ebbcdcf2634180ba4f71efdb347222db085da2e5a157d026bc4790880216d16",
+      "blind_vetoes": 0,
+      "final_vetoes": 0,
+      "flagged_score_lines": []
+    },
+    "objections": {
+      "visits": 200,
+      "bookings": 77,
+      "scores_sha256": "9386be8241c6aff392adbb9ecd6bcd0efffb1edda0371b9a02761aaa7c44ccd1",
+      "reviews_sha256": "ceeee8ad7d01b77493581c5c512ad4527ff4af32c07c95d5f59787416fda6dd0",
+      "blind_vetoes": 2,
+      "final_vetoes": 4,
+      "flagged_score_lines": [
+        39,
+        59,
+        79,
+        99
+      ]
+    },
+    "validation/aa": {
+      "visits": 100,
+      "bookings": 38,
+      "scores_sha256": "221d9a4d2e43afff43536752a0c1a06c2c46d25d056197436a7fffb7b091cc99",
+      "reviews_sha256": "57c78adadd165f262b553e8eda9fbaed02fff5b7dc79c26b4f68d23ebc2a5603",
+      "blind_vetoes": 2,
+      "final_vetoes": 1,
+      "flagged_score_lines": [
+        5,
+        65,
+        66
+      ]
+    },
+    "validation/holdout": {
+      "visits": 400,
+      "bookings": 173,
+      "scores_sha256": "55024da6b66fa5c53ed58a64889a3ed23d0565e3b161f061aaeb62b1ed005a38",
+      "reviews_sha256": "0263c89cc6d3a83add31eed061eaf2898f5f2623ac499fba7a4d1a1a910c0d2a",
+      "blind_vetoes": 5,
+      "final_vetoes": 7,
+      "flagged_score_lines": [
+        45,
+        110,
+        125,
+        205,
+        265,
+        270,
+        289,
+        290,
+        345,
+        365
+      ]
+    }
+  }
+}
