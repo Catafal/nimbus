@@ -69,3 +69,5 @@ The [offline retrospective](../evals/analyst/REPORT.md) separates that safety qu
 2. Compare answer-first with itself, then compare P05 directly with answer-first. Reuse buyer responses while the full visible history matches. Measure earned G per visit and report variation by independent purchasing family.
 3. Retire that confirmation cohort. Run a bounded development generation using only public development feedback. Select on development evidence and send at most one nominee to validation. Never coach on validation outcomes.
 4. Commission a fresh, independent test for a new winner and require broad regressions before deployment. Keep a human check on customer realism separate from simulated generalization.
+
+**Recorded outcome.** [V05](../evals/generalization/REPORT.md) retained answer-first. The one-use confirmation is retired. Neither development child qualified for validation. Next calibrate veto evidence and unsupported-claim judgments on separate examples, lock the revised scorer and repeat development before nominating a finalist. The 30 validation buyers have no recorded visits. Keep them out of coaching.

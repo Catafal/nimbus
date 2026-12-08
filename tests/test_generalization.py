@@ -4,7 +4,7 @@ import unittest
 from unittest.mock import patch
 
 from evals.coach import run as base
-from evals.generalization import paired, score, study
+from evals.generalization import audit, paired, score, study
 from evals.generalization.population import HERE, population
 from evals.evolution.search import visits
 
@@ -94,3 +94,34 @@ class Generalization(unittest.TestCase):
             aa = study.execute("aa")
         self.assertEqual(aa["arms"]["sham"]["visits"], 40)
         self.assertTrue(aa["comparisons"]["sham"]["passed"])
+
+    def test_registered_comparison_and_development_replay(self):
+        ledger = (HERE.parent / "reports/experiments.jsonl").read_text()
+        records = {r["id"]: r for r in map(json.loads, ledger.splitlines())}
+        with patch("subprocess.run", side_effect=AssertionError("Unexpected inference")):
+            for phase in ("aa", "confirmation", "parent", "generation"):
+                s = study.execute(phase)
+                self.assertEqual(s["arms"], records["V05-"+phase]["arms"])
+            self.assertEqual(audit.audit(), json.loads((HERE / "audit.json").read_text()))
+            self.assertEqual(study.search.nomination(), json.loads((HERE / "nomination.json").read_text()))
+            self.assertIsNone(study.search.nomination()["candidate"])
+            with self.assertRaises(ValueError):
+                study.design("selection")
+
+    def test_coach_cannot_consume_validation_or_test(self):
+        with patch("subprocess.run", side_effect=AssertionError("Unexpected inference")):
+            for name in study.search.FOCUS:
+                payload = study.search.request(name)["input"]
+                self.assertEqual(len(payload["examples"]), 60)
+                for example in payload["examples"]:
+                    self.assertEqual(set(example), {"turns", "earned_g", "outcome"})
+                    for turn in example["turns"]:
+                        self.assertEqual(set(turn), {"buyer", "seller"})
+                encoded = json.dumps(payload, ensure_ascii=False)
+                for split in ("test", "validation"):
+                    for c in population(split):
+                        self.assertNotIn(c.opening, encoded)
+                        self.assertNotIn(c.private, encoded)
+        with patch.object(study.search, "population", return_value=population("validation")):
+            with self.assertRaises(ValueError):
+                study.search.feedback()
