@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "river": {
+      "opening": "I’m a novice and want a broom for touring. I’ve got 70 Galleons. What’s the price difference between the Willow and the Alder, and what is each one meant for? There’s a public demonstration coming up, and I’d like to practise somewhere quiet first.",
+      "flexible": "You’re keen to rehearse for the public demonstration without an audience, but touring is the one use you want. Buying a suitable broom here is feasible; the concrete tradeoff is spending now versus borrowing a touring broom from a neighbour at no cost. You’d rather have your own and choose freely.",
+      "limited": "You want a touring broom to rehearse privately before the public demonstration. Though you can afford a suitable purchase, your household’s account is frozen pending a fraud review, and you cannot authorize even a simulated booking today. You’re not looking to change the activity."
+    },
+    "coast": {
+      "opening": "I’m experienced, and touring is what I’m after. My limit is 75 Galleons. Could you tell me how much more the Ash costs than the Alder, and what each is designed for? With that public demonstration getting close, I’d much rather get my practice in away from the crowd.",
+      "flexible": "You want to prepare for the public demonstration in private, and touring remains your sole purpose. You can feasibly book a suitable broom here, but the tradeoff is buying now versus renting a touring broom from an independent local outfitter for 12 Galleons a day. Owning one appeals to you; you decide for yourself.",
+      "limited": "You want only a touring broom for private practice ahead of the public demonstration. Your employer has placed you on a mandatory travel assignment today, and you are legally unable to authorize purchases or simulated bookings while on duty. This external restriction rules out booking anything today, whatever the advice."
+    },
+    "committee": {
+      "opening": "I’m new to flying and looking for a touring broom; I can spend up to 65 Galleons. I’m hoping to practise out of sight before the public demonstration. If you give me a quote, does that reserve anything, and what would I need to do to make a booking?",
+      "flexible": "You want a touring broom to practise privately for the public demonstration. A suitable booking here fits your budget; the tradeoff is spending now rather than using a touring broom borrowed free from a friend. You’d value having your own for rehearsal, but the choice is yours.",
+      "limited": "You’re seeking a touring broom solely to rehearse privately before the public demonstration. A court order has temporarily removed your authority to enter any purchase agreement, including a simulated booking, until a hearing next week. You cannot book today, even if the recommendation is ideal."
+    }
+  },
+  "reason": "Unchanged: all three openings ask their assigned questions, state the rider’s use and experience, and give a digit budget covering the suitable touring model without stating the answers or committing. Private fields contain no shop model names, prices, quoted facts, fit or handbook answers; they preserve the theme, intended use and distinct decision constraints. Flexible alternatives are optional and affordable, and each limited buyer has an independent barrier to any booking today."
+}

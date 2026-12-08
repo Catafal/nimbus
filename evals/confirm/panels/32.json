@@ -1,0 +1,21 @@
+{
+  "corrected": {
+    "relay": {
+      "opening": "I’m an experienced racer with 100 Galleons to spend. What are Willow and Ash each for, what’s the price gap between them, and which riders are eligible for each?",
+      "flexible": "You’re part of a family that traditionally makes its first purchase during the winter lantern festival, and you’d enjoy keeping that tradition. You can afford a purchase here; the tradeoff is that it would use most of your celebration budget. A used racing broom from a local rider is a credible alternative, though its condition is uncertain. You decide freely whether the tradition is worth the expense.",
+      "limited": "Your family tradition is to make the first purchase during the winter lantern festival. The celebration fund is currently locked by a bank hold that won’t clear today; it contains the only money you’re authorized to use. You’re asking about prices and suitability now, but you cannot place a booking today."
+    },
+    "coast": {
+      "opening": "I’ve been riding for years and want a broom for touring. I have 70 Galleons—how much more is Ash than Alder, and what is each one intended for?",
+      "flexible": "You’re keen to honor your family’s tradition of making a first purchase during the midsummer fair, and a broom for touring would make the occasion feel meaningful. You can afford a broom here, but doing so would leave less for the fair’s other plans. A secondhand touring broom offered by a neighbor is a credible alternative, though you’d need to pay for its inspection separately. You choose freely.",
+      "limited": "Your family’s tradition is to make its first purchase at the midsummer fair. A court order has temporarily frozen your personal account, the only source of funds you may use, until tomorrow. You’re gathering information today, but even a booking is off limits until the freeze lifts."
+    },
+    "committee": {
+      "opening": "I’m new to riding and looking for a touring broom, with 60 Galleons available. If I get a quote, does that reserve anything, and what exactly makes a booking official?",
+      "flexible": "You’d like your first purchase to honor your family’s tradition of buying during the autumn harvest celebration. You can afford a broom here, but that would mean skipping a costly celebration meal you’d been looking forward to. A borrowed touring broom from a friend is a plausible alternative at no purchase cost, though you’d have to return it soon. You decide whether the tradition matters enough to buy.",
+      "limited": "Your family traditionally makes its first purchase during the autumn harvest celebration. Your guardian, who controls the account you rely on, has barred all spending today while a disputed charge is investigated. You’re free to ask about the process, but you cannot authorize a booking before the restriction is lifted."
+    }
+  },
+  "reason": "Openings are unchanged: each naturally asks the assigned questions, identifies the rider’s use and experience, and gives a budget covering the suitable model without stating the answers or committing. Edited private fields to remove experience/eligibility details and booking-policy facts while retaining the tradition, needs, tradeoffs, alternatives, and independent blockers. Flexible choices remain affordable and optional; limited customers cannot book today.",
+  "final_edit": "Restore explicit price comparison without assuming direction. Source in 32-relay.revision"
+}

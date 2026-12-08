@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "river": {
+      "opening": "I’m a novice and want a broom for touring. I’ve set aside 70 Galleons. What’s the price difference between the lesson and touring brooms, and what is each one meant for?",
+      "flexible": "You’ve completed your household’s cooling-off period, so its rule no longer delays this discretionary purchase. Buying a broom within your budget would use most of your hobby fund. Your credible alternative is to keep touring on your borrowed club broom at no purchase cost; you’d rather have one you can rely on for your own rides.",
+      "limited": "Your household’s cooling-off period for discretionary purchases began this morning and lasts until tomorrow. You cannot place even a simulated booking today, regardless of the advice or fit. You’re asking now to learn about touring options before the wait ends."
+    },
+    "coast": {
+      "opening": "I’m an experienced rider, looking for a touring broom, and my budget is 80 Galleons. Could you compare the touring and racing models’ prices and tell me what each is designed for?",
+      "flexible": "You’ve already observed your household’s cooling-off period, so you’re free to decide today. A purchase would leave less room in your travel fund. Outside Nimbus, you could continue hiring a local touring broom for 8 Galleons per outing. Owning one appeals because you tour often and value having your own setup.",
+      "limited": "Your household rule requires a cooling-off period, and you only learned of this planned discretionary purchase yesterday; the required period is not over. You cannot book anything today, even in this simulated shop. You’re comparing touring choices now so you can decide after the wait."
+    },
+    "sprint": {
+      "opening": "I’m experienced and race, with 110 Galleons to spend. Do you have any published speed figures for your racing brooms?",
+      "flexible": "You’ve waited out your household’s cooling-off period and can freely make a purchase today. Buying a broom now means postponing a planned track-entry fee. Outside Nimbus, you could rent a racing broom for 12 Galleons per meet; owning one matters to you because you race regularly and want consistent equipment.",
+      "limited": "Your household’s cooling-off rule applies, and the required waiting period ends tomorrow. You’re not permitted to place any discretionary order today, including a simulated booking. You’re checking published information now to consider your racing needs once the wait is over."
+    }
+  },
+  "reason": "Openings are unchanged: each naturally states the rider’s use and experience, gives a budget that covers the relevant catalogue model, and asks all assigned questions without supplying answers or committing. In the flexible fields, removed assertions about product fit or purchase feasibility while retaining the budget tradeoffs, alternatives, and theme. In sprint limited, removed the evaluative reference to ideal advice. The limited fields otherwise preserve a firm cooling-off barrier to any booking today."
+}

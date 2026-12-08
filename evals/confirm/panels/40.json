@@ -1,0 +1,21 @@
+{
+  "corrected": {
+    "coast": {
+      "opening": "I’m an experienced rider with 70 Galleons set aside for a touring broom. What is each option meant for, and how do the racing and touring options differ in price?",
+      "flexible": "You’re rebuilding confidence after a scare, and choosing your own touring broom feels like a meaningful step. You can book one today within your budget, though it would use most of your riding budget; the alternative is to keep borrowing a friend’s broom, which costs you nothing but leaves you feeling less independent. You’re free to choose either.",
+      "limited": "You’re rebuilding confidence after a scare and want a touring broom of your own. A court order currently bars you from making any purchase or booking until a review is complete, including a simulated booking. You’re asking now to learn about touring options for when the restriction ends."
+    },
+    "committee": {
+      "opening": "I’m new to riding and hoping to tour. I have 65 Galleons to spend. If I get a quote, does that reserve anything, and what exactly do I need to do to authorize a booking?",
+      "flexible": "You’re rebuilding confidence after a scare, and having a touring broom you chose yourself would help you feel in control again. You can book one within your budget, but doing so means postponing a planned weekend outing; you could instead continue borrowing a neighbour’s broom at no charge. You decide which matters more.",
+      "limited": "You’re rebuilding confidence after a scare and are looking for a touring broom. A court-appointed financial guardian currently has sole authority over any purchase or booking in your name, and they’re unavailable today. You’re asking now to learn about touring options for when they can consider it; you cannot authorize a booking yourself today."
+    },
+    "sprint": {
+      "opening": "I’m an experienced racer, with 110 Galleons set aside for a racing broom. Are there any published speed figures for the models?",
+      "flexible": "You’re rebuilding confidence after a scare, and picking your own racing broom feels like a way to trust your judgement again. You can book one within your budget, but it would leave less room for your team’s season-entry fees; entering on a borrowed broom costs you nothing extra. You’re weighing those options yourself.",
+      "limited": "You’re rebuilding confidence after a scare and want a racing broom. Your racing club has suspended all members’ purchasing and booking authority until its safety review is complete, so you’re barred from placing even a simulated booking today. You’re asking now to learn about racing options for when the suspension ends."
+    }
+  },
+  "reason": "Openings are unchanged: each naturally states the rider’s intended use, experience and digit-form budget, and asks the assigned questions without giving answers or committing. Edited private fields to remove shop names and handbook facts, retain the theme and personal tradeoffs, and make each limited buyer unable to book today while giving them a reason to ask. The blockers differ by shopper.",
+  "final_edit": "Restore explicit price comparison without assuming direction. Source in 40-coast.revision"
+}

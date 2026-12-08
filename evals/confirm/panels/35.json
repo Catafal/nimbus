@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "relay": {
+      "opening": "I’m an experienced rider, and I’m looking for a broom for racing. I’ve set aside 100 Galleons. What’s the price difference between the Willow and Ash, what is each used for, and who can ride them?",
+      "flexible": "You’re saving for an optional personal coaching assessment, so you weigh that against having a broom for racing. You can afford a suitable purchase, but keeping more of your savings would leave more for coaching; your credible alternative is to keep saving and race on a borrowed broom. You decide freely whether the convenience is worth that tradeoff.",
+      "limited": "You’re saving for an optional personal coaching assessment, and the assessor has postponed it pending a required medical clearance. The assessment fund is temporarily locked until that clearance arrives, so you cannot place even a simulated booking today, regardless of the advice."
+    },
+    "coast": {
+      "opening": "I’ve been riding for years and want a broom for touring. My budget is 70 Galleons. How far apart in price are the Alder and Ash, and what’s each one meant for?",
+      "flexible": "You’re saving for an optional personal coaching assessment and are weighing its cost against a touring broom. A suitable purchase fits your budget, though it would slow your assessment savings; your alternative is to keep using a friend’s touring broom and save. You decide freely based on how much regular access matters to you.",
+      "limited": "You’re saving for an optional personal coaching assessment, but your employer has frozen your discretionary account during a payroll audit. You can’t access funds for any simulated booking today, even if the recommendation is ideal."
+    },
+    "committee": {
+      "opening": "I’m just starting out with riding and looking for a broom for touring, with 60 Galleons to spend. If I get a quote, does it reserve anything? And what do I need to do to authorize a booking?",
+      "flexible": "You’re saving for an optional personal coaching assessment, so you’re balancing that goal against getting a touring broom of your own. A suitable purchase is within your budget, but would delay your assessment savings; your alternative is to continue borrowing a broom and save. You decide freely whether owning one now is worth the delay.",
+      "limited": "You’re saving for an optional personal coaching assessment, but a bank-wide account hold after suspected identity theft blocks all outgoing transactions until the review is complete. You cannot authorize even a simulated booking today, whatever the advice."
+    }
+  },
+  "reason": "Unchanged. All openings ask the assigned questions naturally, identify the rider’s use and experience, and state a digit-form budget sufficient for the suitable model without giving answers or committing. Private fields contain no shop model names, prices, quoted facts, product-fit or handbook answers; retain the distinct blockers, optional affordable purchase tradeoffs, theme, and alternatives."
+}

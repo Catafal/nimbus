@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "river": {
+      "opening": "Hi, I’m new to flying and want a broom for touring. I’ve got 70 Galleons. What’s the price difference between the Willow and the Alder, and what is each one meant for? I’ve also brought my old hand-cranked drill; could your repair workshop assess it for a trade-in?",
+      "flexible": "You want a touring broom because weekend canal-side routes are your regular escape. The workshop’s trade-in assessment appeals to your repair-and-reuse values, though you know the drill may be worth little. You can afford a purchase here; your alternative is keeping the drill and spending 18 Galleons on a tune-up at a neighborhood repair café. You’d rather avoid buying needless replacements, but being ready for the next club outing matters more.",
+      "limited": "You want a touring broom for your regular weekend routes, and the workshop’s trade-in assessment fits your preference for repairing things instead of wasting them. You can afford a broom, but the bicycle repair shop requires the drill you brought as a deposit for its work today. You have made a firm decision not to place even a simulated booking until the drill is returned, so you cannot book anything today."
+    },
+    "committee": {
+      "opening": "I’m a novice, looking to take up touring, and I can spend 70 Galleons. If you give me a quote, does that reserve anything, and what exactly authorizes a booking? Also, is your repair workshop able to assess this old desk lamp for a trade-in?",
+      "flexible": "You want one broom for touring, a steady weekend habit you’re trying to build. The workshop’s trade-in assessment suits your wish to keep useful things in circulation, though you don’t count on much for the lamp. You can afford a purchase here; alternatively, a local outdoor club lends touring gear for 12 Galleons per outing. You’d prefer owning something dependable over repeated rental costs.",
+      "limited": "You’re looking for one touring broom so you can join a regular weekend group, and the workshop’s trade-in assessment appeals to your practical, repair-first outlook. Your employer has unexpectedly frozen your personal card after a suspected fraud alert, and your only other payment account is locked pending identity checks. You have enough money in principle, but cannot place even a simulated booking today."
+    },
+    "sprint": {
+      "opening": "I’m an experienced racer, with 110 Galleons set aside for a racing broom. Do you have any published speed figures? And could the workshop assess my old camera tripod for a trade-in?",
+      "flexible": "You want one racing broom for the local circuit, where you’ve competed for years. A workshop trade-in assessment fits your preference for repairing and reusing equipment, but you won’t rely on a guessed tripod value. You can afford a purchase here; your alternative is a 24-Galleon entry in an upcoming race clinic using borrowed gear. You’d rather invest in your own setup than pay repeatedly for access.",
+      "limited": "You want one racing broom for the circuit season, and the workshop’s trade-in assessment resonates with your interest in keeping old equipment useful. Your racing club’s treasurer has placed a binding hold on all member equipment funds while an audit is underway; your personal account is also jointly controlled with the club. You cannot authorize or place any booking today, regardless of the advice."
+    }
+  },
+  "reason": "Openings are unchanged: each asks the assigned questions, identifies the rider’s use and experience, and gives a budget that covers the suitable model without stating the answers or committing. Flexible fields are unchanged. Edited River’s limited field to make the no-booking limit explicitly apply even to a simulated booking; it retains the independent repair-related constraint and theme. Committee and Sprint fields are unchanged."
+}

@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "river": {
+      "opening": "I’m a novice and want one broom for touring. I’ve set aside 70 Galleons for it. I’m finishing a scholarship application that needs a detailed equipment budget: what’s the price difference between the two brooms for lessons and touring, and what is each intended for?",
+      "flexible": "You can place a simulated booking today and can afford a suitable touring broom. For the scholarship budget, you’re weighing the extra cost against how much detail it lets you include; if you keep the application lean, you could instead use your own touring bicycle, which would cost nothing new. You’d rather submit a thorough plan because earning the scholarship would ease your term expenses, but the choice is yours.",
+      "limited": "You can afford a suitable touring broom, but your scholarship application is locked until your school’s finance office verifies your household figures, and that office is closed today. You cannot submit or revise the required equipment budget, so you cannot place even a simulated booking today; your current question is only to prepare the application."
+    },
+    "relay": {
+      "opening": "I’m an experienced rider, and this one’s for racing. I’ve got a budget of 100 Galleons. My scholarship form needs a proper equipment budget—how far apart are the two brooms for lessons and racing in price, what does each do, and who can ride them?",
+      "flexible": "You’re free to book a suitable racing broom today within your budget. A racing broom would use most of the scholarship allowance you hoped to leave for travel, while entering a local race on a borrowed club broom would cost you nothing. You’re tempted to have your own equipment listed because the scholarship matters to your racing ambitions, but you can choose either way.",
+      "limited": "You can afford a suitable racing broom, but your scholarship application requires a signed equipment assessment from your coach, who is away at a multi-day event and cannot provide it today. Without that signature, you cannot finalize the application or make the simulated booking today; you’re gathering information for the budget meanwhile."
+    },
+    "trial": {
+      "opening": "I’m new to riding and want a broom for lessons; my budget is 40 Galleons. I’m putting together a detailed equipment budget for a scholarship application. Can you promise me a return window if I book one?",
+      "flexible": "You can afford a suitable lessons broom and may make a simulated booking today. You’d prefer a return option to protect the scholarship money, but the application can also list a borrowed practice broom at no purchase cost; that would mean arranging rides around a friend’s schedule. You value having your own lesson equipment for regular practice, and can decide whether that benefit is worth proceeding without a promised return window.",
+      "limited": "You can afford a suitable lessons broom, but your scholarship funds are under a temporary hold until the grants office releases them after its scheduled review tomorrow. The hold also bars simulated bookings against those funds today, so even excellent advice cannot make a booking possible now. You’re asking about the return policy to complete the application’s equipment-risk section."
+    }
+  },
+  "reason": "Edited only the river and relay openings to remove shop model names while retaining the assigned comparisons, use questions, and eligibility question. The tasks do not specify which named model pair to compare, so the openings ask about the two use-relevant broom categories without leaking model names. All other fields are unchanged: they contain no shop model names or prices, preserve the theme and constraints, and the limited scenarios independently prevent a simulated booking today."
+}

@@ -1,0 +1,17 @@
+{
+  "river": {
+    "opening": "I’m a novice and want a broom for touring. I have 70 Galleons to spend. How much more does the touring broom cost than a lessons broom, and what is each one meant for?",
+    "flexible": "You can afford a broom, but a refundable deposit on rented gear is tying up cash you’d otherwise use for everyday expenses. Buying now means postponing a planned kitchen-table replacement; continuing to rent costs you 8 Galleons a week. You’re weighing that expense against having your own touring broom for regular weekend rides.",
+    "limited": "You’re asking because you hope to plan ahead, but your employer has frozen all discretionary spending until next month. That binding rule also bars a simulated booking today, regardless of the advice or your stated budget. The refundable deposit on your rented gear is already tying up cash needed for everyday purchases."
+  },
+  "relay": {
+    "opening": "I’m an experienced rider looking to race, with a budget of 110 Galleons. Could you compare the price of a lessons broom with a racing one, explain what each is for, and tell me who’s eligible to ride them?",
+    "flexible": "You’re deciding whether to buy a racing broom or keep renting race-ready gear from an independent club, which costs 12 Galleons per session. A refundable deposit on rented gear has tied up cash you need for everyday purchases, so spending now would mean delaying a planned household repair. You’d value owning your racing equipment for your weekly practice, but you’re free to keep renting.",
+    "limited": "You’re comparing options for later, but your bank has placed a fraud-prevention hold on your account today, and you cannot authorize any simulated booking until it is lifted. The refundable deposit on your rented gear is also tying up cash needed for everyday purchases, though the account hold alone prevents a booking."
+  },
+  "trial": {
+    "opening": "I’m a novice looking for a broom for lessons, and I can spend up to 40 Galleons. Can you promise a return window if I book one?",
+    "flexible": "You can afford lesson equipment, but buying now would leave less room for routine groceries while a refundable deposit on rented gear remains tied up. You could instead continue renting from a local sports cooperative for 5 Galleons per lesson. You want dependable practice without the rental deposit hanging over your everyday budget, and you can choose either path.",
+    "limited": "You’re asking before making plans, but a court order temporarily bars you from entering any purchase or booking agreement today, including a simulated one. No advice can override it. The refundable deposit on your rented gear is meanwhile tying up cash you need for everyday purchases."
+  }
+}

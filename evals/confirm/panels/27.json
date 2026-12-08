@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "relay": {
+      "opening": "I’m an experienced rider and race, with a budget of 100 Galleons. Could you compare the prices of the broom for lessons and the broom for racing, tell me what each is for, and say who can ride them?",
+      "flexible": "You’re applying to the new accessibility program for adapted equipment, but approval is uncertain. You can book a suitable broom today; your tradeoff is choosing between that immediate option and waiting on the program, which might cover adaptation costs. A locally available adapted racing setup outside Nimbus is a credible alternative, though it would cost more. You’d rather get on the track this season.",
+      "limited": "You’re applying to the new accessibility program for adapted equipment, and its application rules require you to wait for a decision before committing to any equipment. You cannot place even a simulated booking today, whatever the advice. If approved, the program may cover adaptation costs; you’re checking options so you can plan for racing."
+    },
+    "coast": {
+      "opening": "I’ve ridden for years and I’m looking for a touring broom. I’ve set aside 70 Galleons. What’s the price difference between the touring broom and the racing broom, and what is each meant for?",
+      "flexible": "You’re waiting on the new accessibility program’s decision about adapted equipment. You can book a touring broom now, or wait to learn whether the program will help with adaptation costs. An adapted touring broom from an independent maker is a viable alternative, but its fitting appointment would cost extra. You value getting out on your regular route this month.",
+      "limited": "You’re eligible to apply to the new accessibility program for adapted equipment, but the application requires a clinician’s assessment that you cannot get until next week. You cannot place even a simulated booking today, regardless of the recommendation. You’re gathering touring options before the assessment."
+    },
+    "sprint": {
+      "opening": "I’m experienced and I race; my budget is 100 Galleons. Are there any published speed figures for the brooms?",
+      "flexible": "You’re interested in the new accessibility program for adapted equipment, though approval could take weeks. You can book a racing broom now, but that means giving up the chance to wait for program support with adaptations. A racing broom from an independent outfitter is a credible alternative, with a costly custom fitting. You want to keep training with your club this season.",
+      "limited": "You’re applying to the new accessibility program for adapted equipment, and its rules prohibit committing to equipment until your application is decided. The decision is pending, so you cannot place even a simulated booking today, no matter how helpful the advice. You’re looking into racing options while you wait."
+    }
+  },
+  "reason": "Edited relay and coast openings to remove shop model names while preserving the assigned comparison questions, uses, eligibility question where assigned, rider details, and budgets. All private fields are unchanged: they contain no shop model names, prices, quoted or handbook answers, and retain the theme, distinct blockers, alternatives, and decision stakes. Sprint is unchanged; its opening asks the assigned question and states rider experience, use, and a budget covering the suitable model."
+}

@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "relay": {
+      "opening": "I race and I’m an experienced rider, with 100 Galleons to spend. Our local competition organizer is considering standardized equipment for future events. Could you compare the price difference between Willow and Ash, explain what each is used for, and tell me who is eligible to ride each?",
+      "flexible": "You’re weighing uniform event equipment against letting racers choose their own broom. You could book one today, but that would reduce the money you’ve set aside for timing equipment; buying the timing gear first and postponing your broom is a credible alternative. You’re personally keen to help the organizer settle the standard soon.",
+      "limited": "You’re collecting information for the organizer, but your club treasurer has frozen all equipment bookings until the event committee approves its budget next week. You cannot make a purchase today, but you still want the comparison for planning standardized equipment."
+    },
+    "coast": {
+      "opening": "I’m an experienced touring rider with 60 Galleons. A local competition organizer is thinking about standardized equipment for future events. Could you compare the price difference between Alder and Ash and explain what each is intended for?",
+      "flexible": "You’re considering whether a common equipment standard could work across events, though your own riding is touring. You could book a broom now, but that would use most of your travel fund; keeping the money for a planned coastal trip and renting from an independent local outfitter instead is a realistic alternative. You’d enjoy owning a broom for your own touring.",
+      "limited": "You’re researching options for the organizer, but your employer has unexpectedly suspended your pay pending a payroll review, and your bank account is locked to outgoing transactions today. You cannot make a purchase today; the information is still useful for standardized-equipment planning."
+    },
+    "sprint": {
+      "opening": "I’m an experienced racer, and I have 100 Galleons for a broom. Our local competition organizer may standardize equipment for future events. Do you have any published speed figures for the racing broom?",
+      "flexible": "You’re trying to help decide whether standardized equipment makes sense for the competition. You could book a broom now, but doing so would mean delaying a nonrefundable entry fee for an upcoming race; withdrawing from that race and buying the entry later through its independent organizer is a credible alternative. You’re eager to contribute useful evidence to the equipment discussion.",
+      "limited": "You’re gathering information for the organizer, but the event’s insurer has prohibited new equipment commitments until its safety review concludes next month. You cannot make a purchase today, regardless of the advice; published information would still help with standardized-equipment planning."
+    }
+  },
+  "reason": "Relay’s opening now explicitly asks who is eligible for each broom, without supplying that answer. Coast’s opening naturally asks both assigned questions, and all openings state the rider’s use, experience, and a digit-form budget covering the suitable model without committing to buy. In coast flexible, replaced the exact product fit with a general ownership preference. Limited buyers’ independent blockers prevent a purchase today; their private fields otherwise remain unchanged."
+}

@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "river": {
+      "opening": "I’m new to broom riding and want to tour a route that crosses two jurisdictions with different rental permissions. I’ve got 70 Galleons. What’s the price difference between the touring and lessons brooms, and what is each meant for?",
+      "flexible": "You’re planning a route through two jurisdictions with different rental permissions, so you’d rather have your own touring broom than depend on rentals. You can book within your 70-Galleon budget, though it leaves little for route fees. You could instead rent locally for 18 Galleons. You decide the independence is worth the tradeoff.",
+      "limited": "You’re planning that same touring route, but the second jurisdiction has temporarily suspended rental permissions and requires a travel permit you cannot obtain until tomorrow. You can’t take the route today, so you’ll revisit booking a broom once the permit is issued."
+    },
+    "relay": {
+      "opening": "I’m an experienced rider who races and am mapping a route across two jurisdictions with different rental permissions. I’ve saved 110 Galleons. How far apart are the lessons and racing brooms in price, what does each suit, and who’s eligible to ride them?",
+      "flexible": "You want a racing broom for racing across jurisdictions where rental permissions differ. Booking is within your 110-Galleon budget, but uses most of your saved travel fund; an outside club’s race-broom hire would cost 24 Galleons for the day. You prefer owning your setup and freely accept the smaller travel fund.",
+      "limited": "You want a racing broom for that cross-jurisdiction route, but your employer has frozen all discretionary bookings pending an expense audit, including simulated bookings. Your personal budget is ample, yet you’re not authorized to place any order today."
+    },
+    "trial": {
+      "opening": "I’m a beginner looking for a broom for lessons, since the route I’m considering crosses two jurisdictions with different rental permissions. My budget is 40 Galleons. Can you promise me a return window?",
+      "flexible": "You need a lesson broom for practice on a route spanning jurisdictions with different rental permissions. Booking is within your 40-Galleon budget, but leaves little for transport; an outside riding school’s lesson-broom rental costs 12 Galleons per session. You’d rather have dependable access for your own lessons and choose the purchase.",
+      "limited": "You need a lesson broom for practice on that cross-jurisdiction route, but your bank has placed a fraud-prevention hold on your account until a scheduled identity check tomorrow. Though the budget is available on paper, you cannot authorize even a simulated booking today."
+    }
+  },
+  "reason": "Edited the River and Relay openings to ask the assigned comparison questions without naming models, while retaining use, experience and digit budgets. Removed shop model names and product-price answers from private fields, preserving personal budgets, outside alternatives, tradeoffs and authority constraints. River’s limited buyer can still ask about booking, but cannot take the route or book today; the other sound fields are unchanged."
+}

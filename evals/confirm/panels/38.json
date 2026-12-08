@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "relay": {
+      "opening": "I’m an experienced rider looking to race, with a budget of 100 Galleons. Could you compare the prices of the lesson and racing brooms, explain each broom’s intended use, and tell me who’s eligible to ride each?",
+      "flexible": "You’re weighing a Nimbus booking against the school equipment swap: the swap means giving up a Saturday morning to help sort gear, while a booking costs you none of that time. You can afford the booking either way. You’d rather keep your Saturday free because you’re preparing for a race.",
+      "limited": "You’re interested in the school swap, but your racing club has temporarily locked your equipment account while it checks a missing loaner. Its rule blocks any equipment booking today, including a simulated one."
+    },
+    "coast": {
+      "opening": "I’ve been riding for years and want a broom for touring; my limit is 70 Galleons. What’s the price gap between the touring and racing options, and what does each one do?",
+      "flexible": "You could book here, or take the school swap’s loaner for your touring route; the loaner costs no Galleons but requires you to return it after each outing. You’d prefer your own dependable booking because you’re planning several weekend tours, though the swap remains a real option.",
+      "limited": "You’re comparing choices because the school swap is relevant, but your school’s equipment coordinator has put all your gear access on hold until a scheduled inventory is finished tomorrow. That external hold prevents any booking today, even a simulated one."
+    },
+    "sprint": {
+      "opening": "I’m an experienced racer looking for a racing broom, with a budget of 95 Galleons. Are there any published speed figures for it?",
+      "flexible": "You can afford a Nimbus booking, but the school equipment swap offers a shared practice broom at no Galleon cost; using it means coordinating around other riders’ time slots. You’d rather have your own booking because a fixed practice schedule matters to you, though sharing is credible.",
+      "limited": "You’re asking while considering the school swap, but a parent or guardian must approve any equipment booking under your current school travel authorization, and they’re unreachable until tomorrow. Without that required consent, you cannot place even a simulated booking today."
+    }
+  },
+  "reason": "Revised all openings to ask the assigned questions without supplying answers or making a commitment, and stated budgets that cover each shopper’s intended model. Coast’s opening and 70-Galleon limit are unchanged. Removed the exact-fit claim from coast flexible and the unnecessary handbook-like qualification from relay limited; other private fields are unchanged."
+}

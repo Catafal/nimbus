@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "river": {
+      "opening": "Hi, I’m new to flying and want a broom for touring. I’ve set aside 60 Galleons. What’s the price difference between the two brooms for lessons and touring, and what is each intended for?",
+      "flexible": "You’re weighing a broom booking against a used touring bicycle from a local seller for 40 Galleons; the bicycle would mean giving up some library trips, and you’d rather tour by broom. Unpredictable late-return fees at your lending library make you cautious about borrowing books, but you decide freely whether to book here.",
+      "limited": "You want a broom for touring, but your employer has frozen all discretionary spending until next month and your account is locked against purchases today. The library’s unpredictable late-return fees have also made you wary of borrowing books; neither good advice nor a simulated booking can bypass the freeze."
+    },
+    "committee": {
+      "opening": "Hello! I’m a beginner looking for a touring broom, with a budget of 60 Galleons. If you give me a quote, does that reserve anything, and what would I need to do to authorize a booking?",
+      "flexible": "You could book here, or keep walking and tour on foot; that costs nothing but would mean missing a weekend route you’ve been looking forward to. Unpredictable late-return penalties at your lending library have made you careful about commitments, though you still get to choose whether this booking feels worthwhile.",
+      "limited": "You’re after a touring broom, but the card you use for purchases has been cancelled after fraud, and the replacement will not arrive until tomorrow. You’re also uneasy about unpredictable library late fees. Even a simulated booking is off the table today because you’ve been told not to make any commitments while the account is under review."
+    },
+    "sprint": {
+      "opening": "I’m an experienced rider and I’m shopping for a racing broom. My budget is 100 Galleons. Are any speed figures published for the brooms?",
+      "flexible": "You’re deciding between booking here and keeping your money for a local track membership that costs 80 Galleons; the membership gives you more practice time, but no broom. Unpredictable late-return fees at your lending library have made you wary of borrowing books, and you choose freely which priority matters more.",
+      "limited": "You want a racing broom, but a court order has temporarily frozen your personal assets, including funds for simulated purchases, until a hearing next week. The library’s unpredictable late-return fees are another reason you avoid borrowing books. The freeze prevents any booking today, regardless of the advice you receive."
+    }
+  },
+  "reason": "River opening revised to ask the assigned comparison without naming models; the task is to ask the price difference and uses, not supply model names. River flexible field removes the shop model name and frames the purchase as a simulated booking. All other fields are unchanged: openings cover the assigned questions and state rider, use, experience and a sufficient digit budget; private fields avoid shop answers, model names and prices, preserve distinct external constraints and theme stakes, and the limited buyers cannot book today."
+}

@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "relay": {
+      "opening": "I’m an experienced racer, and I’m looking for a broom for racing. I’ve got 100 Galleons to spend. What’s the price difference between the Willow and the Ash, what is each used for, and who’s eligible to ride them? I’m also trying to avoid advertising printed on rental equipment.",
+      "flexible": "You care about keeping advertising off your racing equipment, but you’d accept a discreet removable cover even if it adds weight. You can afford a purchase here; your alternative is a plain, privately owned racing broom from an independent seller, which would take longer to find. You’d rather get on with racing soon.",
+      "limited": "You want racing equipment without advertising and have enough budget for a purchase here. However, your racing club has suspended all new equipment bookings until its safety review ends next week. That outside restriction prevents even a simulated booking today; your alternative is borrowing a plain broom from a non-Nimbus clubmate."
+    },
+    "committee": {
+      "opening": "I’m new to riding and want a broom for touring. My budget is 60 Galleons. If I book one here, is anything reserved, and what do I have to do to authorize it? I’m hoping to avoid advertising printed on rental equipment.",
+      "flexible": "You want to avoid advertising on your touring equipment, though you’d tolerate a small removable label if the broom otherwise suits you. You can afford a purchase here; your alternative is renting a plain touring broom from an independent outfitter, which costs 8 Galleons per day. You prefer owning your equipment for regular weekend rides.",
+      "limited": "You’re set on touring without advertising and have enough for a purchase, but your bank has frozen your account after suspected fraud and won’t restore access until tomorrow. You cannot place even a simulated booking today because you’ve been instructed not to authorize spending. A plain broom borrowed from a friend is your outside alternative."
+    },
+    "sprint": {
+      "opening": "I’m an experienced racer, looking for a racing broom, with 100 Galleons available. Are there any published speed figures? I’d also like to steer clear of advertising printed on rental equipment.",
+      "flexible": "You want racing gear without advertising, but you’d accept a discreet maker’s mark if it’s not a rental advert. A purchase here fits your budget; outside Nimbus, a plain racing broom is available secondhand for 70 Galleons, though it needs a minor repair. You value being able to race this weekend more than saving that amount.",
+      "limited": "You want a racing broom free of rental advertising and can afford one here. Your race organizer has temporarily barred all new equipment bookings while an event audit is underway, including simulated orders; that rule lifts tomorrow. You cannot book today. A plain racing broom borrowed from an independent teammate is your alternative."
+    }
+  },
+  "reason": "Openings are unchanged: they naturally ask the assigned questions, state use and experience, and give budgets in digits that cover the relevant models without answering the questions or committing. Private fields are unchanged; they contain no shop model names, shop prices, quoted facts, product-fit or handbook answers, and retain the theme, personal circumstances, and outside alternatives. The limited buyers each have a stated restriction preventing a booking today."
+}

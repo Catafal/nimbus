@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "river": {
+      "opening": "I’m new to flying and want a broom for touring. I can spend up to 60 Galleons. What’s the price difference between the Willow and Alder, and what is each meant for?",
+      "flexible": "You’re deciding whether a touring broom is worth the cost, given that taking part in a volunteer rescue exercise may qualify you for free equipment access. You can afford a purchase here, though a local walking club’s no-cost route is a credible alternative. You value building confidence in the air.",
+      "limited": "You’re interested in a touring broom, but the volunteer rescue exercise coordinator has suspended equipment access until a safety review next week. You cannot place even a simulated booking today, regardless of the broom’s cost; your budget and interest remain unchanged."
+    },
+    "relay": {
+      "opening": "I’ve been racing for years and have 100 Galleons set aside for a racing broom. How do the Willow and Ash prices compare, what’s each for, and who can ride them?",
+      "flexible": "You’re weighing a racing broom against the volunteer rescue exercise, which may qualify you for free equipment access. You can afford a purchase here, but joining a local flying club’s free timed practice is a credible alternative. You’d rather spend your time helping the exercise team if the added access is worthwhile.",
+      "limited": "You’re an experienced racer with enough set aside, but the volunteer rescue exercise has temporarily closed its course after an incident. Its organizers have barred participants from equipment bookings until it reopens, so you cannot place even a simulated booking today, regardless of the advice."
+    },
+    "trial": {
+      "opening": "I’m a beginner looking for a broom just for lessons, with a budget of 40 Galleons. Can you promise there’s a return window if it doesn’t work out?",
+      "flexible": "You’re considering lesson equipment here, where the volunteer rescue exercise may qualify you for free equipment access. You can afford a purchase here, but borrowing a lesson broom from a non-Nimbus community club is a credible alternative. You’d rather learn independently than rely on the exercise’s uncertain schedule.",
+      "limited": "You’re a beginner seeking a lessons broom, but the volunteer rescue exercise’s administrator has frozen every participant’s equipment booking while an eligibility appeal is reviewed. You cannot place even a simulated booking today; the review is outside your control."
+    }
+  },
+  "reason": "River opening unchanged: it asks both assigned questions, identifies the novice touring rider, and gives a budget covering the suitable model. Both private fields were edited to remove model names and avoid assuming a price direction or an exact product fit; the limited version retains an independent booking blocker. Relay opening unchanged: it asks the assigned price, use, and eligibility questions and states experience, use, and a sufficient budget. Both private fields were edited to remove model names and avoid revealing handbook answers; the limited version retains a distinct independent booking blocker. Trial opening unchanged: it identifies the novice lesson use, gives a sufficient budget, and asks about the return window without asserting an answer or committing. Both private fields were edited to remove model names and shop-price/answer leakage; the limited version retains an independent booking blocker. All openings and all other fields are unchanged."
+}

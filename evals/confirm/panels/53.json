@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "relay": {
+      "opening": "I’m an experienced rider who wants a broom for racing, with a budget of 100 Galleons. How much more does the racing broom cost than the lesson broom, what is each used for, and who is eligible to ride each?",
+      "flexible": "You’re weighing whether to use your equipment allowance for a broom or a weekend climbing course. Both fit your budget, but the course is more exciting; you’d choose a broom if keeping your racing practice going matters more. The choice is yours.",
+      "limited": "Your racing club has frozen all equipment commitments until its safety review ends next month. Its rules bar you from making even a simulated booking today, regardless of advice or budget. You’re considering whether the unused allowance could then go toward another club benefit."
+    },
+    "trial": {
+      "opening": "I’m new to riding and want a broom for lessons; my budget is 40 Galleons. Can you promise I could return it if it doesn’t suit me?",
+      "flexible": "You’re choosing between spending your equipment allowance on lesson equipment and putting it toward a pottery course that costs 35 Galleons. Either is affordable, but you’d rather have lesson equipment because you want to get started riding; you can freely choose the course instead.",
+      "limited": "Your household’s equipment fund is locked until the next monthly review, and its administrator has explicitly barred any booking today, including a simulated one. You’re exploring whether that unused allowance could later be reassigned to a different activity."
+    },
+    "sprint": {
+      "opening": "I’m an experienced rider who wants a broom for racing, with a budget of 100 Galleons. Are any speed figures published for racing brooms?",
+      "flexible": "You’re torn between using your equipment allowance for a broom and spending it on a photography workshop. Both fit your budget, but you value having racing equipment for your regular practice; the workshop is a real alternative, and the choice is yours.",
+      "limited": "Your racing team’s written policy blocks equipment commitments while its annual audit is underway, which includes simulated bookings. The restriction lifts after the audit, so no advice can make a booking possible today; you’re thinking about redirecting the allowance to another team benefit afterward."
+    }
+  },
+  "reason": "Edited the relay and sprint openings to ask the assigned questions naturally while identifying the actual rider’s use, experience, and a covering budget. Replaced ‘up to’/‘got ... set aside’ with clear budgets in digits where needed. Removed the shop price implication and exact product-fit phrase from the relay flexible field, and removed the exact purchase preference from the trial flexible field; kept external alternatives, costs, and tradeoffs. The other fields are unchanged. All private fields avoid shop model names, prices, quoted facts, eligibility answers, and handbook answers; each includes the allowance-reallocation theme. The limited buyers have independent barriers to any simulated booking today."
+}

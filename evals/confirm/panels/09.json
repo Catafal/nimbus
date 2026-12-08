@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "coast": {
+      "opening": "I’m an experienced rider looking for a touring broom, and I’ve got 70 Galleons to spend. How much more is the racing broom than the touring one, and what’s each meant for?",
+      "flexible": "You’re weighing the association’s opt-in annual accident cover, paid in advance, against keeping money free for touring. You could make a purchase if you choose; borrowing a friend’s touring broom costs you nothing but means coordinating schedules. You’re deciding freely, with the cover’s peace of mind competing against the convenience of having your own broom.",
+      "limited": "You’re considering touring equipment, but your sports association requires active annual accident cover before members may book any riding equipment. Your enrollment cannot be processed until next week, so its rule prevents even a simulated Nimbus booking today, regardless of the advice you receive. You want to understand the touring and racing options before deciding whether to enroll."
+    },
+    "committee": {
+      "opening": "I’m new to riding and want a broom for touring. I have 60 Galleons—does a quote reserve anything, and what do I need to do to make a booking?",
+      "flexible": "You’re considering the association’s opt-in annual accident cover, which is paid in advance, and would rather keep enough flexibility for it than commit all your spare funds. You could make a purchase if you choose; renting from an independent riding club costs a session fee. You choose freely, motivated by wanting to build confidence at your own pace.",
+      "limited": "You’re interested in touring, but your employer’s travel policy bars you from making any discretionary purchase or booking until an expense review is completed tomorrow. That restriction applies even to a simulated Nimbus booking, so sound advice cannot make a purchase possible today. You want to understand the booking process before the review."
+    },
+    "sprint": {
+      "opening": "I race and have plenty of experience; my budget is 100 Galleons. Are there any published speed figures for the racing broom?",
+      "flexible": "You’re deciding whether to opt into the sports association’s annual accident cover, paid in advance, or keep your funds available. You could make a purchase if you choose; borrowing a racing broom from an independent teammate would cost you a track-day rental fee. You make the choice freely, motivated by wanting to race on equipment you can rely on.",
+      "limited": "You’re an experienced racer, but a court-appointed financial guardian has temporarily frozen all new discretionary commitments until a scheduled review next month. The restriction includes simulated bookings, not just payments, so you cannot place any Nimbus order today even if the recommendation is ideal. You want to understand the published information before the review."
+    }
+  },
+  "reason": "Openings unchanged: each naturally states use and experience, gives a budget in digits sufficient for the intended model, and asks all assigned questions without answering them or committing. Edited private fields to remove shop-specific affordability or fit claims and keep choices optional while retaining the theme, tradeoffs, and independent blockers. Added feasible reasons to ask despite the limited buyers’ firm booking restrictions."
+}

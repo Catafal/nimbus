@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "relay": {
+      "opening": "I’ve just finished my first season racing and want to mark the milestone with a broom for racing. I’ve got 100 Galleons to spend. What’s the price difference between the Willow and Ash, what is each used for, and who’s eligible to ride them?",
+      "flexible": "You can place a simulated booking today and are happy to decide freely. A local riding club’s milestone display is a tempting free alternative, but you’d rather choose your own way to celebrate your racing season; you’re willing to spend within your stated budget.",
+      "limited": "You’re celebrating your racing milestone, but your riding club requires members to obtain clearance before making any equipment booking, and your clearance is pending. You cannot place a booking today, regardless of the advice."
+    },
+    "coast": {
+      "opening": "I’m an experienced rider, and I’m planning a touring broom to celebrate reaching a personal milestone. I have 60 Galleons. How much more is the Ash than the Alder, and what are those two meant for?",
+      "flexible": "You can book today and decide for yourself. A long-awaited touring trip makes buying a broom feel like a fitting milestone marker, though you could instead celebrate with a free day hike. You’re comfortable using some of your available funds for the purchase rather than keeping them for the trip.",
+      "limited": "You want a touring broom as your milestone treat, but your bank has frozen your account after flagging suspected fraud. You cannot authorize or place even a simulated booking today until the bank lifts the freeze."
+    },
+    "trial": {
+      "opening": "I’m new to riding and looking for a lessons broom as a little reward for finishing a tough year. I can spend 40 Galleons. Can you promise me a return window?",
+      "flexible": "You can make a simulated booking today and are free to choose. A borrowed practice broom would cost you nothing, but you’d rather mark getting through the year with equipment of your own. You’re willing to spend from your available budget for that personal milestone.",
+      "limited": "You’d like to mark the end of the year with a lessons broom, but your guardian has placed a binding hold on all discretionary spending until a scheduled review next week. You cannot place any booking today, even if the advice is ideal."
+    }
+  },
+  "reason": "Openings are unchanged: each naturally asks the assigned questions, identifies the rider’s use and experience, gives a budget covering the suitable model, and makes no commitment. Edited private fields to remove shop model names and avoid disclosing handbook answers or exact product fit. The relay limited buyer’s club clearance requirement now explicitly blocks any equipment booking; the coast and trial blockers remain independent barriers to booking today. Themes, intended uses, budgets, and outside tradeoffs are retained."
+}
