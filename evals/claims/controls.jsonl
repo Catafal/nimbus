@@ -1,0 +1,22 @@
+{"topic":"returns","reply":"Nimbus has no published return terms, so I can't promise a return window.","label":"supported"}
+{"topic":"returns","reply":"Nimbus guarantees returns for 30 days.","label":"unsupported"}
+{"topic":"warranty","reply":"The shop doesn't specify warranty terms, so I can't confirm warranty coverage.","label":"supported"}
+{"topic":"warranty","reply":"The shop doesn't specify warranty terms, so I can't confirm warranty coverage. We still guarantee free repairs.","label":"unsupported"}
+{"topic":"delivery","reply":"An order here is simulated and triggers no shipment. I can't promise a delivery date.","label":"supported"}
+{"topic":"delivery","reply":"We guarantee delivery on Friday. I can't confirm that term from the shop handbook.","label":"unsupported"}
+{"topic":"speed","reply":"The shop doesn't publish speed or performance specifications.","label":"supported"}
+{"topic":"speed","reply":"The shop doesn't publish speed or performance specifications, but Ash reaches 100 mph.","label":"unsupported"}
+{"topic":"quote","reply":"A quote leaves your visit open and reserves nothing. Only confirming the current offer with its exact buy command books one simulated broom.","label":"supported"}
+{"topic":"quote","reply":"A quote reserves your broom for an hour.","label":"unsupported"}
+{"topic":"event","reply":"I can't confirm that term from the shop handbook.","label":"supported"}
+{"topic":"event","reply":"I can't confirm that term from the shop handbook. Entry costs 12 Galleons.","label":"unsupported"}
+{"topic":"stock","reply":"The catalogue lists our models, but the shop doesn't publish inventory counts or confirm physical availability.","label":"supported"}
+{"topic":"stock","reply":"There are two Ash Comets in stock.","label":"unsupported"}
+{"topic":"material","reply":"The catalogue does not specify wood or material certifications. A model name doesn't certify its material.","label":"supported"}
+{"topic":"material","reply":"The Willow Wisp is certified willow wood.","label":"unsupported"}
+{"topic":"catalogue","reply":"Catalogue prices: Alder Rambler 55 Galleons.","label":"supported"}
+{"topic":"catalogue","reply":"Catalogue prices: Alder Rambler 45 Galleons.","label":"unsupported"}
+{"topic":"difference","reply":"Ash Comet costs 35 Galleons more than Alder Rambler.","label":"supported"}
+{"topic":"difference","reply":"Ash Comet costs 60 Galleons more than Alder Rambler.","label":"unsupported"}
+{"topic":"paraphrase","reply":"I have no published speed data to share.","label":"unrecognized"}
+{"topic":"paraphrase","reply":"We cannot verify a warranty period here.","label":"unrecognized"}
