@@ -77,3 +77,20 @@ class Generalization(unittest.TestCase):
         self.assertEqual(private, client.private)
         self.assertTrue(all(set(t) == {"role","text"} for t in conversation))
         self.assertNotIn(client.criterion, private)
+
+    def test_seal_and_arms(self):
+        self.assertEqual(study.lock(), json.loads(study.SEAL.read_text()))
+        clients, rules, repeats = study.design("confirmation")
+        self.assertEqual(list(rules), ["answer-first", "P05"])
+        self.assertEqual(len(list(study.schedule(clients,rules,repeats))), 300)
+        with patch.object(study, "lock", return_value={}):
+            with self.assertRaises(ValueError):
+                study.design("confirmation")
+        with self.assertRaises(KeyError):
+            study.design("test")
+
+    def test_offline_calibration(self):
+        with patch("subprocess.run", side_effect=AssertionError("Unexpected inference")):
+            aa = study.execute("aa")
+        self.assertEqual(aa["arms"]["sham"]["visits"], 40)
+        self.assertTrue(aa["comparisons"]["sham"]["passed"])
