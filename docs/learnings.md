@@ -2,6 +2,8 @@
 
 ## 2026-12-08
 
+- **Separate qualification from demand.** G02 earned 1,040 G more on unseen visits but booked 15 G less in gross value. Five wins on repeated sweeps still represent only five purchasing families. [V07](../evals/intent/REPORT.md#hidden-validation-verdict)
+
 - **Check the buyer’s allowed goals.** The V06 buyer could start with lessons, yet the scorer accepted only a touring broom. Distinguish an explicit decision to switch from a question about another product. [Four flagged bookings](../evals/repeat/REPORT.md#why-validation-stayed-closed)
 
 - **Check input order before declaring a winner.** G01 and G02 agreed on all 60 outcomes. Reversing their order reversed the selection. Declare a tie rule before the next comparison. [Claim audit](../evals/claims/REPORT.md)

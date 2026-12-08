@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added buyer-only intent evidence and completed 900 development and 300 validation conversations. Retained answer-first. [V07](evals/intent/REPORT.md) · [PR #27](https://github.com/Catafal/nimbus/pull/27)
+
 - Completed 900 fresh development conversations. Kept answer-first and all validation buyers unused. [V06](evals/repeat/REPORT.md) · [PR #26](https://github.com/Catafal/nimbus/pull/26)
 
 - Checked complete seller replies against approved shop language and transaction state. Replayed V02–V05 and documented the G01/G02 tie. [Report](evals/claims/REPORT.md) · [PR #25](https://github.com/Catafal/nimbus/pull/25)

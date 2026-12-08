@@ -83,3 +83,7 @@ The [claim replay](../evals/claims/REPORT.md) left G01 and G02 tied buyer by buy
 ## 8 December 2026 · After V06
 
 [Five sweeps](../evals/repeat/REPORT.md) produced no safe nominee. Next test how a buyer changes goals, including explicit switches, exploratory questions and ambiguity. Align the allowed products with that behavior and prevent simultaneous set and clear operations on one field. Repeat development with frozen checks before opening the 30 unused validation profiles.
+
+## 8 December 2026 · After hidden validation
+
+[V07](../evals/intent/REPORT.md#hidden-validation-verdict) used the one-use validation roster. Retain answer-first. A transfer study needs more independently authored purchasing contexts and a predeclared precision target. Keep the seller fixed, the five used validation families out of selection, and the set/clear conflict and post-refusal prompts in separate regression work.
