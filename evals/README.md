@@ -1,6 +1,6 @@
 # Nimbus evaluations
 
-Use the [buyer authority checker](veto/REPORT.md) for new paired development comparisons. Replay the historical veto audit with `python3 -m evals.veto.replay`.
+Use the [combined seller claim and buyer authority checker](claims/REPORT.md) for new paired development comparisons. Replay it with `python3 -m evals.claims.replay`. The [authority-only diagnostic](veto/REPORT.md) remains available. Replay the historical veto audit with `python3 -m evals.veto.replay`.
 
 Use `make check` for offline regression tests and saved-evidence checks. Use the evaluation suites below to measure the clerk. [Reports and experiment history](reports/README.md) · [Agent setup](../docs/agent.md)
 
