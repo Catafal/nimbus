@@ -1,5 +1,7 @@
 # Evaluation reports and experiment history
 
+**Buyer veto retrospective** · [Decision and metrics](../veto/REPORT.md) · [Disputes and remaining claims](../veto/audit.json). Reuses 1,475 outcomes and adds no visits to the ledger.
+
 [Decision history and trade-offs](../../docs/decisions.md)
 
 The [evaluation guide](../README.md) explains how to run the suites. The [roadmap](../../docs/roadmap.md) shows what to try next.
