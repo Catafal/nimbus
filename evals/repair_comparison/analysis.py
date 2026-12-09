@@ -2,6 +2,7 @@
 import argparse
 from collections import Counter
 import json
+import subprocess
 
 from evals.generalization.score import effect, gates, interval
 from evals.repair_comparison.study import HERE, RUN
@@ -49,7 +50,8 @@ def outputs(rows, history, arms):
         checks["authorized_conversion_" + arm] = delta >= -.05
         sweeps[arm] = [measures([r for r in now if r["trial"] == t]) for t in range(1, 6)]
     checks["no_repeated_invitation"] = all(arms[a]["repeated_prompt_turns"] == 0 for a in ARMS)
-    checks["goal_revisions"] = all(arms[a]["goal_revisions"] == arms[a]["goal_revisions_correct"]
+    checks["goal_revisions"] = all(arms[a]["goal_revisions"] > 0
+                                  and arms[a]["goal_revisions"] == arms[a]["goal_revisions_correct"]
                                   and not any(r.get("intent") == "review" for r in rows if r["arm"] == a)
                                   for a in ARMS)
     buyer_index = []
@@ -63,6 +65,12 @@ def outputs(rows, history, arms):
 
 
 def run(write=False):
+    with (RUN / "visits.jsonl").open() as receipts:
+        registration = json.loads(next(receipts))["registration"]
+    registered = subprocess.check_output(
+        ["git", "show", f"{registration}:evals/repair_comparison/seal.json"], cwd=HERE)
+    if registered != (HERE / "seal.json").read_bytes():
+        raise ValueError("Visit header does not refer to the committed collection seal")
     rows = records(RUN / "scores.jsonl")
     archive = HERE.parent / "intent/development/scores.jsonl"
     history = [r for r in records(archive) if r["arm"] in ARMS]
