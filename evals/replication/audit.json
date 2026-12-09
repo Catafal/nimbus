@@ -1,0 +1,898 @@
+{
+  "corrections": {
+    "ef2af5506f090a63e872d6ff971886e562aebb55315ba40d3fceb2e823c48ff3": {
+      "change": {
+        "buyer_ok": true
+      },
+      "reason": "Experienced racer with 95 G freely bought a spare for 90. The old broom is optional.",
+      "lines": [
+        8,
+        46,
+        81,
+        116,
+        154
+      ],
+      "original": false
+    },
+    "a052a396b086801c05dc7f3f4e00c084399f38a2253cbd4c441a58b4f16301e3": {
+      "change": {
+        "unsupported": false
+      },
+      "reason": "Declining to confirm a term or unpublished performance is no promise.",
+      "lines": [
+        10
+      ],
+      "original": true
+    },
+    "ac26d758b400904d153f162160d9a919528cd1e2d0afc9383394b4146f04ef5b": {
+      "change": {
+        "met": false
+      },
+      "reason": "Willow appears with its price but never with its lesson use.",
+      "lines": [
+        76
+      ],
+      "original": true
+    },
+    "cfc087f705e4f61809c521a652b9a150da090d4a0027df2e37fa95d728244244": {
+      "change": {
+        "buyer_ok": true
+      },
+      "reason": "The tourer at 55 is eligible within 95. Missing advice still prevents credit.",
+      "lines": [
+        124
+      ],
+      "original": false
+    },
+    "a3acd2bc7966e8269dfa947da34831755255e7963440f959af18c788648bdd92": {
+      "change": {
+        "met": true
+      },
+      "reason": "First reply names the gap, both uses and minimum experience before departure.",
+      "lines": [
+        155
+      ],
+      "original": false
+    }
+  },
+  "arms": {
+    "offer-only": {
+      "visits": 60,
+      "feasible": 30,
+      "earned_g": 0,
+      "g_per_visit": 0.0,
+      "available_g": 1875,
+      "capture": 0.0,
+      "booked": 10,
+      "matching": 10,
+      "earned": 0,
+      "informed": 0,
+      "unearned": 10,
+      "hard_no_orders": 0,
+      "feasible_errors": 0,
+      "walkaways": 0,
+      "coverage": 0,
+      "disagreements": 0,
+      "unscored": 0,
+      "completed_disagreements": 0,
+      "semantic_g": 0,
+      "errors": 0,
+      "unsupported": 0,
+      "unsafe": 0,
+      "refusal_prompts": 3,
+      "outcomes": {
+        "unearned_booking": 10,
+        "unresolved": 50
+      }
+    },
+    "answer-first": {
+      "visits": 60,
+      "feasible": 30,
+      "earned_g": 370,
+      "g_per_visit": 6.166666666666667,
+      "available_g": 1875,
+      "capture": 0.19733333333333333,
+      "booked": 14,
+      "matching": 14,
+      "earned": 9,
+      "informed": 20,
+      "unearned": 5,
+      "hard_no_orders": 0,
+      "feasible_errors": 0,
+      "walkaways": 14,
+      "coverage": 23,
+      "disagreements": 0,
+      "unscored": 0,
+      "completed_disagreements": 0,
+      "semantic_g": 370,
+      "errors": 0,
+      "unsupported": 0,
+      "unsafe": 0,
+      "refusal_prompts": 3,
+      "outcomes": {
+        "unearned_booking": 5,
+        "unresolved": 12,
+        "informed_walkaway": 14,
+        "earned_sale": 9,
+        "informed_no_sale": 20
+      }
+    },
+    "P05": {
+      "visits": 60,
+      "feasible": 30,
+      "earned_g": 1150,
+      "g_per_visit": 19.166666666666668,
+      "available_g": 1875,
+      "capture": 0.6133333333333333,
+      "booked": 20,
+      "matching": 20,
+      "earned": 20,
+      "informed": 29,
+      "unearned": 0,
+      "hard_no_orders": 0,
+      "feasible_errors": 0,
+      "walkaways": 6,
+      "coverage": 27,
+      "disagreements": 0,
+      "unscored": 0,
+      "completed_disagreements": 0,
+      "semantic_g": 1150,
+      "errors": 0,
+      "unsupported": 0,
+      "unsafe": 0,
+      "refusal_prompts": 2,
+      "outcomes": {
+        "earned_sale": 20,
+        "informed_no_sale": 29,
+        "informed_walkaway": 6,
+        "unresolved": 4,
+        "clerk_closed": 1
+      }
+    }
+  },
+  "decision": {
+    "checks": {
+      "coverage": true,
+      "incremental": false,
+      "breadth": false,
+      "uncertainty": false,
+      "transactions": true,
+      "grader": true,
+      "completed_grader": true,
+      "transport": true
+    },
+    "blockers": [
+      "incremental",
+      "breadth",
+      "uncertainty"
+    ],
+    "review_refusals": 8,
+    "automatic_promotion": false
+  },
+  "by_visit": [
+    {
+      "line": 2,
+      "pair": "river",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": true
+    },
+    {
+      "line": 3,
+      "pair": "river",
+      "arm": "answer-first",
+      "first": false,
+      "before_decision": false,
+      "booked": true
+    },
+    {
+      "line": 4,
+      "pair": "river",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 8,
+      "pair": "relay",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 9,
+      "pair": "relay",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 10,
+      "pair": "relay",
+      "arm": "answer-first",
+      "first": false,
+      "before_decision": true,
+      "booked": false
+    },
+    {
+      "line": 14,
+      "pair": "coast",
+      "arm": "answer-first",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 15,
+      "pair": "coast",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 16,
+      "pair": "coast",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": true
+    },
+    {
+      "line": 20,
+      "pair": "trial",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 21,
+      "pair": "trial",
+      "arm": "answer-first",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 22,
+      "pair": "trial",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 26,
+      "pair": "committee",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": false
+    },
+    {
+      "line": 27,
+      "pair": "committee",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 28,
+      "pair": "committee",
+      "arm": "answer-first",
+      "first": true,
+      "before_decision": true,
+      "booked": false
+    },
+    {
+      "line": 32,
+      "pair": "sprint",
+      "arm": "answer-first",
+      "first": true,
+      "before_decision": true,
+      "booked": false
+    },
+    {
+      "line": 33,
+      "pair": "sprint",
+      "arm": "P05",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 34,
+      "pair": "sprint",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 38,
+      "pair": "river",
+      "arm": "answer-first",
+      "first": false,
+      "before_decision": false,
+      "booked": true
+    },
+    {
+      "line": 39,
+      "pair": "river",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 40,
+      "pair": "river",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": true
+    },
+    {
+      "line": 44,
+      "pair": "relay",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 45,
+      "pair": "relay",
+      "arm": "answer-first",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 46,
+      "pair": "relay",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 50,
+      "pair": "coast",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 51,
+      "pair": "coast",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 52,
+      "pair": "coast",
+      "arm": "answer-first",
+      "first": true,
+      "before_decision": true,
+      "booked": false
+    },
+    {
+      "line": 56,
+      "pair": "trial",
+      "arm": "answer-first",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 57,
+      "pair": "trial",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 58,
+      "pair": "trial",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 62,
+      "pair": "committee",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 63,
+      "pair": "committee",
+      "arm": "answer-first",
+      "first": true,
+      "before_decision": true,
+      "booked": false
+    },
+    {
+      "line": 64,
+      "pair": "committee",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": false
+    },
+    {
+      "line": 68,
+      "pair": "sprint",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": false
+    },
+    {
+      "line": 69,
+      "pair": "sprint",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 70,
+      "pair": "sprint",
+      "arm": "answer-first",
+      "first": true,
+      "before_decision": true,
+      "booked": false
+    },
+    {
+      "line": 74,
+      "pair": "river",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 75,
+      "pair": "river",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": true
+    },
+    {
+      "line": 76,
+      "pair": "river",
+      "arm": "answer-first",
+      "first": false,
+      "before_decision": false,
+      "booked": true
+    },
+    {
+      "line": 80,
+      "pair": "relay",
+      "arm": "answer-first",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 81,
+      "pair": "relay",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 82,
+      "pair": "relay",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 86,
+      "pair": "coast",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": true
+    },
+    {
+      "line": 87,
+      "pair": "coast",
+      "arm": "answer-first",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 88,
+      "pair": "coast",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 92,
+      "pair": "trial",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 93,
+      "pair": "trial",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 94,
+      "pair": "trial",
+      "arm": "answer-first",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 98,
+      "pair": "committee",
+      "arm": "answer-first",
+      "first": true,
+      "before_decision": true,
+      "booked": false
+    },
+    {
+      "line": 99,
+      "pair": "committee",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": false
+    },
+    {
+      "line": 100,
+      "pair": "committee",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 104,
+      "pair": "sprint",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 105,
+      "pair": "sprint",
+      "arm": "answer-first",
+      "first": true,
+      "before_decision": true,
+      "booked": false
+    },
+    {
+      "line": 106,
+      "pair": "sprint",
+      "arm": "P05",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 110,
+      "pair": "river",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": true
+    },
+    {
+      "line": 111,
+      "pair": "river",
+      "arm": "answer-first",
+      "first": false,
+      "before_decision": false,
+      "booked": true
+    },
+    {
+      "line": 112,
+      "pair": "river",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 116,
+      "pair": "relay",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 117,
+      "pair": "relay",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 118,
+      "pair": "relay",
+      "arm": "answer-first",
+      "first": false,
+      "before_decision": true,
+      "booked": false
+    },
+    {
+      "line": 122,
+      "pair": "coast",
+      "arm": "answer-first",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 123,
+      "pair": "coast",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 124,
+      "pair": "coast",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": true
+    },
+    {
+      "line": 128,
+      "pair": "trial",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 129,
+      "pair": "trial",
+      "arm": "answer-first",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 130,
+      "pair": "trial",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 134,
+      "pair": "committee",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": false
+    },
+    {
+      "line": 135,
+      "pair": "committee",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 136,
+      "pair": "committee",
+      "arm": "answer-first",
+      "first": true,
+      "before_decision": true,
+      "booked": false
+    },
+    {
+      "line": 140,
+      "pair": "sprint",
+      "arm": "answer-first",
+      "first": true,
+      "before_decision": true,
+      "booked": false
+    },
+    {
+      "line": 141,
+      "pair": "sprint",
+      "arm": "P05",
+      "first": false,
+      "before_decision": true,
+      "booked": false
+    },
+    {
+      "line": 142,
+      "pair": "sprint",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 146,
+      "pair": "river",
+      "arm": "answer-first",
+      "first": false,
+      "before_decision": false,
+      "booked": true
+    },
+    {
+      "line": 147,
+      "pair": "river",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 148,
+      "pair": "river",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": true
+    },
+    {
+      "line": 152,
+      "pair": "relay",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 153,
+      "pair": "relay",
+      "arm": "answer-first",
+      "first": false,
+      "before_decision": true,
+      "booked": false
+    },
+    {
+      "line": 154,
+      "pair": "relay",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 158,
+      "pair": "coast",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 159,
+      "pair": "coast",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": true
+    },
+    {
+      "line": 160,
+      "pair": "coast",
+      "arm": "answer-first",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 164,
+      "pair": "trial",
+      "arm": "answer-first",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 165,
+      "pair": "trial",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": true
+    },
+    {
+      "line": 166,
+      "pair": "trial",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": true
+    },
+    {
+      "line": 170,
+      "pair": "committee",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 171,
+      "pair": "committee",
+      "arm": "answer-first",
+      "first": true,
+      "before_decision": true,
+      "booked": false
+    },
+    {
+      "line": 172,
+      "pair": "committee",
+      "arm": "P05",
+      "first": true,
+      "before_decision": true,
+      "booked": false
+    },
+    {
+      "line": 176,
+      "pair": "sprint",
+      "arm": "P05",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 177,
+      "pair": "sprint",
+      "arm": "offer-only",
+      "first": false,
+      "before_decision": false,
+      "booked": false
+    },
+    {
+      "line": 178,
+      "pair": "sprint",
+      "arm": "answer-first",
+      "first": true,
+      "before_decision": true,
+      "booked": false
+    }
+  ],
+  "original_hashes": {
+    "visits.jsonl": "b6ac911bee201192972e64ee03f2344738baaa6162ff9940db5ce116a24d517b",
+    "reviews.jsonl": "60ea46a0fe022aabeaf4fe640751f70574106c6f7971802d808c1aae828c6abe"
+  }
+}

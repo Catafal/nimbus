@@ -1,5 +1,7 @@
 # Evaluation reports and experiment history
 
+[Decision history and trade-offs](../../docs/decisions.md)
+
 The [evaluation guide](../README.md) explains how to run the suites. The [roadmap](../../docs/roadmap.md) shows what to try next.
 
 **Retrospective through X08** · [Ranked opportunities](../analyst/REPORT.md) · [Loss ledger](../analyst/losses.jsonl) · [Archive coverage](../analyst/inventory.json) · [PR #16](https://github.com/Catafal/nimbus/pull/16). Reuses published scores without adding visits to the experiment ledger.
@@ -24,6 +26,7 @@ The [evaluation guide](../README.md) explains how to run the suites. The [roadma
 | [X11 and X12](../evolution/search/REPORT.md) | Isolate comparison behavior and research access. | X11 seeded search. The research advantage depended on one opening. |
 | [X13 · Search](../evolution/search/ANCESTRY.md) · [Confirmation](../evolution/search/REPORT.md#selection-and-confirmation) | Match nine proposals and 90 visits per method. | P05 led on selection. Confirmation +4.50 G/visit with an interval crossing zero. Keep answer-first. |
 | [V02 · Buyer sensitivity](../sensitivity/REPORT.md) · [PR #20](https://github.com/Catafal/nimbus/pull/20) | Audit confirmation and vary advice on 12 new profiles over five sweeps. | Provider errors interrupted 137/180 visits. Keep answer-first and freeze P05 until measurement is reliable. |
+| [V03 · Replication](../replication/REPORT.md) · [PR #21](https://github.com/Catafal/nimbus/pull/21) | Lower concurrency, calibrate each disclosure and repeat all visits. | Zero provider errors. Four additional bookings came from one opening. Preserve both scores and defer selection. |
 
 Publish each new report beside the suite that produced it and add it to this index. Record the seller revision, PR, hypothesis, change, evaluation settings, linked receipts, gains, regressions and decision to keep, revise or drop the change. Label any change to the buyer or scorer so the report can distinguish it from a seller change.
 
