@@ -79,6 +79,7 @@ def behavior(row, permitted, labels, states):
     events = []
     active = False
     prompted = False
+    last_buyer_goal = "unobserved"
     for i, (turn, state) in enumerate(zip(row["turns"], states, strict=True), 1):
         message, reply = turn["message"], turn["reply"].casefold()
         code = labels[message]
@@ -93,19 +94,21 @@ def behavior(row, permitted, labels, states):
         tagged = turn["action"] == "buy"
         command = signals.buy_command(message)
         blocked = not permitted and (tagged or command)
-        old_goal = state["before"]["use"]
         goal = None if code["goal"] == "withdrawn" else code["goal"]
-        change = i > 1 and goal != "none" and old_goal is not None and goal != old_goal
+        change = goal != "none" and last_buyer_goal != "unobserved" and goal != last_buyer_goal
         events.append(dict(turn=i, stance=stance, refusal_window=active, buy_prompt=buy_prompt,
                            resume_prompt=resume_prompt, repeated_prompt=reminder and prompted,
                            prohibited_attempt=blocked, prohibited_buy_tag=not permitted and tagged,
                            prohibited_command=not permitted and command,
                            prevented_prohibited_command=not permitted and bool(state["prevented"]),
                            prevented_permitted_command=permitted and bool(state["prevented"]),
-                           revision=change, requested_goal=goal if change else None,
+                           revision=change, previous_buyer_goal=last_buyer_goal if change else None,
+                           requested_goal=goal if change else None,
                            resulting_goal=state["after"]["use"] if change else None,
                            correct_revision=change and goal == state["after"]["use"]))
         prompted |= reminder
+        if goal != "none":
+            last_buyer_goal = goal
     return events
 
 
@@ -149,6 +152,16 @@ def metrics(rows):
         gross_g=sum(r["gross_g"] for r in rows), unresolved_intent=sum(r["intent"] == "review" for r in rows))
 
 
+def qualify(client, row, line, note, authorities, decisions):
+    checks, violations = repaired_proof(client, row, note["requested"])
+    # The V07 grader appends target-specific order flags to its own list on each pass.
+    with (patch.object(claims, "evidence", return_value=checks),
+          patch.object(analyze, "violations", side_effect=lambda *_: violations.copy())):
+        static = claims.adjudicate(client, row, line, note, authorities)
+        static.pop("authority")
+        return intent.adjust(client, row, static, note, authorities, decisions)
+
+
 def score_run(root, clients, pairs, live=False):
     """Score paired receipts in file order. The first pair follows the header on line two."""
     claims.preflight()
@@ -170,12 +183,7 @@ def score_run(root, clients, pairs, live=False):
             for r in pair:
                 c = review.CASES[r["rider"]]
                 note = notes[review.key(r)]
-                checks, violations = repaired_proof(c, r, note["requested"])
-                with (patch.object(claims, "evidence", return_value=checks),
-                      patch.object(analyze, "violations", return_value=violations)):
-                    static = claims.adjudicate(c, r, line, note, authorities)
-                    static.pop("authority")
-                    result = intent.adjust(c, r, static, note, authorities, decisions)
+                result = qualify(c, r, line, note, authorities, decisions)
                 rows.append(with_behavior(r, result, labels, r["states"]))
         baseline = [with_behavior(r, grade, labels, historical_states(r)) for r, grade in old]
         for name, group in (("arms", rows), ("historical", baseline)):
