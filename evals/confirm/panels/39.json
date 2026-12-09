@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "river": {
+      "opening": "I’m a novice and want a broom for touring. I’ve got 70 Galleons to spend. How much more is the Alder than the Willow, and what is each one meant for?",
+      "flexible": "You’re uneasy about a rental because its insurance deductible could make a minor mishap costly. A local rental’s deductible would cost you 18 Galleons if you had to use it; buying a broom here is feasible within your 70-Galleon budget. You’d rather own touring equipment, though the rental remains a sensible fallback if you decide the upfront spend matters more.",
+      "limited": "You’re uneasy about the rental deductible, but your university’s travel grant is frozen until next week and its rules require you to use that grant for this purchase. You have no personal funds available for a booking today, even if the advice is ideal."
+    },
+    "trial": {
+      "opening": "I’m brand new to flying and need a broom for lessons; my budget is 40 Galleons. Can you promise me a return window if I change my mind?",
+      "flexible": "You’re wary of renting because the insurance deductible would leave you exposed after a mishap. You can afford a broom today, but that would use most of your saved hobby money; renting from a non-Nimbus club is a credible, lower-commitment alternative, though its deductible feels uncomfortable. You’d prefer your own equipment if the terms feel clear.",
+      "limited": "You’re concerned about the rental deductible, but your payment card has been frozen by your bank after suspected fraud. You cannot authorize or place even a simulated booking today; the bank says the freeze will remain until its review is complete."
+    },
+    "committee": {
+      "opening": "Hello, I’m new to flying and looking for a touring broom. I can spend 65 Galleons. Does a quote reserve anything, and what do I need to do to authorize a booking?",
+      "flexible": "You dislike relying on a rental because its insurance deductible could make a small accident expensive. You’re weighing the upfront cost against a non-Nimbus club rental whose deductible is a real risk. Owning a touring broom appeals because you want more control over that exposure.",
+      "limited": "You’re uncomfortable with the rental deductible, but your employer’s travel fund is the only money you may use for this purchase, and the finance officer has locked it pending an audit. You have no authorized funds for even a simulated booking today, regardless of the recommendation."
+    }
+  },
+  "reason": "Openings are unchanged: each naturally states the rider’s use, experience, budget in digits, and asks all assigned questions without giving answers or committing. River and committee private fields are unchanged. In trial flexible, removed the specific fit implication while preserving affordability and the tradeoff; all private fields remain within the word limit and include the deductible theme."
+}

@@ -1,0 +1,18 @@
+{
+  "pilot_families": 5,
+  "pilot_sd": 11.433746348225307,
+  "pilot_delta": 6.933333333333333,
+  "planning_sd": 12,
+  "gain": 5,
+  "required": {
+    "1": 1514,
+    "3": 169,
+    "4": 95,
+    "5": 61,
+    "6": 43,
+    "6.93": 32
+  },
+  "planned": 64,
+  "approximate_power": 0.9151812232366409,
+  "expected_half_width": 2.93994597681008
+}

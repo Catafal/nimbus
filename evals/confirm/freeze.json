@@ -1,0 +1,22 @@
+{
+  "prompts": {
+    "answer-first": "d41265ac815dae917172c349ab666a45c949bbcf4cd774cf15ec2b7bef566213",
+    "G02": "742c005deb9a50866071afc714b1279c96e6c62e053bffd31848d7a8d1f05583"
+  },
+  "production": "ffed88d0fa7412f4d839b7e17e15e6fec5275cdf7ecffcfad9f5dfc56b8b66e5",
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "files": {
+    "contexts.txt": "89a92bf80cf2ec04642bae5fdfc433281e17d49819f147cf07f72ed18a2e8b3f",
+    "panel.py": "b51cd51bae2914d99e7f3c2552254f7680dec0dfdfc95853580985b7cff496d3",
+    "power.py": "3cbb0ee7b39716bd026f2445940f4da2cdc8a54a02db2b24b606660bea18f9fa",
+    "plan.md": "f172ba52506b94cdc12fc47c7ab968e6a265d00e69e34a84966d94135cafb24b",
+    "../generalization/quality.py": "792552eb5a3e5c94fcdfe10c8e66c88250de350290b39c018ae449c0cadd0953",
+    "../generalization/screen.py": "bd5d8bb3cef43b5dc84dab292e9e45e050336f0ad8229db3473d6ab1f69cf85c",
+    "../generalization/population.py": "2dc919642a64d4641c60b93d1f714e062946af6f6334bf07ca0193256878ce21",
+    "../generalization/G02.json": "b18f2b40a3ff6d8ac5195c0b2b03c8e066001b9c7750431242013c0848b77697",
+    "../intent/nomination.json": "daeb3975f8258a8a16d1c0ed9d533a5d6ddf996afb0089baa4635e13a831af71",
+    "../repeat/seal.json": "c0790c9db479d9ac33e469a7283a044d658a69287a8f9e94d06b01e57f2d4678",
+    "../../docs/ontology.md": "ee5e66b63be0a09a83bdbfdd23e66cb7d382919c5af63c8925a17745c022a82d"
+  }
+}

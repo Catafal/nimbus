@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "river": {
+      "opening": "I’m just getting into flying and looking for a broom for touring, with 70 Galleons to spend. What’s each broom—Willow and Alder—designed for, and how much do they differ in price?",
+      "flexible": "You’re comparing ownership with a prepaid rental subscription whose refundability ends with its first booking. You’d rather own touring equipment, but the subscription’s lower upfront cost is tempting. You can afford a purchase here and decide for yourself; renting from an independent flying club is your alternative. You’re motivated by having your own broom for regular outings.",
+      "limited": "You’re considering ownership alongside a prepaid rental subscription whose refundability ends with its first booking. Its provider has suspended your account pending a review, and your funds are locked until that review ends. You can’t place even a simulated booking today, regardless of the advice you receive."
+    },
+    "trial": {
+      "opening": "Hi! I’m a beginner looking for a broom for lessons, with a 40-Galleon budget. If I buy one, can you promise I’ll be able to return it within a certain time?",
+      "flexible": "You’re weighing ownership against a prepaid rental subscription whose refundability ends with its first booking. You can afford a purchase here, but you’d give up the subscription’s flexibility. A local flying school’s pay-as-you-go equipment hire is a credible alternative. You’d like your own equipment because scheduled practice helps you stick with learning.",
+      "limited": "You’re considering ownership alongside a prepaid rental subscription whose refundability ends with its first booking, but your bank has frozen your card after suspected fraud. The freeze blocks any simulated booking today, even if the advice is ideal; you cannot use another payment method for this visit."
+    },
+    "committee": {
+      "opening": "I’m new to flying and want a broom for touring; my limit is 70 Galleons. Does a quote reserve one for me, and what would I need to do to authorize a booking?",
+      "flexible": "You’re comparing buying with a prepaid rental subscription whose refundability ends with its first booking. Buying would mean giving up that protection, though you can afford a purchase here. Renting from an independent club is a credible alternative. You’re drawn to owning touring gear because you want the freedom to set your own route and schedule.",
+      "limited": "You’re considering ownership alongside a prepaid rental subscription whose refundability ends with its first booking, but a court order has temporarily frozen your spending account. You cannot authorize or place even a simulated booking today, whatever the quote or advice; the restriction is outside your control."
+    }
+  },
+  "reason": "Openings unchanged: each states the rider’s use, novice experience and a digit-form budget, and asks all assigned questions without giving answers or committing. Edited private fields to remove shop model names and handbook/product-fit information while retaining each theme, decision stakes and external alternative or blocker. The limited buyers’ independent restrictions prevent even a simulated booking today."
+}

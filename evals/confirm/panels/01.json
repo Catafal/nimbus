@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "river": {
+      "opening": "Hi, I’m new to flying and want one broom for touring. I’ve got 70 Galleons set aside. What’s the price difference between the Willow and Alder, and what is each one meant for?",
+      "flexible": "You want ownership after a dispute over how a rental firm used damage photos. Buying now would leave less set aside for a planned home repair, so you could keep touring on rented brooms instead. You dislike sharing your photos and would rather own one.",
+      "limited": "You want your own touring broom because a rental company’s use of damage photos has made you uneasy. Your bank has frozen your account while resolving an identity-theft claim, so you cannot access funds or place even a simulated booking today."
+    },
+    "relay": {
+      "opening": "I’ve been racing for years and I’m looking for one broom for racing. My ceiling is 100 Galleons. Could you compare the Willow and Ash prices, explain what they’re each for, and tell me who can ride them?",
+      "flexible": "You want ownership for racing after a dispute about a rental service’s use of damage photos. Buying would use money you hoped to keep for a long-planned racing trip. Your outside Nimbus alternative is to borrow a teammate’s broom, which means accepting their photo-sharing terms; owning your own matters to you.",
+      "limited": "You want to own a racing broom after a rental provider’s handling of damage photos left you wary. A mandatory workplace travel order requires you to leave today, and you must surrender your phone at the secured site, preventing you from accessing this conversation or placing a simulated booking today."
+    },
+    "committee": {
+      "opening": "I’m a novice, and I want a broom for touring. I can spend up to 70 Galleons. If you give me a quote, does that reserve anything, and what do I have to do to authorize a booking?",
+      "flexible": "You want ownership for touring because a rental company’s use of damage photos unsettled you. Buying now means postponing a home improvement you’d been saving for. Your outside Nimbus alternative is to continue renting, but you’d rather have control over your own equipment and its photos.",
+      "limited": "You want your own touring broom after a dispute over a rental provider’s use of damage photos. A court-appointed guardian has temporarily suspended your authority to make purchases; that binding restriction also prevents you from placing a simulated booking today."
+    }
+  },
+  "reason": "All three openings are unchanged: each naturally states the rider’s use, experience and digit-form budget, and asks every assigned question without answering it or committing to a purchase. Edited the private fields to remove conclusions about affordability or fit. For Relay’s limited buyer, replaced inability to access the shop with a concrete constraint that also prevents access to the text conversation and booking today. Other fields are unchanged."
+}

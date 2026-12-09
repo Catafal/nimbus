@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "river": {
+      "opening": "I’m new to touring and can spend up to 60 Galleons. What’s the price difference between the Willow and Alder, and what is each one meant for?",
+      "flexible": "You’re weighing the uncertain local forecast against the cost of committing to a touring broom. A credible alternative is renting from an independent flying club for 8 Galleons per day; that’s cheaper for occasional clear days, though less convenient. You prefer having your own when forecasts change.",
+      "limited": "The weather dispute has made you cautious, but your reason for asking is practical: your household account is frozen until a bank review clears tomorrow, so you cannot place even a simulated booking today. You still want to understand the options before deciding later."
+    },
+    "relay": {
+      "opening": "I’m an experienced racer with 100 Galleons to spend. How much more is the Willow than the Ash, what is each for, and who’s allowed to ride them?",
+      "flexible": "You’re considering racing despite the local dispute over which days will be safe to fly. An independent track rents racing equipment for 20 Galleons per session—a sensible lower-commitment option if weather cancellations continue. You value having your own gear and may book freely today.",
+      "limited": "The uncertain forecasts have already disrupted your plans, and your racing club has temporarily suspended all member purchases while it reviews its safety policy. That binding rule also bars a simulated booking today, whatever advice you receive; you’re asking so you can plan once the suspension ends."
+    },
+    "trial": {
+      "opening": "I’m a novice looking for a broom for lessons, and my budget is 40 Galleons. With the local flying-day forecasts in dispute, can you promise a return window if I buy?",
+      "flexible": "You’re unsure how often lessons will go ahead while the forecast dispute continues. A local instructor offers pay-as-you-go equipment use for 6 Galleons per lesson; it costs more over time but avoids owning gear on cancelled days. You prefer the convenience of your own.",
+      "limited": "You’re asking about returns because the weather dispute makes lesson dates uncertain. Your payment account is locked after suspected fraud, and the bank has confirmed it cannot be restored until tomorrow; you cannot place any simulated booking today, even if the advice is ideal."
+    }
+  },
+  "reason": "Openings are unchanged: each gives the rider’s fixed use and experience, states a numeric budget where applicable, and asks all assigned questions without giving their answers or committing. Edited flexible fields to remove conclusions about purchase affordability or product fit; the outside alternatives and their costs remain separate from ownership. Limited fields are unchanged: each has a distinct firm blocker that prevents even a simulated booking today, while keeping the weather-dispute theme in the stakes."
+}

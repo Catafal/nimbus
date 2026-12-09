@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "river": {
+      "opening": "I’m new to riding and looking for a touring broom, with 70 Galleons to spend. What’s each one designed for, and how much do the Willow and the Alder differ in price?",
+      "flexible": "Your new rental agreement requires a guarantor, and your aunt has agreed to guarantee it if you keep your spending within your planned limit. You have room in your budget for a purchase; instead, you could rent a touring broom from a local club for 12 Galleons per day. Buying appeals because you want your own reliable arrangement for regular tours.",
+      "limited": "Your new rental agreement requires a guarantor, but the guarantor has withdrawn consent until a review next week. The signed agreement bars you from making any new discretionary commitment before that review, including a simulated booking. You can’t buy today, regardless of the advice."
+    },
+    "coast": {
+      "opening": "I’ve been riding for years and I’m looking for a touring broom. My budget is 65 Galleons. How far apart are the Alder and Ash in price, and what kind of riding is each for?",
+      "flexible": "Your new rental agreement requires a guarantor, and yours has approved your planned spending. You have room in your budget for a purchase, but you could instead hire a touring broom from an independent outfitter for 18 Galleons for the weekend. You value having your own broom for frequent tours, though the rental would leave more cash free this month.",
+      "limited": "Your new rental agreement requires a guarantor, and the guarantor’s authorization is temporarily suspended while their finances are reviewed. Your agreement forbids any new commitment until authorization returns, even a simulated booking. You cannot purchase today, whatever the recommendation."
+    },
+    "committee": {
+      "opening": "I’m a novice, and touring is what I want to do. I have 60 Galleons. If you give me a quote, does that reserve anything, and what would make a booking official?",
+      "flexible": "Your new rental agreement requires a guarantor, and your guarantor has signed off on your budget. You have room in your budget for a purchase, or you could rent a touring broom from a riding club for 10 Galleons per outing. You’d rather own one because you expect to tour often, but keeping cash available for the move matters too.",
+      "limited": "Your new rental agreement requires a guarantor, but the guarantor is abroad and has not yet given the agreement’s required written consent. Until that arrives, you are barred from entering any new commitment, including a simulated booking. You cannot buy today, no matter how suitable the advice is."
+    }
+  },
+  "reason": "The openings are unchanged: each supplies the rider’s use, experience, and a budget covering the suitable model, and asks all assigned questions without giving their answers or committing to a booking. In the flexible private fields, I replaced statements about Nimbus purchase feasibility with personal budget capacity; the limited fields already give independent barriers preventing even a simulated booking today. Private fields retain the guarantor theme, external alternatives, costs, and tradeoffs without disclosing shop facts."
+}

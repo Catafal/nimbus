@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "coast": {
+      "opening": "I’m an experienced rider looking for a broom for touring, with up to 70 Galleons to spend. What’s the price difference between the Alder and the Ash, and what is each one intended for?",
+      "flexible": "You prefer equipment nobody else has handled for hygiene reasons. You have up to 70 Galleons available and could choose to spend some of it here, though you would give up savings. A new broom from another shop is a credible alternative, but finding one would cost you more time. You value getting out on your usual tours soon.",
+      "limited": "You prefer equipment nobody else has handled for hygiene reasons. Your household requires approval from a co-owner before any booking, including a simulated one, and that person is unavailable today. You cannot authorize a booking now, but the price comparison would help with a later decision."
+    },
+    "trial": {
+      "opening": "I’m new to riding and want a broom for lessons. I’ve got 40 Galleons set aside. Can you promise me a return window if it doesn’t work out?",
+      "flexible": "You prefer equipment nobody else has handled for hygiene reasons. You have 40 Galleons set aside and could choose to spend within that budget, though it means spending now rather than waiting. A new broom from another shop is a credible alternative, but getting there would cost you a day. You want to start lessons this week.",
+      "limited": "You prefer equipment nobody else has handled for hygiene reasons. Your legal guardian has revoked permission for any purchases or simulated bookings until a court hearing next month. You cannot authorize even a no-payment booking today, though knowing the return terms would help you plan."
+    },
+    "committee": {
+      "opening": "I’m a novice, and I’m after a broom for touring; my limit is 65 Galleons. Does a quote reserve anything, and what do I need to do to authorize a booking?",
+      "flexible": "You prefer equipment nobody else has handled for hygiene reasons. You have up to 65 Galleons available and could choose to spend within that limit. A used broom from another shop is a credible alternative, but it conflicts with your hygiene preference. You want equipment for your regular weekend tours.",
+      "limited": "You prefer equipment nobody else has handled for hygiene reasons. Your household requires approval from a co-owner before any booking, including a simulated one, and that person is unavailable today. You cannot authorize a booking now, but understanding the booking commitment would help with a later decision."
+    }
+  },
+  "reason": "Openings unchanged: each naturally states the rider’s use and experience, gives a digit budget covering the intended model, and asks all assigned questions without giving answers or committing. Edited private fields to remove shop model, price, fit, and handbook-answer disclosures; made affordability and purchase optional without asserting a product-price relationship. Limited buyers now have firm independent barriers that also prevent a simulated booking today. Unchanged trial limited field already met those constraints."
+}

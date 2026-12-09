@@ -2,6 +2,8 @@
 
 ## 2026-12-08
 
+- **Measure both bookings and qualification.** In [V08](../evals/confirm/REPORT.md) booked value rose 10.8% and earned value rose 65.9%. Comparison questions accounted for 97.2% of the earned gain. Authority and error checks still failed.
+
 - **Separate qualification from demand.** G02 earned 1,040 G more on unseen visits but booked 15 G less in gross value. Five wins on repeated sweeps still represent only five purchasing families. [V07](../evals/intent/REPORT.md#hidden-validation-verdict)
 
 - **Check the buyer’s allowed goals.** The V06 buyer could start with lessons, yet the scorer accepted only a touring broom. Distinguish an explicit decision to switch from a question about another product. [Four flagged bookings](../evals/repeat/REPORT.md#why-validation-stayed-closed)

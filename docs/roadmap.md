@@ -87,3 +87,7 @@ The [claim replay](../evals/claims/REPORT.md) left G01 and G02 tied buyer by buy
 ## 8 December 2026 · After hidden validation
 
 [V07](../evals/intent/REPORT.md#hidden-validation-verdict) used the one-use validation roster. Retain answer-first. A transfer study needs more independently authored purchasing contexts and a predeclared precision target. Keep the seller fixed, the five used validation families out of selection, and the set/clear conflict and post-refusal prompts in separate regression work.
+
+## 8 December 2026 · After 64-context confirmation
+
+[V08](../evals/confirm/REPORT.md) cleared commercial uncertainty for the registered simulated mix. Keep G02 frozen. Test refusal handling, authority constraints and contradictory updates with new development fixtures, then run broader regressions before considering release. The one-use confirmation panel is retired.

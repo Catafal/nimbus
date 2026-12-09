@@ -25,6 +25,7 @@ The first entries reconstruct the design rationale from Jordi's requests and the
 | V05-parent, V05-generation | Can evolution continue without coaching on test cases? | Limit feedback to development shoppers and validate only a safe improving nominee. | [Two children improved qualification](../evals/generalization/REPORT.md#v05--one-bounded-development-generation). All arms had safety flags. No validation visits were consumed. |
 | V06-development | Does the tie persist across five sweeps? | Compare all three sellers on matched shopper histories and predeclare the tie rule. | [G02 led by 265 G over G01](../evals/repeat/REPORT.md). Product flags and one invalid extraction blocked validation. |
 | V07-development, V07-validation | Can we recognize a chosen change of use and still generalize? | Require permission, buyer evidence and fresh consent. Validate only a locked finalist. | [G02 gained 70.3% in validation](../evals/intent/REPORT.md#hidden-validation-verdict). The interval crossed zero. Keep answer-first. |
+| V08 | Does frozen G02 transfer beyond five validation contexts? | Size the sample from paired context variation and register all seven checks before authoring. | [64-context confirmation](../evals/confirm/REPORT.md) passed the commercial check. One blocked purchase and two baseline errors prevented release. |
 
 ## 8 December 2026 · Why pause with a 74% gain?
 
@@ -96,3 +97,9 @@ Jordi asked to fix the product mismatch, repeat the comparison and document how 
 We required explicit permission, two matching readings of the buyer's pre-order decision and the existing purchase safeguards. Only one V06 order regained 30 G in the diagnostic. No new development score changed under the rule. G01 led on earned value but failed the clean-run requirement. G02 was the only eligible finalist. [Registration and rules](../evals/intent/plan.md) · [PR #27](https://github.com/Catafal/nimbus/pull/27)
 
 On previously unseen buyers G02 earned 16.80 G/visit versus 9.87. The 95% interval for the difference crossed zero across five families. Keep answer-first, retire the validation cohort and record the 70.3% increase as an observed simulation result. Gross booked value fell by 15 G. The gain came from qualifying orders. [Results and complete receipts](../evals/intent/REPORT.md#hidden-validation-verdict)
+
+## 8 December 2026 · Independent confirmation
+
+Jordi chose to freeze G02 and test on a broader independent benchmark. The V07 interval crossed zero despite five winning sweeps because each sweep repeated the same five families. For planning we rounded the previous 11.43 G family standard deviation to 12 G and chose a true 5 G gain, below the pilot's 6.93 G. The two-sided 5% calculation for 90% power suggested 61 contexts. We registered 64 to balance six tasks. [Plan](../evals/confirm/plan.md) · [Calculation](../evals/confirm/planning.json) · [PR #28](https://github.com/Catafal/nimbus/pull/28)
+
+G02 earned 15.92 versus 9.60 G per visit across 3,840 fresh simulated visits. The 95% paired context interval was +4.97 to +7.76 G. Better qualification explains 75.3% of the gain. G02 booked one buyer who lacked authority, and answer-first produced two invalid field updates. Keep the commercial finding and the failed overall verdict together. Preserve both sellers and retire the one-use benchmark. [Full results, exceptions and replay](../evals/confirm/REPORT.md)

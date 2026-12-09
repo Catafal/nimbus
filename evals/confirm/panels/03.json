@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "relay": {
+      "opening": "I’m an experienced racer with 100 Galleons. Could you compare the Willow and Ash prices, explain what each is for, and tell me who’s eligible to ride each?",
+      "flexible": "You want one broom for racing. A venue’s room-and-rental bundle is cheaper than arranging those separately, but leaves less room in your budget for other leisure spending. You can still afford a suitable broom here; booking one means skipping a weekend trip you’d enjoy. You’re weighing that trip against getting back into racing.",
+      "limited": "You want one broom for racing. You’re interested in the venue’s cheaper room-and-rental bundle, but a court order has temporarily frozen your personal spending account, including simulated bookings. You cannot authorize any purchase today, even if the advice is ideal."
+    },
+    "coast": {
+      "opening": "I’m an experienced touring rider, and my budget is 60 Galleons. What’s the price difference between the touring and racing brooms, and what is each designed for?",
+      "flexible": "You want one broom for touring. The venue’s room-and-rental bundle costs less than hiring both separately, but choosing it would use money you’d set aside for a coastal weekend. You can afford a broom here; your real choice is whether independent touring is worth giving up that weekend, which you’ve been looking forward to.",
+      "limited": "You want one broom for touring. The venue’s cheaper room-and-rental bundle caught your eye, but your employer has placed your discretionary account under a temporary freeze pending an expense review. It blocks even a simulated booking today, regardless of the recommendation."
+    },
+    "sprint": {
+      "opening": "I race and have 100 Galleons to spend; I’m an experienced rider. Are any speed figures published for the brooms?",
+      "flexible": "You want one broom for racing. A venue’s room-and-rental bundle is cheaper than booking those separately, though taking it would mean postponing a home improvement you care about. You can afford a suitable broom here and are free to choose; you’re deciding whether racing again is worth delaying that project.",
+      "limited": "You want one broom for racing. The venue’s cheaper room-and-rental bundle appeals to you, but your legal guardian has revoked your authority to make purchases until a scheduled review next week. That restriction also rules out a simulated booking here today, whatever advice you receive."
+    }
+  },
+  "reason": "Unchanged. The openings ask the assigned questions and state each rider’s use, experience, and digit-form budget without answering the questions or committing to a booking. The private fields contain no shop model names, prices, or handbook answers; they preserve the theme, distinct personal stakes, and firm barriers to booking for the limited buyers."
+}

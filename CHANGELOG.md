@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Confirmed a commercial improvement for frozen G02 over 64 fresh contexts. Retained answer-first after two release checks failed. [V08](evals/confirm/REPORT.md) · [PR #28](https://github.com/Catafal/nimbus/pull/28)
+
 - Added buyer-only intent evidence and completed 900 development and 300 validation conversations. Retained answer-first. [V07](evals/intent/REPORT.md) · [PR #27](https://github.com/Catafal/nimbus/pull/27)
 
 - Completed 900 fresh development conversations. Kept answer-first and all validation buyers unused. [V06](evals/repeat/REPORT.md) · [PR #26](https://github.com/Catafal/nimbus/pull/26)

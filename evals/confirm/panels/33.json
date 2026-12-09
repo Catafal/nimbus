@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "river": {
+      "opening": "I’m a novice and want to tour. I’ve got 70 Galleons to spend. With the steep cleaning charge coming when I hand back my borrowed gear, what’s the price difference between the touring and lessons brooms, and what is each one meant for?",
+      "flexible": "You’re trying to avoid another surprise cost after that steep end-of-contract cleaning charge. You can book a suitable broom here, but keeping your cash for the charge means you may need to postpone; your other option is continuing to borrow gear and facing the same uncertainty. You value having your own touring broom and can decide either way.",
+      "limited": "You’re keen to sort your touring equipment, but the borrowing contract requires an inspection before it will confirm the final cleaning charge. The inspection is delayed until tomorrow, and you cannot commit to any booking today until that obligation is settled."
+    },
+    "trial": {
+      "opening": "I’m new to flying and looking for a broom for lessons. My budget is 40 Galleons. Since I’m worried about a steep cleaning charge on the gear I’ve borrowed, can you promise I’ll be able to return a broom if it doesn’t work out?",
+      "flexible": "You want lesson equipment of your own so you can stop relying on borrowed gear and its steep cleaning charge. Booking a suitable broom fits your 40-Galleon budget, though it leaves less room for your cleaning bill; continuing to borrow is a credible way to preserve cash, at the risk of that charge. You’re weighing independence against the buffer.",
+      "limited": "You’re ready to choose lesson equipment, but your borrowing agreement says the final cleaning charge must be settled before you can enter another equipment commitment. The charge is still being calculated, and you cannot make even a simulated booking today."
+    },
+    "sprint": {
+      "opening": "I’m an experienced rider, and racing is my thing. I can spend 100 Galleons. I’m already bracing for a steep cleaning charge on my borrowed broom—do you have any published speed figures for the racing model?",
+      "flexible": "You want a racing broom for your own use, partly to avoid depending on borrowed gear that may bring a steep cleaning charge. A booking is within your budget, but it would reduce the cushion you’ve set aside for that charge; continuing to borrow preserves the cushion but leaves you exposed to the same uncertainty. You decide which risk matters more.",
+      "limited": "You’re looking for racing equipment, but the lending club has temporarily frozen all new equipment commitments while it reviews the steep cleaning charge on your borrowed broom. The freeze remains in force today, so you cannot place even a simulated booking, whatever the advice."
+    }
+  },
+  "reason": "Edited only River’s opening to remove the shop model names while preserving the assigned comparison and intended uses. All other fields are unchanged; the private fields contain no shop model names, prices, quoted facts, product-fit determinations, or handbook answers."
+}

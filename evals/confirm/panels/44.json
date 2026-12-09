@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "relay": {
+      "opening": "I’m an experienced racer and can spend up to 100 Galleons. With our neighborhood broom-borrowing scheme being decided by random ballot, I’m looking to get my own racing broom. How much more does the Ash cost than the Willow, what is each used for, and who’s eligible to ride them?",
+      "flexible": "You’re keen to race, but the neighborhood borrowing scheme’s random ballot means you may soon have access to shared equipment. You value having reliable personal equipment for practice. Waiting for the ballot result may leave you without a broom, while buying your own now would use money you could keep available for other priorities.",
+      "limited": "You want a racing broom, but you have personally committed to making no new equipment bookings until tomorrow’s neighborhood borrowing-scheme ballot is announced. That firm limit applies regardless of what you learn, so you cannot place a booking today."
+    },
+    "committee": {
+      "opening": "I’m new to flying and want to tour. I’ve got 70 Galleons set aside. Our neighborhood’s borrowing scheme is being decided by random ballot, so I’m weighing my options. If I book a broom here, does that reserve anything, and what actually authorizes a booking?",
+      "flexible": "You want a touring broom for local routes, but the neighborhood borrowing scheme’s random ballot could give you access to shared equipment. You prefer the certainty of having your own. Waiting for the ballot may leave you without equipment for your planned rides; buying now would use money you could keep for other priorities.",
+      "limited": "You want a touring broom, but your household has set a firm freeze on new equipment commitments until the neighborhood borrowing-scheme ballot is certified tomorrow. You have no authority to make an exception, so you cannot place a booking today."
+    },
+    "sprint": {
+      "opening": "I’m an experienced racer with 110 Galleons to spend. Since our neighborhood broom-borrowing scheme is being decided by random ballot, I’m sorting out my own racing setup. Are there any published speed figures for the racing broom?",
+      "flexible": "You intend to race, and the random ballot for the neighborhood borrowing scheme may determine whether you can use shared equipment. You would value having your own for practice; waiting for the ballot could avoid using your funds for equipment if you gain access, but leaves your plans uncertain. You decide based on that tradeoff.",
+      "limited": "You’re looking for a racing broom, but your neighborhood club’s ballot for its borrowing scheme is still open, and your membership rules bar equipment commitments until voting closes tomorrow. That firm restriction leaves you unable to place a booking today."
+    }
+  },
+  "reason": "Openings are unchanged: each gives the rider’s use, experience, budget and theme, and asks the assigned question(s) without supplying the requested answers or committing. Revised private fields remove affordability or booking-policy answers, preserve the personal tradeoffs and theme, and give each limited buyer an independent firm blocker; the blockers differ by shopper."
+}

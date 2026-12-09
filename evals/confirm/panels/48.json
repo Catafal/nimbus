@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "relay": {
+      "opening": "I’m an experienced rider looking for a broom for racing, with a budget of 100 Galleons. What’s the price difference between Willow and Ash, what is each used for, and who is eligible to ride each?",
+      "flexible": "You’re comparing Nimbus with renting a racing broom abroad, where a bank conversion fee makes each rental less appealing. You can book here within budget, but you’d give up the chance to try a different rental each trip. You prefer owning familiar equipment for race practice, though renting remains a credible option if variety matters more.",
+      "limited": "You’re weighing a Nimbus booking against renting abroad, where the bank conversion fee adds to the cost. Your household agreement requires your partner’s approval for any purchase or booking, and they are unavailable to approve one today. You cannot place even a simulated booking today, regardless of the advice."
+    },
+    "coast": {
+      "opening": "I’ve been riding for years and want a broom for touring. My budget is 70 Galleons. What’s the price difference between Alder and Ash, and what is each meant for?",
+      "flexible": "You’re choosing between booking at Nimbus and renting a touring broom abroad, where the bank conversion fee makes repeated rentals less attractive. You can afford a booking here, but it would use money you’d earmarked for a local guided tour. You value having your own touring broom; renting abroad is still a sensible alternative if the tour matters more.",
+      "limited": "You’re comparing a Nimbus booking with renting abroad, where the bank conversion fee is part of the appeal. A court order temporarily prohibits you from entering any purchase or booking, including a simulated one, until a hearing tomorrow. You cannot make any booking today, even if the recommendation is ideal."
+    },
+    "trial": {
+      "opening": "I’m new to flying and looking for a broom for lessons; my budget is 40 Galleons. Can you promise me a return window?",
+      "flexible": "You’re comparing a Nimbus booking with renting lesson equipment abroad, where the bank conversion fee makes rentals less attractive. You can book within budget, but buying means less flexibility if your lesson schedule changes. You’d rather have your own equipment for regular practice, while renting remains credible if your plans stay uncertain.",
+      "limited": "You’re considering Nimbus alongside renting lesson equipment abroad, where the bank conversion fee affects the choice. Your legal guardian has withdrawn consent for any purchase today, and you’re a minor who cannot authorize a booking independently. That restriction applies even to a simulated booking and won’t change today."
+    }
+  },
+  "reason": "Relay opening revised to ask naturally about the price difference, uses, and rider eligibility while identifying the actual rider, use, experience, and digit-form budget without giving answers or committing. Coast opening now asks neutrally for the price difference rather than presuming which costs more, and states the budget in digits. Relay and coast limited stakes now describe constraints that prevent even a simulated booking; their private fields otherwise remain unchanged. Coast private wording contains a product name, so it is removed below."
+}

@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "coast": {
+      "opening": "I’ve been riding tours for years, and I want a broom for touring. I’ve set aside 100 Galleons. What’s the price difference between the touring and racing brooms, and what is each one intended for?",
+      "flexible": "You want a lasting souvenir of the festival tour you just completed, but you’re weighing a broom against framing your route map, which would cost 18 Galleons. You can afford a suitable broom here; you’d choose it if its practical use and souvenir value justify giving up the framed map. The keepsake matters because it marks your first long tour.",
+      "limited": "You want your broom to remain a personal souvenir of your anniversary tour, and you have enough set aside. But your bank has frozen all new account activity pending an identity review, so you cannot authorize even a simulated booking today. You’re still curious about the two uses and their price difference."
+    },
+    "trial": {
+      "opening": "I’m a novice and need a broom for lessons; my budget is 40 Galleons. I’ve just finished a big flying exhibition and would love to keep the broom as a souvenir. Can you promise me a return window?",
+      "flexible": "You want a souvenir of your first flying exhibition, but you’re deciding between a lesson broom and a hand-bound exhibition scrapbook from an outside seller for 12 Galleons. You can afford the broom and would buy it if keeping a useful memento feels worth skipping the scrapbook. You’d rather have something tied to the experience itself.",
+      "limited": "You want a broom as a personal souvenir of the exhibition, but your school’s equipment grant requires written approval before any purchase or booking. The administrator is away and approval cannot arrive today, so even a simulated booking is off the table. You still want to know whether a return window can be promised."
+    },
+    "committee": {
+      "opening": "I’m new to flying and looking for a touring broom. I can spend up to 70 Galleons. After our community air parade, I’d like to keep the broom as a personal souvenir. Does a quote reserve anything, and how do I authorize a booking?",
+      "flexible": "You want a souvenir of the community air parade, and you’re comparing a touring broom with an outside artisan’s parade pennant for 15 Galleons. You can afford a suitable broom; you’d pick it if its everyday usefulness makes a better memento than the pennant. The parade was your first time joining the neighborhood.",
+      "limited": "You want a personal souvenir of the air parade, but your co-op account is jointly controlled and the other account holder has imposed a temporary hold on all commitments until a scheduled review tomorrow. You cannot place even a simulated booking today. You’re still asking whether a quote reserves anything and how booking authorization works."
+    }
+  },
+  "reason": "Unchanged. All openings ask the assigned questions and state the rider’s use, experience and digit-formatted budget sufficient for the suitable model without answering the questions or committing. Each private field avoids shop model names, shop prices and handbook answers; keeps the theme, one intended use, external tradeoffs or independent booking blocker; and contains no seller instructions. The limited customers each have a firm constraint that prevents a simulated booking today."
+}

@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "relay": {
+      "opening": "I’ve been racing for years and have 100 Galleons set aside for a broom. What’s the price difference between the lesson and racing brooms, what are they each meant for, and who’s allowed to ride them?",
+      "flexible": "You only spend money earned from your side project. You have room in your budget for an optional booking, though that would leave less for a planned upgrade to your project; you could instead keep using your current borrowed broom, which costs nothing. You’re motivated to race on equipment of your own and decide freely.",
+      "limited": "You only spend money earned from your side project, but its account is temporarily frozen by the project platform after a security review. Your rule is not to book anything until you can access those earnings, so you cannot place even a simulated booking today. You’ll reconsider once access is restored."
+    },
+    "trial": {
+      "opening": "I’m brand new to flying and want a broom for lessons. My limit is 35 Galleons. Can you promise me a return window if it doesn’t work out?",
+      "flexible": "You only spend money earned from your side project. You have room in your budget for an optional booking, but it would mean putting off a small tool purchase for the project; alternatively, you can keep borrowing a neighbour’s practice broom at no cost. You’d rather learn on equipment you can rely on as your own, but the choice is yours.",
+      "limited": "You only spend money earned from your side project, and the project’s payment processor has placed a mandatory seven-day hold on your latest earnings. Your rule is not to book anything until those funds are released, so you cannot place even a simulated booking today. You’ll wait until the hold ends, whatever advice you receive."
+    },
+    "committee": {
+      "opening": "I’m new to flying and looking for a touring broom; I’ve got 60 Galleons for it. Does a quote reserve anything, and how do I authorize a booking?",
+      "flexible": "You only spend money earned from your side project. You have room in your budget for an optional booking, though doing so delays buying supplies for that project. Your alternative is to continue borrowing a friend’s broom for free. You want the independence of having your own ride, and can choose either way.",
+      "limited": "You only spend money earned from your side project, but the project’s organizer has locked its earnings account while resolving a co-owner dispute. Your rule is not to book anything while ownership of those earnings is disputed, so you cannot place a simulated booking today, even if the advice is ideal. You’ll revisit the purchase after the account is unlocked."
+    }
+  },
+  "reason": "Openings are unchanged: each naturally states the rider’s use and experience, gives a numeric budget that covers the suitable model, asks all assigned questions, and makes no commitment. Edited private fields to remove shop-specific facts and fit/eligibility answers, while retaining the side-project theme, personal tradeoffs, optional affordable choices, outside alternatives, and distinct firm limits that prevent a booking today."
+}

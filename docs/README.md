@@ -2,6 +2,7 @@
 
 | What you’re looking for | Where it lives |
 | --- | --- |
+| Check how many contexts are needed and why G02 stayed frozen | [V08 sample size and results](../evals/confirm/REPORT.md) · [Decision](decisions.md#8-december-2026--independent-confirmation) |
 | Trace the change-of-use investigation and hidden validation | [AI review roles](../evals/intent/investigation.md) · [V07 results](../evals/intent/REPORT.md) |
 | Inspect five matched development sweeps and the nomination decision | [V06 report](../evals/repeat/REPORT.md) · [Buyer histories](../evals/repeat/development/buyers.jsonl) |
 | Audit seller claims and understand the development tie | [Claim replay](../evals/claims/REPORT.md) · [Evidence](../evals/claims/audit.json) |
