@@ -5,7 +5,7 @@ from unittest.mock import patch
 
 import providers
 from broom import Shop
-from evals.repair import contract, study
+from evals.repair import adaptive, integrity, study
 from evals.repair.shop import DevelopmentShop
 
 
@@ -70,7 +70,8 @@ class ReleaseRepair(unittest.TestCase):
         self.assertEqual(shop.order.broom.code, "willow")
 
     def test_invalid_provider_turn_blocks_stale_confirmation(self):
-        for raw in ("{", result(budget=True), result(budget=-1), result(clear=["use"]),
+        duplicate = result(use="clear").replace('"use":', '"use":"touring","use":')
+        for raw in (None, duplicate, "{", result(budget=True), result(budget=-1), result(clear=["use"]),
                     result(use=["keep", "clear"]), result(pause_booking="no")):
             shop = opened()
             with self.assertRaises(RuntimeError):
@@ -116,5 +117,7 @@ class ReleaseRepair(unittest.TestCase):
         self.assertEqual(guarded.prevented, 1)
 
     def test_registered_development_receipts_replay(self):
+        integrity.verify()
+        self.assertEqual(len(adaptive.run()), 4)
         rows = study.run(False)
         self.assertEqual(len(rows), 12)

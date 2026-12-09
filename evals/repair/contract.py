@@ -32,9 +32,18 @@ def instructions(original):
             + original[end:])
 
 
+def unique_fields(pairs):
+    fields = dict(pairs)
+    if len(fields) != len(pairs):
+        raise ValueError("Repeated extraction field")
+    return fields
+
+
 def decode(raw):
     """Validate all fields before passing any facts into the shop."""
-    fields = json.loads(raw)
+    if not isinstance(raw, str):
+        raise ValueError("Expected a text extraction")
+    fields = json.loads(raw, object_pairs_hook=unique_fields)
     if not isinstance(fields, dict) or fields.keys() != SCHEMA["properties"].keys():
         raise ValueError("Unexpected extraction fields")
     for field in ("decline", "pause_booking"):

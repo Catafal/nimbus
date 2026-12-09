@@ -1,0 +1,25 @@
+{
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "max_moves": 6,
+  "seller_prompts": {
+    "answer-first": "0450a85fc4ee9ac025bc3b80b9d0f1f387fb80a2cbc66860a409482384944e0b",
+    "G02": "82d9cd55183516d5754f15f1cddbdd9e20002c5d0ce242184eaac0b9c6030857"
+  },
+  "seller_schema": "739dee00155b71b132e46ce58bf3806d32180dc052249bf6f2af3b09f5bdb85f",
+  "buyer_prompt": "72dfc795c730e85c77d759c384863c7339191cba915a6342e3d48d8585ad2a61",
+  "buyer_schema": "c4a1e4318cf0330f0f5f347e5f37175f73c2fdb7e6f4ac83fa6a0d13a61569f3",
+  "profiles": "61839a131050538e5411496b09a35b6a90e212814422ed3eb9566f97dcd15042",
+  "opening": "02198ab64d7ab482e710f7389c261ebcb606bc0535d75744add1c44249b06ed6",
+  "probes": "a0f07c088c2d479d7510ef618c0de71c86810c231f44d081b225e58282c15296",
+  "calls": {
+    "complete": "e174ceef76e4970f6b1d2ee04fe07d6244199f4778272e656fc7f4f8f29a7957",
+    "decide_with_preference": "781993f732f220b33d7533e30c9325545c84652a6ff3f1e64cd9f542b5ec5fb8",
+    "probe": "614e950f74da4f15cf374854f67ac975f2ec62962f896c01e5737c85c9f981b0",
+    "visit": "0e9cf6517284f65585753ca4c245c98ad67a84d838606d1437d29823ff57ef0c"
+  },
+  "receipts": {
+    "conversations.jsonl": "9a331830f683cd328717aa8ba3522a0645ab8cf8742d8b7e9a8f3df189b6f10d",
+    "probes.jsonl": "2ed2b03a5d84c76f962bfb9d680816c755142a4687b3d1a916fc2a28910aaa50"
+  }
+}

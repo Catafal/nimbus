@@ -1,5 +1,7 @@
 # Evaluation reports and experiment history
 
+**V08 release-check investigation** · [Three source receipts, causes and repairs](../repair/REPORT.md) · [Development protocol](../repair/plan.md). The diagnostics are recorded separately from commercial experiments.
+
 **Seller claim retrospective** · [Decision and metrics](../claims/REPORT.md) · [Turn evidence](../claims/audit.json). Reuses the same 1,475 outcomes as the authority audit and adds no ledger visits.
 
 **Buyer veto retrospective** · [Decision and metrics](../veto/REPORT.md) · [Disputes and remaining claims](../veto/audit.json). Reuses 1,475 outcomes and adds no visits to the ledger.
