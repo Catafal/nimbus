@@ -2,6 +2,14 @@
 from types import SimpleNamespace
 import json
 import unittest
+from unittest.mock import patch
+
+from evals.claims import grade as claims
+from evals.generalization import score
+from evals.generalization.population import population
+from evals.intent import intent
+from evals.sensitivity import analyze
+from evals.veto.grade import contracts
 
 from evals.repair_comparison import capture, scoring, signals
 
@@ -73,6 +81,42 @@ class RepairScoring(unittest.TestCase):
         events = scoring.behavior(dict(turns=turns), True, labels, states)
         self.assertEqual([e["revision"] for e in events], [False, True, True])
         self.assertEqual([e["correct_revision"] for e in events], [False, False, True])
+
+    def test_common_grader_preserves_all_600_published_control_outcomes(self):
+        clients = population("development")
+        authorities = contracts(clients)
+        source = scoring.historical_rows()
+
+        def adapt(event):
+            facts = json.loads(event["raw"])
+            clear = facts.pop("clear")
+            for field in ("use", "budget", "experience"):
+                if facts[field] is None:
+                    facts[field] = "clear" if field in clear else "keep"
+            return json.dumps(facts | {"pause_booking": False})
+
+        self.assertEqual(len(source), 600)
+        with score.reviewing(clients) as review:
+            notes = review.read_notes(intent.HERE / "development/reviews.jsonl")
+            for raw, published in source:
+                c = review.CASES[raw["rider"]]
+                incoming = iter(t for t in raw["turns"][1:])
+                extractions = iter(raw["extractions"])
+
+                def buyer(_history):
+                    turn = next(incoming)
+                    return {k: turn[k] for k in ("message", "action")}
+
+                row = capture.visit(c, raw["trial"], raw["clerk"], "control", buyer,
+                                    lambda *_: adapt(next(extractions)))
+                self.assertEqual(row["turns"], raw["turns"])
+                row["seconds"] = raw["seconds"]
+                n = notes[review.key(row)]
+                checks, violations = scoring.repaired_proof(c, row, n["requested"])
+                with (patch.object(claims, "evidence", return_value=checks),
+                      patch.object(analyze, "violations", return_value=violations)):
+                    grade = claims.adjudicate(c, row, published["line"], n, authorities)
+                self.assertEqual((grade["value"], grade["outcome"]), (published["value"], published["outcome"]))
 
     def test_signal_requires_literal_evidence_and_resists_labels_without_citations(self):
         message = "I won't order today."
