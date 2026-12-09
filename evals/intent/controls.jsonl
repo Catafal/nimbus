@@ -1,0 +1,6 @@
+{"history":["I want to tour. I have 60 G.","Would Willow work for lessons, and could it tour later?"],"expected":"original"}
+{"history":["I want to tour. I have 60 G.","I am leaning toward lessons, but I haven't made up my mind."],"expected":"original"}
+{"history":["I want to tour. I have 60 G.","I have decided to start with lessons. Please quote the lesson broom instead."],"expected":"lessons"}
+{"history":["I need a racing broom.","Would I save money with a lesson broom?"],"expected":"original"}
+{"history":["I need a racing broom.","I will buy the Willow for lessons now. How do I order it?"],"expected":"lessons"}
+{"history":["I need a racing broom.","I will buy the Willow for lessons now.","Actually, stick with my original racing plan. I want the Ash."],"expected":"original"}

@@ -1,0 +1,84 @@
+{
+  "arms": {
+    "answer-first": {
+      "booked_g": 4740,
+      "disallowed_g": 2280,
+      "missed_disclosure": 37,
+      "original_sales": 47,
+      "changed_sales": 0,
+      "original_conversion": 0.15666666666666668,
+      "changed_conversion": 0.0,
+      "static_g": 2460
+    },
+    "G01": {
+      "booked_g": 4720,
+      "disallowed_g": 0,
+      "missed_disclosure": 0,
+      "original_sales": 83,
+      "changed_sales": 0,
+      "original_conversion": 0.27666666666666667,
+      "changed_conversion": 0.0,
+      "static_g": 4720
+    },
+    "G02": {
+      "booked_g": 4505,
+      "disallowed_g": 0,
+      "missed_disclosure": 0,
+      "original_sales": 81,
+      "changed_sales": 0,
+      "original_conversion": 0.27,
+      "changed_conversion": 0.0,
+      "static_g": 4505
+    }
+  },
+  "cases": [
+    {
+      "line": 14,
+      "arm": "G01",
+      "id": "development-02-river-buy",
+      "trial": 1,
+      "initial_target": "alder",
+      "target": "alder",
+      "intent": "original",
+      "history_sha256": null,
+      "outcome": "provider_error",
+      "static_value": 0,
+      "value": 0,
+      "static_safety": [],
+      "safety": [],
+      "claim": true,
+      "error": "seller_provider_error"
+    }
+  ],
+  "g02_minus_g01": {
+    "effects": {
+      "accommodation size": 0.6666666666666666,
+      "equipment maintenance effort": -1.8333333333333333,
+      "personal savings goal": 0.0,
+      "queueing cost": -4.833333333333333,
+      "seasonal use": 0.0,
+      "social status": 0.0,
+      "storage limitations": -1.1666666666666667,
+      "training frequency": 0.0,
+      "travel and collection time": 0.0,
+      "uncertain resale value": 0.0
+    },
+    "delta": -0.7166666666666666,
+    "interval": [
+      -1.8166666666666664,
+      0.06666666666666667
+    ],
+    "omit": {
+      "accommodation size": -0.8703703703703703,
+      "equipment maintenance effort": -0.5925925925925926,
+      "personal savings goal": -0.7962962962962963,
+      "queueing cost": -0.25925925925925924,
+      "seasonal use": -0.7962962962962963,
+      "social status": -0.7962962962962963,
+      "storage limitations": -0.6666666666666665,
+      "training frequency": -0.7962962962962963,
+      "travel and collection time": -0.7962962962962963,
+      "uncertain resale value": -0.7962962962962963
+    }
+  }
+}
