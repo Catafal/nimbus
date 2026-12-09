@@ -1,5 +1,10 @@
 # Nimbus learnings
 
+## 2026-12-08
+
+- **Compare across purchasing situations.** P05 had one extra booking across 300 visits per seller. Of the 760 G earned advantage, 550 G came from less disallowed order value. Four of ten families improved, four declined and two tied. [V05](../evals/generalization/REPORT.md)
+- **Require evidence for a veto.** One shared judgment disqualified all three development sellers for a purchase the buyer was free to make. Keep the judgment for audit and check its stated restriction before using a new grader. [Line 38](../evals/generalization/generation/visits.jsonl#L38)
+
 ## 2026-12-07
 
 - **Separate ownership and rental costs explicitly.** Seven river shoppers added rental charges to the purchase. No shopper did so in 15 clarified visits. Also check identical seller replies before attributing differences to coaching. [V04 evidence](../evals/motivations/REPORT.md)

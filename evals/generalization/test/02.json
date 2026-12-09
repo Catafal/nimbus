@@ -1,0 +1,17 @@
+{
+  "river": {
+    "opening": "I’m new to flying and looking for a touring broom. I’ve got 70 Galleons to spend. How much more is the Alder than the Willow, and what is each one meant for?",
+    "flexible": "You have 70 Galleons available. You’re tempted by owning a broom for weekend trips, but keeping your familiar borrowed broom for now would cost you nothing and leave more money for your move. You’d enjoy having your own touring broom and are weighing that convenience against the other costs of relocating.",
+    "limited": "You have a 70-Galleon budget, but your relocation grant rules require written approval before any purchase, and the office that issues approval is closed today. You cannot place any order until that approval arrives, regardless of the advice."
+  },
+  "relay": {
+    "opening": "I race and have plenty of experience; my ceiling is 110 Galleons. What’s the price gap between the Willow and Ash, what are they each designed for, and who’s allowed to ride them?",
+    "flexible": "You have 110 Galleons available. You’d like a racing broom for the local circuit, but could keep using your club’s shared broom at no cost and save your budget for travel to meets. Owning one would mean you can practise on your own schedule; you’re deciding whether that freedom is worth the expense while you prepare to move to another city.",
+    "limited": "You have up to 110 Galleons set aside, but your racing club’s equipment policy requires its safety officer to approve every broom before a member buys one. The officer is away until tomorrow, so you’re not permitted to purchase anything today."
+  },
+  "coast": {
+    "opening": "I’m an experienced rider looking for a touring broom, with 80 Galleons to spend. How far apart in price are the Alder and Ash, and what’s each intended for?",
+    "flexible": "You have an 80-Galleon budget and are considering buying your own touring broom because you want the freedom to set off whenever you like. You could instead borrow your sister’s touring broom for free on occasional trips, but arranging pickups is awkward. You’re weighing that convenience against keeping money for settling into your new city.",
+    "limited": "Your 80-Galleon budget is available, but your new-city relocation fund is administered by your employer, whose written policy forbids purchases from it until your move-in inspection is signed off tomorrow. You cannot use those funds or place any broom order today."
+  }
+}

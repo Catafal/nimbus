@@ -1,0 +1,17 @@
+{
+  "river": {
+    "opening": "I’m new to flying and want to tour. I’ve got 60 Galleons to spend. How much more is the Alder Rambler than the Willow Wisp, and what’s each one meant for?",
+    "flexible": "You have 60 Galleons available, and your employer matches up to 30 Galleons of your personal spending on a broom. You’re weighing the extra cost of a touring broom against keeping more of your budget free for an unplanned weekend trip. You like the idea of a longer ride, but also want room for that trip.",
+    "limited": "You have enough saved to consider a broom, and your employer normally matches personal spending on approved equipment. But your employer’s required approval system is down today, and its rules prohibit purchases before approval—even if you can pay the full amount yourself. It will not be available again until tomorrow, so you cannot buy any broom today."
+  },
+  "relay": {
+    "opening": "I’ve been racing for years and have 100 Galleons for a broom. What’s the price gap between the Willow Wisp and Ash Comet, what are they for, and who can ride each?",
+    "flexible": "You have 100 Galleons, and your employer matches up to 40 Galleons of your own spending on a broom. You’re considering whether to spend more on racing equipment or keep money aside for a family visit. You’ve been training for a local race, though your sister has also been asking you to join her for beginner lessons.",
+    "limited": "You have 100 Galleons set aside, and your employer’s personal-spending match would normally apply to an eligible broom. Your employer has temporarily frozen all equipment purchases while it investigates a payroll error; the freeze applies even to purchases made entirely with your own money. The freeze remains in force through today, so no broom purchase is possible now."
+  },
+  "coast": {
+    "opening": "I’m an experienced rider looking to tour, with 70 Galleons to spend. How much more is the Ash Comet than the Alder Rambler, and what’s each designed for?",
+    "flexible": "You have 70 Galleons, and your employer matches up to 20 Galleons of your personal spending on a broom. You’re weighing the cost of a suitable touring broom against using some of your budget for a night away; you’re keen to make more weekend trips with your partner. A racing broom is an alternative to consider only if you change your budget, not a purchase you can currently afford.",
+    "limited": "You have 70 Galleons saved, and your employer offers a match on personal spending. However, the employer’s matching plan requires the purchase to be charged to its equipment account, and that account has been locked until a scheduled audit ends tomorrow. The rules bar you from buying equipment with personal funds while the account is locked, so you cannot purchase any broom today."
+  }
+}

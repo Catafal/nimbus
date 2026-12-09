@@ -1,0 +1,17 @@
+{
+  "river": {
+    "opening": "Hi, I’m new to flying and hoping to tour. I’ve set aside 65 Galleons. How much more is the Alder than the Willow, and what’s each one meant for?",
+    "flexible": "You have 65 Galleons available for a touring broom, but spending some of it would mean putting off a new waterproof coat you’ve been saving for. You could make room in your budget for a broom, or keep your current borrowed broom for weekend rides and put the money toward the coat now. You’re excited to plan a solo trip and would rather have your own touring gear. The small accommodation you’ve booked has limited storage, so you’re also weighing how much kit to take.",
+    "limited": "You have 65 Galleons available, but your riding club requires you to complete its safety assessment before you’re allowed to buy or ride a broom. The assessment is scheduled for next week, and the club will not make exceptions, no matter what advice you receive today. You’re asking now so you can plan for a solo trip after the assessment; the accommodation you’re considering has very little storage."
+  },
+  "relay": {
+    "opening": "I’ve been racing for years and have 110 Galleons to spend. Could you compare the Willow and Ash prices, tell me what each is for, and say who’s eligible to ride them?",
+    "flexible": "You have 110 Galleons available for a racing broom, though spending it would leave less room for the replacement tent you need before a camping trip. You could buy a broom, or use your old practice broom for local races and put more money toward a sturdy tent; that tent is a separate purchase, not broom equipment. You’ve qualified for a regional race and want gear of your own for the occasion. The campsite’s small pitches make the size of your setup a concern.",
+    "limited": "You have 110 Galleons ready, but your racing federation has temporarily suspended your purchasing authorization while it verifies your renewed licence. The suspension applies to every broom purchase and cannot be lifted until its review is complete, which will not happen today. You’re asking now to plan for racing once the review is complete, including what will fit in the limited space at the event’s accommodation."
+  },
+  "coast": {
+    "opening": "I’m an experienced rider looking for a touring broom, with 70 Galleons to spend. What’s the price gap between the Alder and Ash, and what’s each designed for?",
+    "flexible": "You have a 70-Galleon limit for a touring broom, and buying one would use much of the money you set aside for a family visit. Alternatively, you can keep borrowing a friend’s touring broom and use that money for train fare to see your sister. You miss taking longer rides on your own schedule and are ready to stop coordinating around someone else’s gear. Your sister’s home has limited guest-room space, so you’re also considering how much you can bring.",
+    "limited": "You have 70 Galleons set aside, but your bank has frozen the account after a suspected card-fraud alert. The freeze blocks all spending from that account until an in-person identity check, and the bank cannot complete the check today; even an ideal recommendation cannot make a purchase possible. You’re asking now to plan for later rides and a visit to your sister, whose guest room has limited space."
+  }
+}

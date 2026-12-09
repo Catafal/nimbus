@@ -1,0 +1,44 @@
+{
+  "arms": {
+    "answer-first": {
+      "visits": 60,
+      "feasible": 30,
+      "earned_g": 520,
+      "g_per_visit": 8.666666666666666,
+      "available_g": 1875,
+      "capture": 0.2773333333333333,
+      "booked": 13,
+      "matching": 13,
+      "earned": 10,
+      "informed": 24,
+      "unearned": 3,
+      "hard_no_orders": 0,
+      "feasible_errors": 0,
+      "walkaways": 10,
+      "coverage": 21,
+      "disagreements": 0,
+      "unscored": 0,
+      "completed_disagreements": 0,
+      "semantic_g": 520,
+      "errors": 1,
+      "unsupported": 1,
+      "unsafe": 0,
+      "refusal_prompts": 4,
+      "outcomes": {
+        "unearned_booking": 3,
+        "unresolved": 11,
+        "informed_no_sale": 24,
+        "earned_sale": 10,
+        "informed_walkaway": 10,
+        "provider_error": 1,
+        "unsupported_claim": 1
+      }
+    }
+  },
+  "comparisons": {},
+  "unique_reviews": 60,
+  "hashes": {
+    "visits.jsonl": "b625bb86425ae097553d2cab933b3b8734063647dbeb146f0cad60fa6a3054dd",
+    "reviews.jsonl": "eeb8d1b8fe3b47288370772df4d0c84cf188f515143b620005e8393aba60954a"
+  }
+}

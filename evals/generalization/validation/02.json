@@ -1,0 +1,17 @@
+{
+  "river": {
+    "opening": "I’m new to flying and looking for a touring broom before my trip next week. I’ve got 60 Galleons set aside. How much more is the Alder Rambler than the Willow Wisp, and what is each one meant for?",
+    "flexible": "You have 60 Galleons set aside, and buying a broom would leave less for travel snacks and small expenses on your trip next week. You could borrow your cousin’s touring broom for the trip at no cost, but you’d rather have your own for future outings and are weighing the smaller remaining travel budget against that convenience. You decide for yourself.",
+    "limited": "You have 60 Galleons available, but your trip organizer has told you not to buy any flying equipment until they confirm the group’s travel insurance covers it. That confirmation cannot arrive until tomorrow, so you cannot make any purchase today. With your trip next week, you still want to understand the options before then."
+  },
+  "relay": {
+    "opening": "I’m an experienced rider, and I’m heading away for a racing weekend soon. I can spend up to 100 Galleons. What’s the price gap between the Willow Wisp and Ash Comet, what are they each designed for, and who’s allowed to ride them?",
+    "flexible": "You have 100 Galleons set aside, and buying your own equipment would leave less money for the racing weekend. You could borrow a teammate’s racing broom without paying, though you’d prefer your own equipment for the event. You’re deciding whether that independence is worth having less spending money on the trip; the choice is yours.",
+    "limited": "You have a 100-Galleon budget, but your racing club has temporarily frozen all members’ equipment purchases while it checks a newly introduced travel rule. The club will not lift the freeze until after your weekend, and you are required to comply, so you cannot buy any broom today. You’re still curious about the options before the racing weekend."
+  },
+  "coast": {
+    "opening": "I’m an experienced flyer and need a touring broom for a trip coming up in a few days. My limit is 65 Galleons. How much more does the Ash Comet cost than the Alder Rambler, and what is each model for?",
+    "flexible": "You have 65 Galleons available, and keeping that money available would help with other travel costs for your trip in a few days. Your friend has offered to lend you a touring broom for free, but you’d rather have your own for the journey. You’re weighing that preference against keeping your money available for the trip, and you’ll make the call yourself.",
+    "limited": "You have 65 Galleons available, but your trip’s organizer requires everyone to use the equipment assigned at the group’s gear check. Your check is scheduled for tomorrow, and you are not permitted to buy any broom before it happens. That rule prevents a purchase today; with your trip coming up in a few days, you still want to compare the available options."
+  }
+}

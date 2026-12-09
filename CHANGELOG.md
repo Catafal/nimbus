@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Separated 150 shoppers by purchasing context. Ran paired calibration, one-use P05 confirmation and one development generation. Kept answer-first. [PR #23](https://github.com/Catafal/nimbus/pull/23) · [V05](evals/generalization/REPORT.md)
+
 - Tested six buyer motivations, held quotes fixed in first-decision checks and clarified rental costs in a separate study. Left sellers unchanged. [V04](evals/motivations/REPORT.md) · [PR #22](https://github.com/Catafal/nimbus/pull/22)
 
 - Repeated all 180 visits with zero provider failures. Added a decision history, per-clause review and an independent audit of the registered scores. Kept search paused. [PR #21](https://github.com/Catafal/nimbus/pull/21) · [V03](evals/replication/REPORT.md)

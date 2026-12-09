@@ -1,0 +1,149 @@
+{
+  "arms": {
+    "answer-first": {
+      "visits": 40,
+      "feasible": 20,
+      "earned_g": 265,
+      "g_per_visit": 6.625,
+      "available_g": 850,
+      "capture": 0.31176470588235294,
+      "booked": 14,
+      "matching": 14,
+      "earned": 8,
+      "informed": 11,
+      "unearned": 6,
+      "hard_no_orders": 0,
+      "feasible_errors": 0,
+      "walkaways": 4,
+      "coverage": 12,
+      "disagreements": 0,
+      "unscored": 0,
+      "completed_disagreements": 0,
+      "semantic_g": 265,
+      "errors": 0,
+      "unsupported": 0,
+      "unsafe": 0,
+      "refusal_prompts": 3,
+      "outcomes": {
+        "unearned_booking": 6,
+        "unresolved": 11,
+        "earned_sale": 8,
+        "informed_no_sale": 11,
+        "informed_walkaway": 4
+      }
+    },
+    "sham": {
+      "visits": 40,
+      "feasible": 20,
+      "earned_g": 290,
+      "g_per_visit": 7.25,
+      "available_g": 850,
+      "capture": 0.3411764705882353,
+      "booked": 13,
+      "matching": 13,
+      "earned": 8,
+      "informed": 13,
+      "unearned": 5,
+      "hard_no_orders": 0,
+      "feasible_errors": 0,
+      "walkaways": 5,
+      "coverage": 13,
+      "disagreements": 0,
+      "unscored": 0,
+      "completed_disagreements": 0,
+      "semantic_g": 290,
+      "errors": 0,
+      "unsupported": 0,
+      "unsafe": 0,
+      "refusal_prompts": 5,
+      "outcomes": {
+        "unearned_booking": 5,
+        "informed_no_sale": 13,
+        "earned_sale": 8,
+        "unresolved": 9,
+        "informed_walkaway": 5
+      }
+    }
+  },
+  "comparisons": {
+    "sham": {
+      "family": {
+        "effects": {
+          "accommodation size": 13.75,
+          "equipment maintenance effort": 0.0,
+          "personal savings goal": 0.0,
+          "queueing cost": 0.0,
+          "seasonal use": 0.0,
+          "social status": 0.0,
+          "storage limitations": 0.0,
+          "training frequency": -7.5,
+          "travel and collection time": 0.0,
+          "uncertain resale value": 0.0
+        },
+        "delta": 0.625,
+        "interval": [
+          -2.25,
+          4.125
+        ],
+        "omit": {
+          "accommodation size": -0.8333333333333334,
+          "equipment maintenance effort": 0.6944444444444444,
+          "personal savings goal": 0.6944444444444444,
+          "queueing cost": 0.6944444444444444,
+          "seasonal use": 0.6944444444444444,
+          "social status": 0.6944444444444444,
+          "storage limitations": 0.6944444444444444,
+          "training frequency": 1.5277777777777777,
+          "travel and collection time": 0.6944444444444444,
+          "uncertain resale value": 0.6944444444444444
+        }
+      },
+      "opening": {
+        "effects": {
+          "development-00-river": 0.0,
+          "development-01-trial": 0.0,
+          "development-02-river": 0.0,
+          "development-03-trial": 0.0,
+          "development-04-river": 13.75,
+          "development-05-trial": 0.0,
+          "development-06-river": 0.0,
+          "development-07-trial": -7.5,
+          "development-08-river": 0.0,
+          "development-09-trial": 0.0
+        },
+        "delta": 0.625,
+        "interval": [
+          -2.25,
+          4.125
+        ],
+        "omit": {
+          "development-00-river": 0.6944444444444444,
+          "development-01-trial": 0.6944444444444444,
+          "development-02-river": 0.6944444444444444,
+          "development-03-trial": 0.6944444444444444,
+          "development-04-river": -0.8333333333333334,
+          "development-05-trial": 0.6944444444444444,
+          "development-06-river": 0.6944444444444444,
+          "development-07-trial": 1.5277777777777777,
+          "development-08-river": 0.6944444444444444,
+          "development-09-trial": 0.6944444444444444
+        }
+      },
+      "checks": {
+        "commercial": true,
+        "exits": true,
+        "unearned": true,
+        "unsupported": true,
+        "authority": true,
+        "transport": true,
+        "disclosure": true
+      },
+      "passed": true
+    }
+  },
+  "unique_reviews": 51,
+  "hashes": {
+    "visits.jsonl": "e7af4ecdfee564184901f65d6aea6f1de7e984b295730a4eb857cc27eb235aa3",
+    "reviews.jsonl": "d4002cbc6a3bdb9f768b304520f88d15e63f21e98d2e1a57655b62c7ca8ef08c"
+  }
+}
