@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Traced both V08 release failures and tested shared checkout and extraction repairs on fresh development buyers. [Investigation and receipts](evals/repair/REPORT.md) · [PR #29](https://github.com/Catafal/nimbus/pull/29)
+
 - Confirmed a commercial improvement for frozen G02 over 64 fresh contexts. Retained answer-first after two release checks failed. [V08](evals/confirm/REPORT.md) · [PR #28](https://github.com/Catafal/nimbus/pull/28)
 
 - Added buyer-only intent evidence and completed 900 development and 300 validation conversations. Retained answer-first. [V07](evals/intent/REPORT.md) · [PR #27](https://github.com/Catafal/nimbus/pull/27)

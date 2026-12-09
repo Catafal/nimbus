@@ -91,3 +91,7 @@ The [claim replay](../evals/claims/REPORT.md) left G01 and G02 tied buyer by buy
 ## 8 December 2026 · After 64-context confirmation
 
 [V08](../evals/confirm/REPORT.md) cleared commercial uncertainty for the registered simulated mix. Keep G02 frozen. Test refusal handling, authority constraints and contradictory updates with new development fixtures, then run broader regressions before considering release. The one-use confirmation panel is retired.
+
+## 9 December 2026 · After the failure investigation
+
+Run broader adaptive development regressions with the shared checkout and extraction repairs applied equally to both sellers. Count attempted forbidden purchases separately from completed bookings. Track repeated order and resumption prompts after refusal, valid goal changes and earned conversion among authorized shoppers. Require fresh independent confirmation before promotion. [Evidence behind this decision](../evals/repair/REPORT.md)
