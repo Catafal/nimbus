@@ -42,7 +42,11 @@ def build():
         for cohort in ("negotiation", "objections"):
             arms = ledger[f"{code}-{cohort}"]["arms"]
             experiments[code][cohort] = {k: [m["earned_g"], m["visits"]] for k, m in arms.items()}
-    history = [{**{k: row[k] for k in ("id", "suite", "date", "change", "result", "decision", "report")},
+    decisions = json.loads((HERE / "decisions.json").read_text())
+    if decisions.keys() != ledger.keys() or not all(d.startswith("I ") for d in decisions.values()):
+        raise ValueError("Every frozen ledger entry needs Jordi's first-person decision.")
+    history = [{**{k: row[k] for k in ("id", "suite", "date", "change", "result", "report")},
+                "decision": decisions[row["id"]],
                 "arms": {arm: [m["earned_g"], m["visits"]] for arm, m in row["arms"].items()}}
                for row in ledger.values()]
     return dict(revision=REV, history=history, confirm=sellers(confirm["arms"]), quiet=sellers(quiet["arms"]),
