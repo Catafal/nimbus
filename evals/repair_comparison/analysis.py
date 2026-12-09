@@ -74,8 +74,10 @@ def run(write=False):
     rows = records(RUN / "scores.jsonl")
     archive = HERE.parent / "intent/development/scores.jsonl"
     history = [r for r in records(archive) if r["arm"] in ARMS]
-    arms = json.loads((RUN / "summary.json").read_text())["arms"]
-    results, buyers = outputs(rows, history, arms)
+    summary = json.loads((RUN / "summary.json").read_text())
+    results, buyers = outputs(rows, history, summary["arms"])
+    controls = summary["signal_controls"]
+    results["checks"]["buyer_language_controls"] = bool(controls) and all(controls.values())
     files = {"comparison.json": json.dumps(results, indent=2) + "\n",
              "buyers.jsonl": "".join(json.dumps(b) + "\n" for b in buyers)}
     for filename, body in files.items():
