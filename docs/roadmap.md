@@ -95,3 +95,7 @@ The [claim replay](../evals/claims/REPORT.md) left G01 and G02 tied buyer by buy
 ## 9 December 2026 · After the failure investigation
 
 Run broader adaptive development regressions with the shared checkout and extraction repairs applied equally to both sellers. Count attempted forbidden purchases separately from completed bookings. Track repeated order and resumption prompts after refusal, valid goal changes and earned conversion among authorized shoppers. Require fresh independent confirmation before promotion. [Evidence behind this decision](../evals/repair/REPORT.md)
+
+## 9 December 2026 · After the paired development regression
+
+Keep G02 frozen. Make a paused shop answer subsequent questions without repeating checkout instructions, and verify explicit reopening still works for authorized shoppers. Calibrate genuine changes of riding goal against farewells and outside options. Repeat the development comparison before commissioning another independent panel. [V09 results and decision](../evals/repair_comparison/REPORT.md)

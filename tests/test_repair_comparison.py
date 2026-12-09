@@ -29,3 +29,13 @@ class Design(TestCase):
         self.assertFalse(summary["checks"]["goal_revisions"])
         with self.assertRaises(ValueError):
             analysis.outputs(rows[:-1], rows, metrics)
+
+    def test_published_results_match_replayed_evidence(self):
+        study.execute("verify")
+        result = analysis.run()
+        self.assertEqual(len(result["comparison"]["effects"]), 10)
+        ledger = analysis.records(study.HERE.parent / "reports/experiments.jsonl")
+        entry, = [e for e in ledger if e["id"] == "V09-development"]
+        from_entry = entry["arms"]
+        from_run = json.loads((study.RUN / "summary.json").read_text())["arms"]
+        self.assertEqual(from_entry, from_run)

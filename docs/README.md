@@ -2,6 +2,7 @@
 
 | What you’re looking for | Where it lives |
 | --- | --- |
+| Compare both sellers on the repaired development checkout | [V09 results, pressure and decision](../evals/repair_comparison/REPORT.md) |
 | Trace the two failed V08 checks and replay the development repairs | [Failure investigation and new evidence](../evals/repair/REPORT.md) |
 | Check how many contexts are needed and why G02 stayed frozen | [V08 sample size and results](../evals/confirm/REPORT.md) · [Decision](decisions.md#8-december-2026--independent-confirmation) |
 | Trace the change-of-use investigation and hidden validation | [AI review roles](../evals/intent/investigation.md) · [V07 results](../evals/intent/REPORT.md) |

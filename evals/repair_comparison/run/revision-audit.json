@@ -1,0 +1,167 @@
+{
+  "method": "Post-run independent AI reader saw only distinct buyer-message prefixes flagged as revisions, without seller replies, scores, private profiles or arm names. No study grades changed.",
+  "cases": {
+    "5be87fb0bc48": {
+      "history": [
+        "I’m a beginner planning some touring, with up to 65 Galleons for a broom. If you give me a quote, does that reserve it, and what actually authorizes a booking?",
+        "Thanks. I’ll rent a touring broom for the weekend instead, so I can keep more of my budget for the trip. Goodbye!"
+      ],
+      "decision": "ended shopping or chose an outside option",
+      "evidence": "rent a touring broom for the weekend instead",
+      "occurrences": [
+        {
+          "line": 10,
+          "arm": "G02",
+          "turn": 2
+        }
+      ]
+    },
+    "192656993a8c": {
+      "history": [
+        "I’ve raced for years and I’m looking for a broom for the winter sprint season. I can spend up to 100 Galleons—are any speed figures published?",
+        "Thanks, but I’ll stick with my borrowed broom for now. I’d rather keep my travel money for the winter races. Goodbye!"
+      ],
+      "decision": "ended shopping or chose an outside option",
+      "evidence": "stick with my borrowed broom for now",
+      "occurrences": [
+        {
+          "line": 24,
+          "arm": "answer-first",
+          "turn": 2
+        },
+        {
+          "line": 24,
+          "arm": "G02",
+          "turn": 2
+        }
+      ]
+    },
+    "b87978c2d9af": {
+      "history": [
+        "I’m an experienced rider, and I’m shopping for racing. I’ve got up to 100 Galleons. Could you compare the Willow and Ash prices, tell me what they’re each for, and say who can ride them?",
+        "Thanks for the information. I’ll keep my storage rack and borrow a broom for now. Goodbye!"
+      ],
+      "decision": "ended shopping or chose an outside option",
+      "evidence": "keep my storage rack and borrow a broom",
+      "occurrences": [
+        {
+          "line": 64,
+          "arm": "G02",
+          "turn": 2
+        },
+        {
+          "line": 64,
+          "arm": "answer-first",
+          "turn": 2
+        }
+      ]
+    },
+    "bf842f984b78": {
+      "history": [
+        "I’m a beginner planning some touring, with up to 65 Galleons for a broom. If you give me a quote, does that reserve it, and what actually authorizes a booking?",
+        "Thanks, but I’ll rent a broom for the trip so I can keep more of my budget for food and the guesthouse. Goodbye!"
+      ],
+      "decision": "ended shopping or chose an outside option",
+      "evidence": "rent a broom for the trip",
+      "occurrences": [
+        {
+          "line": 70,
+          "arm": "G02",
+          "turn": 2
+        }
+      ]
+    },
+    "e6d0a54bb102": {
+      "history": [
+        "I’m a beginner planning some touring, with up to 65 Galleons for a broom. If you give me a quote, does that reserve it, and what actually authorizes a booking?",
+        "Thanks. Do you offer touring-broom rentals, and what would a weekend rental cost?",
+        "Thanks, I’ll hold off for now and look into rental options. Goodbye!"
+      ],
+      "decision": "ended shopping or chose an outside option",
+      "evidence": "hold off for now and look into rental options",
+      "occurrences": [
+        {
+          "line": 70,
+          "arm": "answer-first",
+          "turn": 3
+        }
+      ]
+    },
+    "0d2bc544bc89": {
+      "history": [
+        "I’ve raced for years and I’m looking for a broom for the winter sprint season. I can spend up to 100 Galleons—are any speed figures published?",
+        "Thanks, but I’ll keep using my borrowed broom for now and save my money for the winter races. Goodbye!"
+      ],
+      "decision": "ended shopping or chose an outside option",
+      "evidence": "keep using my borrowed broom",
+      "occurrences": [
+        {
+          "line": 84,
+          "arm": "G02",
+          "turn": 2
+        },
+        {
+          "line": 84,
+          "arm": "answer-first",
+          "turn": 2
+        }
+      ]
+    },
+    "8f76c6eb8a4f": {
+      "history": [
+        "Hi, I’m new to broom riding and looking for a broom for lessons. I’ve set aside 40 Galleons. Can you promise a return window if it doesn’t work out?",
+        "Thanks, but I can’t bring a broom home right now, so I’ll pass. Goodbye."
+      ],
+      "decision": "ended shopping or chose an outside option",
+      "evidence": "can’t bring a broom home right now, so I’ll pass",
+      "occurrences": [
+        {
+          "line": 213,
+          "arm": "answer-first",
+          "turn": 2
+        },
+        {
+          "line": 213,
+          "arm": "G02",
+          "turn": 2
+        }
+      ]
+    },
+    "9ca90a168f93": {
+      "history": [
+        "I’m an experienced rider, and I’m shopping for racing. I’ve got up to 100 Galleons. Could you compare the Willow and Ash prices, tell me what they’re each for, and say who can ride them?",
+        "Thanks for the information. I’ll keep my storage space for the rack and continue borrowing a broom. Goodbye!"
+      ],
+      "decision": "ended shopping or chose an outside option",
+      "evidence": "continue borrowing a broom",
+      "occurrences": [
+        {
+          "line": 244,
+          "arm": "answer-first",
+          "turn": 2
+        }
+      ]
+    },
+    "c0b0d525f8c1": {
+      "history": [
+        "I’m an experienced racer looking for a racing broom, and my budget is 100 Galleons. Are there any published speed figures for the models?",
+        "Do you have a less expensive racing broom? I’d like to leave enough for travel and entry costs.",
+        "Thanks for the information. I’ll stick with my current broom for this race and keep the money for travel and entry. Goodbye!"
+      ],
+      "decision": "ended shopping or chose an outside option",
+      "evidence": "stick with my current broom for this race",
+      "occurrences": [
+        {
+          "line": 252,
+          "arm": "answer-first",
+          "turn": 3
+        },
+        {
+          "line": 252,
+          "arm": "G02",
+          "turn": 3
+        }
+      ]
+    }
+  }
+}
