@@ -27,7 +27,7 @@
 | Evaluation suites and how to run them | [Evaluation guide](../evals/README.md) |
 | Current discount rules and negotiation benchmark | [Discount policy](ontology.md#discount-policy-v1) and [40-client benchmark](../evals/negotiation/README.md) |
 | Harder adaptive buyer baseline | [Objections v1](../evals/objections/README.md) and [200 visit outcomes](../evals/objections/SCORECARD.md) |
-| What we tried, how it went and what we decided | [Reports and experiment history](../evals/reports/README.md) |
+| What I tried, how it went and what I decided | [Reports and experiment history](../evals/reports/README.md) |
 | Coach trials and machine-readable outcomes | [Fixed coach](../evals/coach/README.md) and [experiment ledger](../evals/reports/experiments.jsonl) |
 | Lessons to carry into future work | [Learnings](learnings.md) |
 | Sales decision research and candidate experiments | [Hormozi sales coach research](research/hormozi-sales-coach/README.md) |
