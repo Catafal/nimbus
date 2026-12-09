@@ -2,6 +2,7 @@
 
 | What you’re looking for | Where it lives |
 | --- | --- |
+| Check whether advice changes purchases and audit comparison grades | [Decision](../evals/sensitivity/plan.md) · [Evidence](../evals/sensitivity/REPORT.md) |
 | Trace coaching decisions, specialist selection and confirmation | [Method and replay](../evals/evolution/README.md) · [Ancestry](../evals/evolution/search/ANCESTRY.md) · [Confirmation](../evals/evolution/search/REPORT.md) |
 | Reproduce paired calibration and unseen-buyer validation | [V01 methods](../evals/validation/README.md) · [Results](../evals/validation/REPORT.md) |
 | Diagnose missed sales and compare potential recoveries | [Offline sales analyst](../evals/analyst/README.md) · [Findings](../evals/analyst/REPORT.md) |

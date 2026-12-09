@@ -4,6 +4,7 @@ Use `make check` for offline regression tests and saved-evidence checks. Use the
 
 | Suite | When to use it | Readout |
 | --- | --- | --- |
+| [V02 buyer sensitivity](sensitivity/README.md) | Check response to withheld advice while preserving price and booking authority. | [Booking differences, disclosure audit and outage bounds](sensitivity/REPORT.md) |
 | [V01 paired validation](validation/README.md) | Calibrate same-seller noise, verify shared prefixes and audit new buyers. | [A/A](validation/aa/SCORECARD.md) · [Holdout](validation/holdout/SCORECARD.md) |
 | [X10 pilot](coach/x10/plan.md) | Check indirect voucher intent and negative cases. | [Results](coach/x10/REPORT.md) |
 | [Voucher guidance](coach/x09/REPORT.md) | Test explaining redemption separately from granting a discount. | [Negotiation](coach/x09/negotiation/SCORECARD.md) · [Objections](coach/x09/objections/SCORECARD.md) |

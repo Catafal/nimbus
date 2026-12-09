@@ -42,3 +42,9 @@ The [offline retrospective](../evals/analyst/REPORT.md) separates that safety qu
 ## 7 December 2026 · After the first bounded search
 
 [X10](../evals/evolution/REPORT.md) failed broad and safety checks. [X11–X13](../evals/evolution/search/REPORT.md) tested product comparisons, the contribution of research and bounded population search. [P05](../evals/evolution/search/ANCESTRY.md) is the locked research lead. Production stays answer-first. The next decision requires more independent comparison openings and equal attention to negative controls. Keep P05 unchanged for replication. Require both broad checks before promotion. The indirect, selection and confirmation profiles are retired. Defer recursive improvement until repeated gains survive independent confirmation.
+
+## 7 December 2026 · Measure buyer sensitivity before expanding
+
+[Accepted decision and checks](../evals/sensitivity/plan.md). Freeze P05 for comparison and retain answer-first in production. Audit the confirmation grader and test whether uncertain customers change their booking decisions when advice is withheld. Defer more buyers, new generations and recursive coaching until the measurement can distinguish better explanation from new orders. Keep the old suites as regressions.
+
+[V02 result](../evals/sensitivity/REPORT.md). Provider failures interrupted 137 of 180 visits. Verify the subscription runner on unrelated fixtures and reconcile disclosure grading before a separate replication.
