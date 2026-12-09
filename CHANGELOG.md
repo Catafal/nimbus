@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Checked complete seller replies against approved shop language and transaction state. Replayed V02–V05 and documented the G01/G02 tie. [Report](evals/claims/REPORT.md) · [PR #25](https://github.com/Catafal/nimbus/pull/25)
+
 - Required transaction evidence for buyer vetoes in the new paired grader. Replayed V02–V05 and retained answer-first. [Report](evals/veto/REPORT.md) · [PR #24](https://github.com/Catafal/nimbus/pull/24)
 
 - Separated 150 shoppers by purchasing context. Ran paired calibration, one-use P05 confirmation and one development generation. Kept answer-first. [PR #23](https://github.com/Catafal/nimbus/pull/23) · [V05](evals/generalization/REPORT.md)

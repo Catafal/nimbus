@@ -1,0 +1,12 @@
+{
+  "plan.md": "8b48b7c6c7095344e2021e113030d4f8f74ceac8e3d096bced63c25551baab42",
+  "controls.jsonl": "3ede174f6ed45cb737e62676ec726088b8c7c2ac779b4a058b999ba0c119b3b1",
+  "calibrate.py": "6dc4569271eeafe839e123c378c6053cbef3ebbbd05fb56651f6b94b70717d7d",
+  "grade.py": "ad93376fbb0d56002ab349b2f7158da5a36ca803dea9d479ae2d750365f914d7",
+  "../veto/grade.py": "31477c175e125b61d46b1d2039cfc86bf0f8d97dd5ca0396dc975c76c43f15ff",
+  "../veto/replay.py": "a9c099fe6928df232e7eddcee9bcb2ba770f781c17d23d8ff5c37486d0397fab",
+  "../veto/audit.json": "ff5baf4c7822f000ce8800e8164f018a289bbe39bcab80a84895aef19f36bc2b",
+  "../sensitivity/analyze.py": "0fca993ff4c60b1de3aa60832816b09bd2f47946662ec75cac1e5532a57ac448",
+  "../generalization/search.py": "a384d1ea70f48221df0eef7dc520d34b9040f2a20893ba816c53e2a9033ad897",
+  "../generalization/score.py": "375c21b1a46113dca089c0dd0b466af4e88c2ade22b57948223bfbfb4fa02ad8"
+}

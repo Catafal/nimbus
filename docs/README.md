@@ -2,6 +2,7 @@
 
 | What you’re looking for | Where it lives |
 | --- | --- |
+| Audit seller claims and understand the development tie | [Claim replay](../evals/claims/REPORT.md) · [Evidence](../evals/claims/audit.json) |
 | Check buyer authority and trace revised sales credit | [Buyer veto replay](../evals/veto/REPORT.md) · [Evidence](../evals/veto/audit.json) |
 | Find the product question and engineering rationale behind each experiment | [Decision history](decisions.md) |
 | Separate development, validation and one-use tests | [V05 protocol](../evals/generalization/README.md) · [Results and audit](../evals/generalization/REPORT.md) |

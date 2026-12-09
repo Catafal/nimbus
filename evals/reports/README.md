@@ -1,5 +1,7 @@
 # Evaluation reports and experiment history
 
+**Seller claim retrospective** · [Decision and metrics](../claims/REPORT.md) · [Turn evidence](../claims/audit.json). Reuses the same 1,475 outcomes as the authority audit and adds no ledger visits.
+
 **Buyer veto retrospective** · [Decision and metrics](../veto/REPORT.md) · [Disputes and remaining claims](../veto/audit.json). Reuses 1,475 outcomes and adds no visits to the ledger.
 
 [Decision history and trade-offs](../../docs/decisions.md)

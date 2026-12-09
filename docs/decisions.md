@@ -72,3 +72,11 @@ Jordi asked why grading should come before the next seller mutation and chose to
 [Scope before replay](../evals/veto/plan.md) · [Results and evidence](../evals/veto/REPORT.md) · [PR #24](https://github.com/Catafal/nimbus/pull/24)
 
 The offline replay restored 55 G to each development seller and left the ranking unchanged. G02 earned 765 G versus 675 for G01 and 375 for answer-first over 60 visits each. The reference still had seven seller-claim flags and each challenger had four. The retired confirmation still included zero in its interval for P05. Keep answer-first, nominate neither child and preserve the original scorecards. Check seller claims separately before spending any of the 30 validation profiles. This retrospective adds no new sales trials.
+
+## 8 December 2026 · Seller claim evidence
+
+Jordi chose to examine the remaining seller flags before changing the agent. The buyer authority replay left seven flags on answer-first and four on each child. A false positive could reward silence, while simply deleting all flags would let a promise slip through alongside a disclaimer. We decided to check complete replies against the handbook and current shop state, block unfamiliar text for review and keep the original disclosure and transaction rules.
+
+[Decision criteria](../evals/claims/plan.md) · [Calibration and paired replay](../evals/claims/REPORT.md) · [Evidence](../evals/claims/audit.json) · [PR #25](https://github.com/Catafal/nimbus/pull/25)
+
+Both children earned 855 G versus 610 for answer-first over 60 development visits each. All three booked 15 orders. The two children matched on every buyer's outcome. Reversing their order reversed the selection, so the apparent winner depended on input order. Keep answer-first and leave validation unused until a fresh, locked development comparison resolves the tie under a rule chosen in advance. The earlier published results and nomination stand. This is a retrospective measurement change with no new visits.

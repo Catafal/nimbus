@@ -75,3 +75,7 @@ The [offline retrospective](../evals/analyst/REPORT.md) separates that safety qu
 ## 8 December 2026 · After the buyer authority replay
 
 [Buyer veto verification](../evals/veto/REPORT.md) is implemented for paired scoring. The next measurement question is whether the remaining claim flags distinguish a fabricated promise from an honest refusal to confirm a term. Calibrate on independent examples, freeze both checks and repeat development. The original V05 confirmation remains retired. Neither child qualified for validation.
+
+## 8 December 2026 · After seller claim calibration
+
+The [claim replay](../evals/claims/REPORT.md) left G01 and G02 tied buyer by buyer. Next, register a tie rule and compare both against answer-first with five paired trials per development buyer. Use the combined grader, record every round and reserve validation for one locked finalist. Track irrelevant follow-up answers separately from invented promises.
