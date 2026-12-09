@@ -12,7 +12,9 @@ G02 earned 65.9% more simulated revenue per visit across 64 unseen contexts. One
 
 [Open the interactive dashboard](docs/demo/dashboard.html) · [Read the PDF](docs/demo/nimbus-field-notes.pdf) · [Why the demo is frozen](docs/decisions.md#demo-freeze) · [Browse every run](evals/reports/README.md)
 
-Download the dashboard HTML and open it in a browser to inspect the frozen runs and buyer conversations offline.
+Download the dashboard HTML and open it offline. **Buyer receipts** plays each recorded conversation in two synthetic voices and can jump to the decision turn. **Run history** charts earned Galleons per visit and same-run gains by seller, explains the fixed coach and GEPA-inspired search, and indexes every ledger entry. Playback uses embedded audio.
+
+For the demo build, `python3 docs/demo/dashboard_data.py --check` reconciles the embedded results and voice transcript fingerprints with the frozen evidence. To regenerate audio, run `docs/demo/dashboard_voice.py MODEL VOICES calls.json` with Python, Kokoro-ONNX 0.5.0, its [v1.0 model and voice pack](https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0), SoundFile and FFmpeg. Use `python3 docs/demo/dashboard_data.py --voice-asset calls.json` to embed the result.
 
 ## Visit the shop
 

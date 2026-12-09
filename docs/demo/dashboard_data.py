@@ -1,5 +1,7 @@
 """Refresh the portable dashboard from the tagged evidence. Use --check to detect drift."""
 import argparse
+import base64
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -40,7 +42,10 @@ def build():
         for cohort in ("negotiation", "objections"):
             arms = ledger[f"{code}-{cohort}"]["arms"]
             experiments[code][cohort] = {k: [m["earned_g"], m["visits"]] for k, m in arms.items()}
-    return dict(revision=REV, confirm=sellers(confirm["arms"]), quiet=sellers(quiet["arms"]),
+    history = [{**{k: row[k] for k in ("id", "suite", "date", "change", "result", "decision", "report")},
+                "arms": {arm: [m["earned_g"], m["visits"]] for arm, m in row["arms"].items()}}
+               for row in ledger.values()]
+    return dict(revision=REV, history=history, confirm=sellers(confirm["arms"]), quiet=sellers(quiet["arms"]),
                 interval=confirm["family"]["interval"], quietInterval=comparison["comparison"]["interval"],
                 checks=confirm["checks"], contexts=confirm["family"]["effects"], experiments=experiments,
                 reminders={k: sum(m["repeated_prompt_turns"] for m in quiet[k].values())
@@ -51,6 +56,7 @@ def build():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
+    parser.add_argument("--voice-asset", type=Path, help="Embed a freshly rendered JSON voice asset")
     args = parser.parse_args()
     file = HERE / "dashboard.html"
     old = file.read_text()
@@ -59,6 +65,24 @@ if __name__ == "__main__":
     new, count = re.subn(pattern, lambda m: m[1]+payload+m[2], old, flags=re.DOTALL)
     if count != 1:
         raise ValueError("Expected one embedded snapshot")
+    voice_pattern = r'(<script id="voice-assets" type="application/json">)(.*?)(</script>)'
+    voice = re.search(voice_pattern, new, flags=re.DOTALL)
+    if not voice:
+        raise ValueError("Missing voice asset block")
+    body = args.voice_asset.read_text() if args.voice_asset else voice[2]
+    calls = json.loads(body)
+    transcripts = json.loads(payload)["receipts"]
+    if calls.keys() != transcripts.keys():
+        raise ValueError("Voice assets must cover every receipt")
+    for key, call in calls.items():
+        turns = transcripts[key]["turns"]
+        starts = call["starts"]
+        if (call["transcript"] != hashlib.sha256(json.dumps(turns).encode()).hexdigest()
+                or len(starts) != 2 * len(turns) or starts[0] != 0
+                or not all(a < b for a, b in zip(starts, starts[1:] + [call["duration"]]))
+                or not base64.b64decode(call["mp3"], validate=True)):
+            raise ValueError(f"Voice asset differs from receipt {key}")
+    new = new[:voice.start(2)] + body + new[voice.end(2):]
     if args.check:
         if old != new:
             raise SystemExit("Dashboard differs from the frozen evidence")
