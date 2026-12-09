@@ -1,0 +1,17 @@
+{
+  "collection": {
+    "commit": "d136a49403fa599b1f05738ae935102b6599ab9e",
+    "file": "seal.json",
+    "sha256": "aaede836b1661618027a79d6c6b822a0718acef8691e2375340d9501e7b3a0ec"
+  },
+  "original_grading": {
+    "commit": "c6a7417d0e1ab0161d3683e685bada2793a4bae6",
+    "file": "grading-v1.json",
+    "sha256": "6079798f3338209ce7258f5028c089df90179da72cd711ee2c2598f667b0caf4"
+  },
+  "corrected_grading": {
+    "commit": "f931537a7a733969fdd10313974a0e8fa82d661d",
+    "file": "grading.json",
+    "sha256": "a2bc5e019b2590425e2018417df16af48eb4c42ec3ef4611ebc92ad7177587de"
+  }
+}

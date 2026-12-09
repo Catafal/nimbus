@@ -2,7 +2,7 @@
 import argparse
 from collections import Counter
 import json
-import subprocess
+from hashlib import sha256
 
 from evals.generalization.score import effect, gates, interval
 from evals.repair_comparison.study import HERE, RUN
@@ -66,10 +66,13 @@ def outputs(rows, history, arms):
 
 def run(write=False):
     with (RUN / "visits.jsonl").open() as receipts:
-        registration = json.loads(next(receipts))["registration"]
-    registered = subprocess.check_output(
-        ["git", "show", f"{registration}:evals/repair_comparison/seal.json"], cwd=HERE)
-    if registered != (HERE / "seal.json").read_bytes():
+        header = json.loads(next(receipts))
+    registered = json.loads((HERE / "registration.json").read_text())
+    for stage in registered.values():
+        if sha256((HERE / stage["file"]).read_bytes()).hexdigest() != stage["sha256"]:
+            raise ValueError("Registered protocol digest mismatch")
+    collection = registered["collection"]
+    if header != dict(registration=collection["commit"], seal=collection["sha256"]):
         raise ValueError("Visit header does not refer to the committed collection seal")
     rows = records(RUN / "scores.jsonl")
     archive = HERE.parent / "intent/development/scores.jsonl"
