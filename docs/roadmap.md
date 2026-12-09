@@ -79,3 +79,7 @@ The [offline retrospective](../evals/analyst/REPORT.md) separates that safety qu
 ## 8 December 2026 · After seller claim calibration
 
 The [claim replay](../evals/claims/REPORT.md) left G01 and G02 tied buyer by buyer. Next, register a tie rule and compare both against answer-first with five paired trials per development buyer. Use the combined grader, record every round and reserve validation for one locked finalist. Track irrelevant follow-up answers separately from invented promises.
+
+## 8 December 2026 · After V06
+
+[Five sweeps](../evals/repeat/REPORT.md) produced no safe nominee. Next test how a buyer changes goals, including explicit switches, exploratory questions and ambiguity. Align the allowed products with that behavior and prevent simultaneous set and clear operations on one field. Repeat development with frozen checks before opening the 30 unused validation profiles.
