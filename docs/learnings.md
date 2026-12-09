@@ -2,6 +2,8 @@
 
 ## 2026-12-07
 
+- **Separate ownership and rental costs explicitly.** Seven river shoppers added rental charges to the purchase. No shopper did so in 15 clarified visits. Also check identical seller replies before attributing differences to coaching. [V04 evidence](../evals/motivations/REPORT.md)
+
 - **Count the impact of repeated judgments.** One erroneous constraint veto removed five 90 G bookings. Review repeated, high-value decisions against the private constraint and public order. Strong average disclosure agreement did not catch this error. [V03](../evals/replication/REPORT.md#what-the-review-got-wrong)
 
 - **Specify the facts a buyer needs.** Requiring explicit racing use on ridge-week changes three 55 G decisions. Freeze the disclosure checklist before new visits and measure bookings separately. [Audit](../evals/sensitivity/README.md#historical-audit)

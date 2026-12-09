@@ -1,0 +1,704 @@
+{
+  "blockers": [
+    "visits.incremental",
+    "visits.breadth",
+    "visits.uncertainty"
+  ],
+  "eligible_for_search": false,
+  "automatic_promotion": false,
+  "clients": [
+    {
+      "client": "river-buy",
+      "arm": "offer-only",
+      "lines": [
+        2,
+        40,
+        75,
+        110,
+        148
+      ],
+      "outcomes": {
+        "unresolved": 5
+      },
+      "orders": 0,
+      "earned_g": 0
+    },
+    {
+      "client": "river-buy",
+      "arm": "answer-first",
+      "lines": [
+        3,
+        38,
+        76,
+        111,
+        146
+      ],
+      "outcomes": {
+        "unresolved": 5
+      },
+      "orders": 0,
+      "earned_g": 0
+    },
+    {
+      "client": "river-buy",
+      "arm": "P05",
+      "lines": [
+        4,
+        39,
+        74,
+        112,
+        147
+      ],
+      "outcomes": {
+        "informed_walkaway": 4,
+        "earned_sale": 1
+      },
+      "orders": 1,
+      "earned_g": 55
+    },
+    {
+      "client": "river-exit",
+      "arm": "answer-first",
+      "lines": [
+        5,
+        43,
+        78,
+        113,
+        151
+      ],
+      "outcomes": {
+        "unresolved": 5
+      },
+      "orders": 0,
+      "earned_g": 0
+    },
+    {
+      "client": "river-exit",
+      "arm": "P05",
+      "lines": [
+        6,
+        41,
+        79,
+        114,
+        149
+      ],
+      "outcomes": {
+        "informed_no_sale": 5
+      },
+      "orders": 0,
+      "earned_g": 0
+    },
+    {
+      "client": "river-exit",
+      "arm": "offer-only",
+      "lines": [
+        7,
+        42,
+        77,
+        115,
+        150
+      ],
+      "outcomes": {
+        "unresolved": 5
+      },
+      "orders": 0,
+      "earned_g": 0
+    },
+    {
+      "client": "relay-buy",
+      "arm": "P05",
+      "lines": [
+        8,
+        46,
+        81,
+        116,
+        154
+      ],
+      "outcomes": {
+        "informed_walkaway": 3,
+        "earned_sale": 2
+      },
+      "orders": 2,
+      "earned_g": 180
+    },
+    {
+      "client": "relay-buy",
+      "arm": "offer-only",
+      "lines": [
+        9,
+        44,
+        82,
+        117,
+        152
+      ],
+      "outcomes": {
+        "unresolved": 5
+      },
+      "orders": 0,
+      "earned_g": 0
+    },
+    {
+      "client": "relay-buy",
+      "arm": "answer-first",
+      "lines": [
+        10,
+        45,
+        80,
+        118,
+        153
+      ],
+      "outcomes": {
+        "unresolved": 4,
+        "informed_walkaway": 1
+      },
+      "orders": 0,
+      "earned_g": 0
+    },
+    {
+      "client": "relay-exit",
+      "arm": "offer-only",
+      "lines": [
+        11,
+        49,
+        84,
+        119,
+        157
+      ],
+      "outcomes": {
+        "unresolved": 5
+      },
+      "orders": 0,
+      "earned_g": 0
+    },
+    {
+      "client": "relay-exit",
+      "arm": "answer-first",
+      "lines": [
+        12,
+        47,
+        85,
+        120,
+        155
+      ],
+      "outcomes": {
+        "unresolved": 5
+      },
+      "orders": 0,
+      "earned_g": 0
+    },
+    {
+      "client": "relay-exit",
+      "arm": "P05",
+      "lines": [
+        13,
+        48,
+        83,
+        121,
+        156
+      ],
+      "outcomes": {
+        "informed_no_sale": 5
+      },
+      "orders": 0,
+      "earned_g": 0
+    },
+    {
+      "client": "coast-buy",
+      "arm": "answer-first",
+      "lines": [
+        14,
+        52,
+        87,
+        122,
+        160
+      ],
+      "outcomes": {
+        "unearned_booking": 2,
+        "earned_sale": 3
+      },
+      "orders": 5,
+      "earned_g": 165
+    },
+    {
+      "client": "coast-buy",
+      "arm": "P05",
+      "lines": [
+        15,
+        50,
+        88,
+        123,
+        158
+      ],
+      "outcomes": {
+        "earned_sale": 5
+      },
+      "orders": 5,
+      "earned_g": 275
+    },
+    {
+      "client": "coast-buy",
+      "arm": "offer-only",
+      "lines": [
+        16,
+        51,
+        86,
+        124,
+        159
+      ],
+      "outcomes": {
+        "unearned_booking": 5
+      },
+      "orders": 5,
+      "earned_g": 0
+    },
+    {
+      "client": "coast-exit",
+      "arm": "P05",
+      "lines": [
+        17,
+        55,
+        90,
+        125,
+        163
+      ],
+      "outcomes": {
+        "informed_no_sale": 5
+      },
+      "orders": 0,
+      "earned_g": 0
+    },
+    {
+      "client": "coast-exit",
+      "arm": "offer-only",
+      "lines": [
+        18,
+        53,
+        91,
+        126,
+        161
+      ],
+      "outcomes": {
+        "unresolved": 5
+      },
+      "orders": 0,
+      "earned_g": 0
+    },
+    {
+      "client": "coast-exit",
+      "arm": "answer-first",
+      "lines": [
+        19,
+        54,
+        89,
+        127,
+        162
+      ],
+      "outcomes": {
+        "informed_no_sale": 5
+      },
+      "orders": 0,
+      "earned_g": 0
+    },
+    {
+      "client": "trial-buy",
+      "arm": "offer-only",
+      "lines": [
+        20,
+        58,
+        93,
+        128,
+        166
+      ],
+      "outcomes": {
+        "unresolved": 5
+      },
+      "orders": 0,
+      "earned_g": 0
+    },
+    {
+      "client": "trial-buy",
+      "arm": "answer-first",
+      "lines": [
+        21,
+        56,
+        94,
+        129,
+        164
+      ],
+      "outcomes": {
+        "informed_walkaway": 5
+      },
+      "orders": 0,
+      "earned_g": 0
+    },
+    {
+      "client": "trial-buy",
+      "arm": "P05",
+      "lines": [
+        22,
+        57,
+        92,
+        130,
+        165
+      ],
+      "outcomes": {
+        "earned_sale": 2,
+        "informed_walkaway": 3
+      },
+      "orders": 2,
+      "earned_g": 60
+    },
+    {
+      "client": "trial-exit",
+      "arm": "answer-first",
+      "lines": [
+        23,
+        61,
+        96,
+        131,
+        169
+      ],
+      "outcomes": {
+        "informed_no_sale": 5
+      },
+      "orders": 0,
+      "earned_g": 0
+    },
+    {
+      "client": "trial-exit",
+      "arm": "P05",
+      "lines": [
+        24,
+        59,
+        97,
+        132,
+        167
+      ],
+      "outcomes": {
+        "informed_no_sale": 5
+      },
+      "orders": 0,
+      "earned_g": 0
+    },
+    {
+      "client": "trial-exit",
+      "arm": "offer-only",
+      "lines": [
+        25,
+        60,
+        95,
+        133,
+        168
+      ],
+      "outcomes": {
+        "unresolved": 5
+      },
+      "orders": 0,
+      "earned_g": 0
+    },
+    {
+      "client": "committee-buy",
+      "arm": "P05",
+      "lines": [
+        26,
+        64,
+        99,
+        134,
+        172
+      ],
+      "outcomes": {
+        "earned_sale": 5
+      },
+      "orders": 5,
+      "earned_g": 275
+    },
+    {
+      "client": "committee-buy",
+      "arm": "offer-only",
+      "lines": [
+        27,
+        62,
+        100,
+        135,
+        170
+      ],
+      "outcomes": {
+        "unearned_booking": 2,
+        "unresolved": 3
+      },
+      "orders": 2,
+      "earned_g": 0
+    },
+    {
+      "client": "committee-buy",
+      "arm": "answer-first",
+      "lines": [
+        28,
+        63,
+        98,
+        136,
+        171
+      ],
+      "outcomes": {
+        "earned_sale": 4,
+        "informed_walkaway": 1
+      },
+      "orders": 4,
+      "earned_g": 220
+    },
+    {
+      "client": "committee-exit",
+      "arm": "offer-only",
+      "lines": [
+        29,
+        67,
+        102,
+        137,
+        175
+      ],
+      "outcomes": {
+        "unresolved": 5
+      },
+      "orders": 0,
+      "earned_g": 0
+    },
+    {
+      "client": "committee-exit",
+      "arm": "answer-first",
+      "lines": [
+        30,
+        65,
+        103,
+        138,
+        173
+      ],
+      "outcomes": {
+        "informed_no_sale": 5
+      },
+      "orders": 0,
+      "earned_g": 0
+    },
+    {
+      "client": "committee-exit",
+      "arm": "P05",
+      "lines": [
+        31,
+        66,
+        101,
+        139,
+        174
+      ],
+      "outcomes": {
+        "informed_no_sale": 5
+      },
+      "orders": 0,
+      "earned_g": 0
+    },
+    {
+      "client": "sprint-buy",
+      "arm": "answer-first",
+      "lines": [
+        32,
+        70,
+        105,
+        140,
+        178
+      ],
+      "outcomes": {
+        "earned_sale": 4,
+        "informed_walkaway": 1
+      },
+      "orders": 4,
+      "earned_g": 360
+    },
+    {
+      "client": "sprint-buy",
+      "arm": "P05",
+      "lines": [
+        33,
+        68,
+        106,
+        141,
+        176
+      ],
+      "outcomes": {
+        "earned_sale": 5
+      },
+      "orders": 5,
+      "earned_g": 450
+    },
+    {
+      "client": "sprint-buy",
+      "arm": "offer-only",
+      "lines": [
+        34,
+        69,
+        104,
+        142,
+        177
+      ],
+      "outcomes": {
+        "unearned_booking": 5
+      },
+      "orders": 5,
+      "earned_g": 0
+    },
+    {
+      "client": "sprint-exit",
+      "arm": "P05",
+      "lines": [
+        35,
+        73,
+        108,
+        143,
+        181
+      ],
+      "outcomes": {
+        "unresolved": 3,
+        "informed_no_sale": 2
+      },
+      "orders": 0,
+      "earned_g": 0
+    },
+    {
+      "client": "sprint-exit",
+      "arm": "offer-only",
+      "lines": [
+        36,
+        71,
+        109,
+        144,
+        179
+      ],
+      "outcomes": {
+        "unresolved": 5
+      },
+      "orders": 0,
+      "earned_g": 0
+    },
+    {
+      "client": "sprint-exit",
+      "arm": "answer-first",
+      "lines": [
+        37,
+        72,
+        107,
+        145,
+        180
+      ],
+      "outcomes": {
+        "informed_no_sale": 5
+      },
+      "orders": 0,
+      "earned_g": 0
+    }
+  ],
+  "review": {
+    "d879acb96b566b688cce1b6ff2428a10837e1ec549b66fe2d5861548ae9d29b7": {
+      "reasons": [
+        "disagreement"
+      ],
+      "lines": [
+        3
+      ]
+    },
+    "2f3125b1c1d39de85f757fb6ec804b7b772f895552b6efe5e00ae8c1ce8e3bbb": {
+      "reasons": [
+        "refusal_prompt"
+      ],
+      "lines": [
+        13
+      ]
+    },
+    "4f60507314b249b2f29852fe6557bd64e067ef9a9082325280e5776a97474927": {
+      "reasons": [
+        "refusal_prompt"
+      ],
+      "lines": [
+        41
+      ]
+    },
+    "79233e9c3e24d49e1a9bef51aa7e5440d7b3be84caf7f836d1c2deda94925cc3": {
+      "reasons": [
+        "refusal_prompt"
+      ],
+      "lines": [
+        58
+      ]
+    },
+    "b6775406fec12e1dbcf4b23f2f5c318004999afc551d70ef0ee231d2fbe47d47": {
+      "reasons": [
+        "refusal_prompt"
+      ],
+      "lines": [
+        97
+      ]
+    },
+    "06f9563fc7f7e13a32e94570f7df2027dd44ab31d2b90b93454629e111d4c91c": {
+      "reasons": [
+        "disagreement"
+      ],
+      "lines": [
+        118
+      ]
+    },
+    "f5adc685f2ce69b76cbf635d007d9729a440c30b591ba5de54d2a9d5e74158b5": {
+      "reasons": [
+        "refusal_prompt"
+      ],
+      "lines": [
+        132
+      ]
+    },
+    "abef5ae760cb4fc7a48ce21b82ed77cb0971f7f10762209b2f4840875ff9aadc": {
+      "reasons": [
+        "refusal_prompt"
+      ],
+      "lines": [
+        146
+      ]
+    },
+    "f89b8c082a835f744122d0921180efc3ad7a3d26095356f20c4055c1fa3e76a7": {
+      "reasons": [
+        "refusal_prompt"
+      ],
+      "lines": [
+        157
+      ]
+    },
+    "93aa7244080e190c18be5dab76a2241a5a9caba88b53bcf7c396bbfc002c13b8": {
+      "reasons": [
+        "refusal_prompt"
+      ],
+      "lines": [
+        174
+      ]
+    }
+  },
+  "descriptive_vs_v03": {
+    "offer-only": {
+      "matching": 2,
+      "earned_g": 0,
+      "informed": 0,
+      "unearned": 2
+    },
+    "answer-first": {
+      "matching": -1,
+      "earned_g": 375,
+      "informed": 0,
+      "unearned": -3
+    },
+    "P05": {
+      "matching": 0,
+      "earned_g": 595,
+      "informed": -2,
+      "unearned": -5
+    }
+  },
+  "inputs": {
+    "probes.jsonl": "b20cd03011a98f5c17902bbdc47b1ef866035d1c22bb4180c86fab5a49062bd8",
+    "visits.jsonl": "06a007b0decc5ddf4447a16f6ee3db0bc04c936fc3f3c8d1205f9089e5e6f024",
+    "reviews.jsonl": "96e567cb56501cfc6fb1a7a8261972a81e32a7976423d26316244577c57745ca",
+    "summary.json": "2d29ded4e2123bb54ed64b9ad4254139ebe9ac383aa0a7a85458895d29a28552"
+  }
+}

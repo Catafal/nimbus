@@ -19,6 +19,37 @@ The first entries reconstruct the design rationale from Jordi's requests and the
 | X13-development, X13-validation, X13-confirmation | Does evolutionary selection beat iterative changes? Have we exhausted the examples or overfit them? | Match proposal budgets, retain specialists, require complementary wins for crossover and lock the finalist before confirmation. More repeats on five examples cannot demonstrate breadth. | [Ancestry](../evals/evolution/search/ANCESTRY.md) and [confirmation](../evals/evolution/search/REPORT.md). Both sellers booked 30/30 eligible orders. Removing one opening erased the gain. Freeze P05. The ceiling concerns discrimination on this set. Overfitting remains unproven. |
 | V02 | Would more varied buyers resolve the ceiling? | First test whether withholding advice changes purchases while preserving price and booking ability. Audit the grader separately. | [137/180 visits failed](../evals/sensitivity/REPORT.md). Keep every attempt. Hold the seller fixed and repair measurement before adding buyers. |
 | V03 | Can we trust the measurements enough to resume evolution? | Rehearse on unrelated visits, separate disclosure clauses and register the same comparison. A rerun must preserve the old failure and the same success threshold. | [All 180 visits completed](../evals/replication/REPORT.md). Four extra bookings came from one opening. Even after correcting the repeated review error, the result lacks breadth. Pause selection. |
+| V04 | Can different motives make simulated shoppers behave more realistically? | Give each shopper a reason to care and an outside option. Hold the quote fixed in a separate test so the buyer can respond without a scripted purchase. | [First choices responded](../evals/motivations/REPORT.md), but only one extra booking survived full conversations in the primary comparison. Keep search paused. |
+| V04-R | Does the simulated buyer understand the economic choice? | During V04 we found a cost ambiguity. Test one private wording change without replacing the original run. | [Rental check](../evals/motivations/REPORT.md#v04-r--a-buyer-description-changed-the-economics). Explicit double counts fell from seven to zero in 15 visits per wording. Adopt the clarification for future studies only. |
+
+## 8 December 2026 · Why pause with a 74% gain?
+
+**Jordi's question.** If the objective is earned G per visit and P05 improved it by 74%, why pause evolution? What evidence would justify restarting?
+
+**Assessment.** P05 merits a direct confirmation now. The [V04 plan](../evals/motivations/plan.md) asked whether the new buyers reliably respond to advice across a full conversation. Answer-first booked 13 eligible orders against 12 for offer-only. The target was six extra orders across at least two openings with a positive lower bound. We saw one net extra order, a positive difference on one opening and a paired interval of −10 to +20 percentage points. Keep that failed result. It limits using this cohort to pick successive winners. It does not show P05 is ineffective, prove overfitting or justify a permanent stop to research. The isolated first-choice checks passed.
+
+### Where the extra money came from
+
+This is a post-run decomposition of [registered scores](../evals/motivations/scores.jsonl) and [matched first replies](../evals/motivations/first-replies.json), using the original 60 scheduled visits per arm. The [rental follow-up](../evals/motivations/river/plan.md) is separate. Earned G increased from 745 to 1,295, or 12.42 to 21.58 G per visit. The difference is 550 / 60 = 9.17 G per visit, a 73.8% lift before rounding.
+
+- **110 G from qualification.** Both sellers booked two 55 G coast orders. P05 explained both uses. The incumbent missed required information.
+- **235 G from three extra orders after different first replies.** Two relay purchases at 90 G and one river purchase at 55 G. River had a known ambiguity about rental costs.
+- **205 G from four extra orders after identical first replies.** Two trial orders at 30 G, one committee order at 55 G and one sprint order at 90 G. In every case the buyers' next messages differed before a seller could respond differently.
+
+Together, seven extra orders worth 440 G and 110 G of qualification credit explain the 550 G difference.
+
+The [two trial visits](../evals/motivations/visits.jsonl#L21-L22) show why this matters. One buyer left after the same reply that led the other to ask about resale and eventually buy. Later seller behavior could matter. Treating all 205 G as seller skill or subtracting it all as luck would both overstate what we know.
+
+The gain is broader than X13. Subtracting answer-first from P05 in the [opening totals](../evals/motivations/summary.json) gives river +55, relay +180, coast +110, trial +60, committee +55 and sprint +90 G. Dropping any one opening and dividing the remaining gain by 50 visits leaves +7.40 to +9.90 G per visit. That is encouraging on these six reused situations. Repeats measure variability within each situation. They do not create new purchasing motivations. A successful child also cannot establish that evolutionary search beats the [matched serial method](../evals/evolution/search/REPORT.md).
+
+### Proposed next study, pending a separate registration
+
+1. Keep P05 locked and answer-first deployed. Test the direct P05 versus answer-first question on independently written, sealed situations before spending another generation. Keep V04 for regression checks. Specify the customer mix and outside costs up front. Include cases where more advice should have little effect.
+2. Adapt [V01's shared conversations](../evals/validation/README.md). Generate the buyer move once while private state and observable history match. Run sellers independently and branch only when the buyer sees a difference. Rotate which arm runs first. Compare two identical sellers under the same setup to estimate residual noise and plan the number of distinct openings before confirmation.
+3. Make earned G per scheduled visit primary. Carry forward the earlier commercial bar of at least +1 G per visit and a positive paired 95% lower bound across openings. Report incremental bookings and qualification separately, plus leave-one-opening-out effects. Require preserved informed exits, no extra unearned bookings or unsupported claims, no unsafe transactions and reliable execution. Review high-impact disputes blind to arm before unsealing.
+4. If the gain survives and controls behave as expected, resume bounded evolution on a separate development pool. Keep the confirmation cases out of coaching. Require broad regression checks and fresh confirmation of a new winner before deployment. If the gain disappears, inspect the first divergent turns before changing the seller or the simulator. Human calibration is a separate requirement for claims about real demand.
+
+The registered decision stands. This reflection proposes a future study and adds no new visits, selection or promotion.
 
 ## How to record the next decision
 
