@@ -99,3 +99,7 @@ Run broader adaptive development regressions with the shared checkout and extrac
 ## 9 December 2026 · After the paired development regression
 
 Keep G02 frozen. Make a paused shop answer subsequent questions without repeating checkout instructions, and verify explicit reopening still works for authorized shoppers. Calibrate genuine changes of riding goal against farewells and outside options. Repeat the development comparison before commissioning another independent panel. [V09 results and decision](../evals/repair_comparison/REPORT.md)
+
+## 9 December 2026 · After testing one checkout reminder
+
+Keep both strategies fixed. First reproduce the Willow order request with fresh wording, including shoppers who only ask about lessons and shoppers who explicitly choose the Willow. Check the current quote on the decision turn and the eventual order separately. Exercise those paths with both sellers. Investigate the model-call interruptions with a bounded transport rehearsal before another commercial comparison. Reserve unseen purchasing families for confirmation once the development checks clear. [V10 evidence and decision](../evals/quiet_pause/REPORT.md)
