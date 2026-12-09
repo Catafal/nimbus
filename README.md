@@ -10,7 +10,9 @@ G02 earned 65.9% more simulated revenue per visit across 64 unseen contexts. One
 
 [![Cover of the Nimbus case study showing the independent comparison and release decision](docs/demo/cover.png)](docs/demo/nimbus-field-notes.pdf)
 
-[Open the visual report](docs/demo/nimbus-field-notes.pdf) · [Why the demo is frozen](docs/decisions.md#demo-freeze) · [Browse every run](evals/reports/README.md)
+[Open the interactive dashboard](docs/demo/dashboard.html) · [Read the PDF](docs/demo/nimbus-field-notes.pdf) · [Why the demo is frozen](docs/decisions.md#demo-freeze) · [Browse every run](evals/reports/README.md)
+
+Download the dashboard HTML and open it in a browser to inspect the frozen runs and buyer conversations offline.
 
 ## Visit the shop
 
