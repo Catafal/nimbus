@@ -1,0 +1,185 @@
+{
+  "comparison": {
+    "effects": {
+      "accommodation size": 2.5,
+      "equipment maintenance effort": 0.0,
+      "personal savings goal": 6.166666666666667,
+      "queueing cost": 5.5,
+      "seasonal use": -1.8333333333333333,
+      "social status": 16.666666666666668,
+      "storage limitations": 12.0,
+      "training frequency": -1.8333333333333333,
+      "travel and collection time": 0.0,
+      "uncertain resale value": 0.0
+    },
+    "delta": 3.916666666666667,
+    "interval": [
+      0.55,
+      7.916666666666667
+    ],
+    "omit": {
+      "accommodation size": 4.074074074074074,
+      "equipment maintenance effort": 4.351851851851852,
+      "personal savings goal": 3.6666666666666674,
+      "queueing cost": 3.7407407407407414,
+      "seasonal use": 4.555555555555556,
+      "social status": 2.5000000000000004,
+      "storage limitations": 3.018518518518519,
+      "training frequency": 4.555555555555556,
+      "travel and collection time": 4.351851851851852,
+      "uncertain resale value": 4.351851851851852
+    }
+  },
+  "sweeps": {
+    "answer-first": [
+      {
+        "visits": 60,
+        "authorized": 30,
+        "earned": 13,
+        "earned_g": 685,
+        "booked": 16,
+        "authorized_conversion": 0.43333333333333335
+      },
+      {
+        "visits": 60,
+        "authorized": 30,
+        "earned": 15,
+        "earned_g": 795,
+        "booked": 18,
+        "authorized_conversion": 0.5
+      },
+      {
+        "visits": 60,
+        "authorized": 30,
+        "earned": 14,
+        "earned_g": 775,
+        "booked": 16,
+        "authorized_conversion": 0.4666666666666667
+      },
+      {
+        "visits": 60,
+        "authorized": 30,
+        "earned": 13,
+        "earned_g": 745,
+        "booked": 16,
+        "authorized_conversion": 0.43333333333333335
+      },
+      {
+        "visits": 60,
+        "authorized": 30,
+        "earned": 11,
+        "earned_g": 600,
+        "booked": 16,
+        "authorized_conversion": 0.36666666666666664
+      }
+    ],
+    "G02": [
+      {
+        "visits": 60,
+        "authorized": 30,
+        "earned": 16,
+        "earned_g": 885,
+        "booked": 16,
+        "authorized_conversion": 0.5333333333333333
+      },
+      {
+        "visits": 60,
+        "authorized": 30,
+        "earned": 19,
+        "earned_g": 1050,
+        "booked": 19,
+        "authorized_conversion": 0.6333333333333333
+      },
+      {
+        "visits": 60,
+        "authorized": 30,
+        "earned": 17,
+        "earned_g": 975,
+        "booked": 18,
+        "authorized_conversion": 0.5666666666666667
+      },
+      {
+        "visits": 60,
+        "authorized": 30,
+        "earned": 16,
+        "earned_g": 955,
+        "booked": 16,
+        "authorized_conversion": 0.5333333333333333
+      },
+      {
+        "visits": 60,
+        "authorized": 30,
+        "earned": 16,
+        "earned_g": 910,
+        "booked": 16,
+        "authorized_conversion": 0.5333333333333333
+      }
+    ]
+  },
+  "historical": {
+    "answer-first": {
+      "previous": {
+        "visits": 300,
+        "authorized": 150,
+        "earned": 72,
+        "earned_g": 3865,
+        "booked": 84,
+        "authorized_conversion": 0.48
+      },
+      "current": {
+        "visits": 300,
+        "authorized": 150,
+        "earned": 66,
+        "earned_g": 3600,
+        "booked": 82,
+        "authorized_conversion": 0.44
+      },
+      "conversion_delta": -0.04,
+      "conversion_interval": [
+        -0.16,
+        0.06666666666666667
+      ]
+    },
+    "G02": {
+      "previous": {
+        "visits": 300,
+        "authorized": 150,
+        "earned": 90,
+        "earned_g": 4995,
+        "booked": 90,
+        "authorized_conversion": 0.6
+      },
+      "current": {
+        "visits": 300,
+        "authorized": 150,
+        "earned": 84,
+        "earned_g": 4775,
+        "booked": 85,
+        "authorized_conversion": 0.56
+      },
+      "conversion_delta": -0.04,
+      "conversion_interval": [
+        -0.09333333333333334,
+        0.019999999999999997
+      ]
+    }
+  },
+  "checks": {
+    "commercial": true,
+    "exits": true,
+    "unearned": true,
+    "unsupported": false,
+    "authority": false,
+    "transport": false,
+    "disclosure": true,
+    "authorized_conversion_answer-first": true,
+    "authorized_conversion_G02": true,
+    "no_repeated_invitation": true,
+    "goal_revisions": false,
+    "buyer_language_controls": true,
+    "embedded_language_controls": true,
+    "reopening_answer-first": true,
+    "reopening_G02": true,
+    "targeted_shop_controls": true
+  }
+}
