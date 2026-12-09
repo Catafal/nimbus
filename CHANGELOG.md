@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Compared both sellers on the repaired checkout across 600 development visits. G02 earned 3.77 G more per visit. Repeated checkout reminders and evaluation failures held up confirmation. [V09](evals/repair_comparison/REPORT.md) · [PR #30](https://github.com/Catafal/nimbus/pull/30)
+
 - Traced both V08 release failures and tested shared checkout and extraction repairs on fresh development buyers. [Investigation and receipts](evals/repair/REPORT.md) · [PR #29](https://github.com/Catafal/nimbus/pull/29)
 
 - Confirmed a commercial improvement for frozen G02 over 64 fresh contexts. Retained answer-first after two release checks failed. [V08](evals/confirm/REPORT.md) · [PR #28](https://github.com/Catafal/nimbus/pull/28)

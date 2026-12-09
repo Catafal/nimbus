@@ -26,6 +26,7 @@ The first entries reconstruct the design rationale from Jordi's requests and the
 | V06-development | Does the tie persist across five sweeps? | Compare all three sellers on matched shopper histories and predeclare the tie rule. | [G02 led by 265 G over G01](../evals/repeat/REPORT.md). Product flags and one invalid extraction blocked validation. |
 | V07-development, V07-validation | Can we recognize a chosen change of use and still generalize? | Require permission, buyer evidence and fresh consent. Validate only a locked finalist. | [G02 gained 70.3% in validation](../evals/intent/REPORT.md#hidden-validation-verdict). The interval crossed zero. Keep answer-first. |
 | V08 | Does frozen G02 transfer beyond five validation contexts? | Size the sample from paired context variation and register all seven checks before authoring. | [64-context confirmation](../evals/confirm/REPORT.md) passed the commercial check. One blocked purchase and two baseline errors prevented release. |
+| V09-development | Did safer checkout preserve qualified sales and respect refusal? | Use both frozen strategies on the same repaired shop, with five matched visits per buyer and independent buyer-language coding. | [600 visits](../evals/repair_comparison/REPORT.md) gave G02 +3.77 G/visit. Repeated resumption prompts, a missed language control and one buyer timeout kept independent confirmation closed. |
 
 ## 8 December 2026 · Why pause with a 74% gain?
 

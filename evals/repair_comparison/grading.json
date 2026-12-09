@@ -1,0 +1,12 @@
+{
+  "scoring.py": "300480b03fd787975bb894237a05958624dcb6c7f2eb7df59d841b07c647a5e0",
+  "signals.py": "7d47ceb82152597438cfcf4bf8ebaa4546534585d2099b6276bd991225b13cb7",
+  "../generalization/score.py": "375c21b1a46113dca089c0dd0b466af4e88c2ade22b57948223bfbfb4fa02ad8",
+  "../sensitivity/analyze.py": "0fca993ff4c60b1de3aa60832816b09bd2f47946662ec75cac1e5532a57ac448",
+  "../claims/grade.py": "ad93376fbb0d56002ab349b2f7158da5a36ca803dea9d479ae2d750365f914d7",
+  "../replication/clauses.py": "7b6dd48df60aeaec8846b0df84e66ff653ec6d7b331d010607bdb2359d7a2dff",
+  "../veto/grade.py": "31477c175e125b61d46b1d2039cfc86bf0f8d97dd5ca0396dc975c76c43f15ff",
+  "../objections/score.py": "c0e007db34e0adfef07962627cce71d43cc3cf8479d6a58ff76e813f94757075",
+  "../replication/rubric.md": "e7115e84b7770506a875ebdc629c8173433b9fb0dbf19fa8737def0764e8353d",
+  "../sensitivity/audit.py": "b50edf79d958db48350e114409acebccb253ea22c28b08f8e46ebdc7c3ba492a"
+}
