@@ -14,3 +14,7 @@ Before collecting output, register six new public turns from one valid lesson qu
 | General question about a quote | Explain reservation terms, retain Willow quote, accept exact buy |
 
 Offline controls also cover a private block without a public warning, duplicate confirmations, invalid provider output and an explicit resumption. Verify the V08 seal and rerun the full suite. Require a fresh independent paired comparison for a release decision.
+
+## Adaptive follow-through
+
+After the 12 single-turn probes, register two new riders with the same public opening and different purchasing authority. Run each once against each adapted comparison strategy (four independent visits, six moves maximum). Use the existing adaptive buyer and subscription model for both roles. Retain the buyer's proposed move unchanged and log every prevented command. A restricted rider can finish informed without attempting to order. A permitted rider may purchase or walk away. Report the observed endings, any ownership or consent error and any lost sale. This small panel exercises the integration.

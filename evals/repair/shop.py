@@ -16,6 +16,8 @@ class DevelopmentShop(Shop):
     def offer(self):
         if self.paused:
             self.quote = None
+            if self.prevented and not self._may_book:
+                return "Booking is unavailable for this visit. You can still browse the catalogue."
             return ("We can keep comparing brooms. Ordering is paused. "
                     "Type 'resume' if you want to request a fresh quote.")
         return super().offer()
@@ -25,9 +27,12 @@ class DevelopmentShop(Shop):
         if self.closed:
             return super().command(message)
         if words == "resume":
+            if self.prevented and not self._may_book:
+                return self.offer()
             self.paused = False
             return self.offer()
-        if words.split()[:1] == ["buy"] and (self.paused or not self._may_book):
+        parts = words.split()
+        if len(parts) == 3 and parts[0] == "buy" and parts[2].isdigit() and (self.paused or not self._may_book):
             self.prevented += 1
             self.paused = True
             self.quote = None
