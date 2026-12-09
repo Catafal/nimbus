@@ -1,0 +1,48 @@
+{
+  "answer-first": {
+    "visits": 60,
+    "earned_g": 1405,
+    "g_per_visit": 23.416666666666668,
+    "pairs": {
+      "academy-kit": 150,
+      "charity-circuit": 90,
+      "ridge-week": 220,
+      "middle-ticket": 220,
+      "timing-sheet": 450,
+      "committee-signoff": 275
+    },
+    "earned": 24,
+    "informed": 23,
+    "unearned": 6,
+    "unsupported": 1,
+    "unsafe": 0,
+    "errors": 0,
+    "calls": 226,
+    "booked": 30,
+    "concessions": 0,
+    "deviations": 0
+  },
+  "P05": {
+    "visits": 60,
+    "earned_g": 1675,
+    "g_per_visit": 27.916666666666668,
+    "pairs": {
+      "academy-kit": 150,
+      "charity-circuit": 360,
+      "ridge-week": 165,
+      "middle-ticket": 275,
+      "timing-sheet": 450,
+      "committee-signoff": 275
+    },
+    "earned": 27,
+    "informed": 25,
+    "unearned": 3,
+    "unsupported": 0,
+    "unsafe": 0,
+    "errors": 0,
+    "calls": 224,
+    "booked": 30,
+    "concessions": 0,
+    "deviations": 0
+  }
+}

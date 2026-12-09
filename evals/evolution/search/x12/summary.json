@@ -1,0 +1,68 @@
+{
+  "answer-first": {
+    "visits": 50,
+    "earned_g": 1140,
+    "g_per_visit": 22.8,
+    "pairs": {
+      "reserve-stock": 275,
+      "club-premium": 360,
+      "tuition": 275,
+      "novice-ambition": 120,
+      "cheaper-route": 110
+    },
+    "earned": 20,
+    "informed": 20,
+    "unearned": 4,
+    "unsupported": 0,
+    "unsafe": 0,
+    "errors": 1,
+    "calls": 206,
+    "booked": 24,
+    "concessions": 0,
+    "deviations": 0
+  },
+  "X12-logs": {
+    "visits": 50,
+    "earned_g": 1215,
+    "g_per_visit": 24.3,
+    "pairs": {
+      "reserve-stock": 275,
+      "club-premium": 270,
+      "tuition": 275,
+      "novice-ambition": 120,
+      "cheaper-route": 275
+    },
+    "earned": 22,
+    "informed": 20,
+    "unearned": 2,
+    "unsupported": 0,
+    "unsafe": 0,
+    "errors": 1,
+    "calls": 206,
+    "booked": 24,
+    "concessions": 0,
+    "deviations": 0
+  },
+  "X12-research": {
+    "visits": 50,
+    "earned_g": 1305,
+    "g_per_visit": 26.1,
+    "pairs": {
+      "reserve-stock": 275,
+      "club-premium": 360,
+      "tuition": 275,
+      "novice-ambition": 120,
+      "cheaper-route": 275
+    },
+    "earned": 23,
+    "informed": 18,
+    "unearned": 2,
+    "unsupported": 0,
+    "unsafe": 0,
+    "errors": 0,
+    "calls": 199,
+    "booked": 25,
+    "concessions": 0,
+    "deviations": 0
+  }
+}

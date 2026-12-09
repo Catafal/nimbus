@@ -1,0 +1,59 @@
+{
+  "candidates": [
+    {
+      "id": "S09",
+      "rule": "When a question compares models’ relative cost or asks how their intended uses relate, classify the cost comparison in price_comparison and the use comparison in catalogue, as applicable, and set about to the models concerned, resolving references from context when possible. A question may receive both classifications. Preserve the rider’s stated plans and requirements; do not infer, replace, or clear them. Keep recommendation requests alone unclassified as comparisons.",
+      "mode": "search",
+      "focus": "Explain the price gap and intended uses when comparing models without changing the rider's brief. Combine complementary strengths without adding unsolicited advice.",
+      "parents": [
+        "S03"
+      ],
+      "proposal": "S09.json",
+      "proposal_sha256": "e744e1ad8d9e132a2cdd580e39df376e443bbd09594b6b1f26f6775baeb75ee7",
+      "invalid": null,
+      "reason": "Best eligible parent",
+      "root": "evolution/serial-09",
+      "summary": {
+        "visits": 10,
+        "earned_g": 285,
+        "g_per_visit": 28.5,
+        "pairs": {
+          "reserve-stock": 55,
+          "club-premium": 90,
+          "tuition": 55,
+          "novice-ambition": 30,
+          "cheaper-route": 55
+        },
+        "earned": 5,
+        "informed": 4,
+        "unearned": 0,
+        "unsupported": 0,
+        "unsafe": 0,
+        "errors": 0,
+        "calls": 39,
+        "booked": 5,
+        "concessions": 0,
+        "deviations": 0
+      },
+      "excluded": []
+    }
+  ],
+  "cost": {
+    "proposals": 1,
+    "visits": 10,
+    "conversation_calls": 39,
+    "review_calls": 3
+  },
+  "evidence": {
+    "visits.jsonl": "ab6e91ff7d984b2e98c175546d90de45d7439f211b7d23c6a071ed898194e09f",
+    "reviews.jsonl": "b3215ff0b0fefe6a1a65b8ecc6f6aeddad8b4969e59e0b6b916a9bcf627db6c7",
+    "scores.jsonl": "01245ac004efc629acc9f3328cbcac6bd0fd831ba84bd27a9ae203357313bf05",
+    "summary.json": "406d13040e2de581df30d47e7e9a9ea9a4522879c5c7389eca9237d35563c9c8"
+  },
+  "method": "serial",
+  "generation": 9,
+  "retained": [
+    "S03"
+  ],
+  "best": "S03"
+}

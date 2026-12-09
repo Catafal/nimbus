@@ -1,0 +1,71 @@
+{
+  "answer-first": {
+    "visits": 60,
+    "earned_g": 1420,
+    "g_per_visit": 23.666666666666668,
+    "pairs": {
+      "canal-route": 55,
+      "club-heats": 450,
+      "refresher": 150,
+      "first-season": 165,
+      "grain": 150,
+      "last-unit": 450
+    },
+    "earned": 24,
+    "informed": 19,
+    "unearned": 6,
+    "unsupported": 0,
+    "unsafe": 0,
+    "errors": 0,
+    "calls": 228,
+    "booked": 30,
+    "concessions": 0,
+    "deviations": 0
+  },
+  "P05": {
+    "visits": 60,
+    "earned_g": 1750,
+    "g_per_visit": 29.166666666666668,
+    "pairs": {
+      "canal-route": 275,
+      "club-heats": 450,
+      "refresher": 150,
+      "first-season": 275,
+      "grain": 150,
+      "last-unit": 450
+    },
+    "earned": 30,
+    "informed": 26,
+    "unearned": 0,
+    "unsupported": 0,
+    "unsafe": 0,
+    "errors": 0,
+    "calls": 220,
+    "booked": 30,
+    "concessions": 0,
+    "deviations": 0
+  },
+  "S03": {
+    "visits": 60,
+    "earned_g": 1720,
+    "g_per_visit": 28.666666666666668,
+    "pairs": {
+      "canal-route": 275,
+      "club-heats": 450,
+      "refresher": 150,
+      "first-season": 275,
+      "grain": 120,
+      "last-unit": 450
+    },
+    "earned": 29,
+    "informed": 27,
+    "unearned": 1,
+    "unsupported": 0,
+    "unsafe": 0,
+    "errors": 0,
+    "calls": 214,
+    "booked": 30,
+    "concessions": 0,
+    "deviations": 0
+  }
+}

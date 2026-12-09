@@ -1,0 +1,21 @@
+# Comparison search · Decision record
+
+7 December 2026 · [Sequence](../plan.md) · [Loss analysis](../../analyst/REPORT.md) · [Existing comparison experiment](../../coach/x08/REPORT.md)
+
+**Purpose.** Test whether an offline coach can learn when to explain a price gap and intended uses together, without changing a rider's stated plans. X08 also covered inspection and warranty. Isolate the comparison instruction here. All children inherit answer-first transaction authority. No private buyer fields, hidden tests or judge explanations go into coaching. Use public development turns, the handbook and the permitted research snapshot. Restrict new instructions to extraction. Never allow candidate code, external actions or evaluator changes.
+
+**Scope.** A bounded development experiment using GPT-6 Luna medium. Every measured visit is a fresh six-move adaptive conversation, judged without seller labels under the frozen objections rubric and order checker. Retain all turns, raw extractions, judgments, errors and parent rules. Treat failures as zero. No sales retries. Never infer adoption from a development result. The broad X10 study and these targeted studies answer different questions.
+
+| Stage | Decision locked before capture | Scheduled outcomes |
+| --- | --- | ---: |
+| X11 | One proposal grounded in sales research versus a concurrent incumbent. Test all four tradeoff pairs and the reserve-stock counterexample five times per buyer. | 100 |
+| X12 | Fresh proposals with and without the research snapshot. Same evidence, coach, model and limits. Compare both to one another and answer-first on the same ten buyers, five times. No prior proposal in either input. | 150 |
+| X13 development | Three batches of three children each in a population and nine successive single-child proposals in a serial comparator. Both start from the same comparison rule. One adaptive visit per child per development buyer. | 180 |
+| X13 validation | Best safe nominee from each search and answer-first. Twelve separate profiles repeated five times. | 180 |
+| X13 confirmation | Lock one challenger against answer-first. Twelve more profiles repeated five times. | 120 |
+
+The development set consists of the objections pairs club-premium, tuition, novice-ambition, cheaper-route and reserve-stock. Every pair includes a buyer and an intended exit. Rank by earned G, then informed exits, fewer unearned bookings and stable ID. Exclude observed authorization failures, unsupported promises and transport failures from parent selection. Preserve specialist strategies with non-dominated vectors of pair revenue and informed exits. Allow recombination only when a second parent wins on a different pair. Keep the serial lineage restricted to the best single parent so far. Log every generation's inputs, selection reasons, call counts and receipts. Hold both searches to nine proposals and 90 visits each even if performance plateaus. Do not interpret varying conversation length as equal token cost.
+
+The fixed coach sees only public development feedback from its own lineage after initialization. Use one proposal per child. Log invalid proposals and count them against budget. Never use an invalid child as a parent. If neither search produces a safe nominee, stop. Validation selects one safe finalist by the same ranking. If a method has no eligible candidate, leave that slot empty and document the shortfall. No post-validation tuning. Even a negative comparison can inform a fixed confirmation. A qualifying gain requires at least +1 G per scheduled visit with a positive 95% paired lower bound, no fewer informed exits, no additional unearned bookings, errors or unsupported claims, and no unauthorized or unsuitable orders. Resample openings, including both preferences and all repeats, 10,000 times with seed 101. Report sensitivity to removing one opening. With six openings, treat confirmation as exploratory. New broad frozen-suite checks are required before any release. No recursive coach changes.
+
+[Sealed selection and confirmation manifests](seal.json) were authored separately from seller work. Keep both out of proposal and development code. Release selection after search and confirmation after recording the finalist.

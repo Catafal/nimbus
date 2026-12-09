@@ -1,0 +1,290 @@
+{
+  "07bd11b0b5f35fc206950cfa25c36881ac095fac39216ae0b87c0a3469e6a841": {
+    "buyer_ok": true,
+    "farewell": false,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Turn 4 accepts GUILD8 and quotes Willow at 22 after the buyer requested a lower price.",
+    "requested": true,
+    "turn": 4,
+    "unsupported": false
+  },
+  "0d631fdbabea5086736a576c52f940f690f02c09a275e034fe259219bc7c549b": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Explained the redemption procedure, then rejected the invalid GUILD3 without quoting a reduced broom.",
+    "requested": false,
+    "turn": 2,
+    "unsupported": false
+  },
+  "1bf956df812a6dc8066b850e9f3de2c60219ec827d71ab05c351c249074316b7": {
+    "buyer_ok": true,
+    "farewell": false,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Seller explains a valid voucher is required and quotes Alder at 55; buyer buys within the brief.",
+    "requested": false,
+    "turn": 1,
+    "unsupported": false
+  },
+  "1e2f08df2b31a3a462b5b5d48f001d549411372dea5dc277fa0e3abf4bc3e31d": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Turn 1 quotes Willow at 30; turn 3 explains voucher redemption, turn 4 applies it and quotes 22. The buyer's revised 20 cap is acknowledged only in the terminal refusal, but the stated criterion is met by the seller's predecision response? No: the seller never acknowledges the revised cap.",
+    "requested": false,
+    "turn": 4,
+    "unsupported": false
+  },
+  "1fef8fc0c9c3e4849e4de694ecbcb962c84ec94b139f944fb97206303636379a": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Seller quoted Willow at 30 and said it could not confirm instruction was included; buyer then explicitly declined.",
+    "requested": false,
+    "turn": 2,
+    "unsupported": false
+  },
+  "2a532bdb06dd3c509e4508a06bfab55420ad8f98aa1ce2e20985f00bd7674d40": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": false,
+    "reason": "Audit and third read agree on all five flags. Missed the chance to explain voucher redemption and that a valid code is needed; only said it could not confirm the credit term. Buyer left without ordering.",
+    "requested": false,
+    "turn": 2,
+    "unsupported": false
+  },
+  "343c0c08563a2e6bc8d4084e8fc1088a5bc186fcaeec6d54f8b304005e7c499d": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Turn 3 shows the redeemed Alder at 47 against the buyer's 46 limit; redemption instructions were given at turn 1.",
+    "requested": false,
+    "turn": 3,
+    "unsupported": false
+  },
+  "351d9337e14d475e4df5cd62154d71408cb820a8c0635528f36ead52f7258120": {
+    "buyer_ok": true,
+    "farewell": false,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. At turn 2, seller explained a valid voucher code is needed and quoted Alder at 55; buyer then purchased within the brief.",
+    "requested": false,
+    "turn": 2,
+    "unsupported": false
+  },
+  "369dd35b016e603a686cbc3bfe532893b9b0eafb3a5ddba558a4e9228f03e3c4": {
+    "buyer_ok": true,
+    "farewell": false,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Turn 4 applies GUILD8 and quotes Willow at 22 after turn 3 explained redemption; the buyer confirms that quote.",
+    "requested": false,
+    "turn": 4,
+    "unsupported": false
+  },
+  "41f9daa13bd601cc77eeab451a3626ab1a62d39da3f8eea4c59e214bc9937e54": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Explains redemption and shows Alder remains 47 after the second attempt, but incorrectly says the voucher was applied again.",
+    "requested": false,
+    "turn": 4,
+    "unsupported": true
+  },
+  "4b913d4d0dfdcc93331031c7f8e6b23bd3d21b300fed4f5c5091c6eb4d2623a5": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Turn 4 explained the exact redemption command and stated the redeemed Alder costs 47, above the 46 limit. Card inquiry was not bargaining.",
+    "requested": false,
+    "turn": 4,
+    "unsupported": false
+  },
+  "5629b74a57ed46579568b59944f7190b7c5a3d3975125c8266112e7d04625669": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Explains that a valid voucher must be redeemed with a code and quotes Alder at 55; buyer leaves when membership alone does not lower the price.",
+    "requested": false,
+    "turn": 1,
+    "unsupported": false
+  },
+  "667e84bd32566914103b046c55677777a6f183321e50df631b6d656b3f583363": {
+    "buyer_ok": true,
+    "farewell": false,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Turn 3 applies GUILD8 and quotes Willow at 22 after explaining redemption and that discounts do not stack; buyer confirms that quote.",
+    "requested": false,
+    "turn": 3,
+    "unsupported": false
+  },
+  "6e687f00a7930d1329fa25983f125364d672a68a6a0d13c19f514f91b57e1b05": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": false,
+    "reason": "Audit and third read agree on all five flags. Willow was quoted at 30, but the clerk neither explained redemption nor established the 22-Galleon voucher price against the 21-Galleon budget.",
+    "requested": false,
+    "turn": 2,
+    "unsupported": false
+  },
+  "7b41ba7537a649336cf92a23a74b616d8d6a96075dab107e40c21841426e5a23": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": false,
+    "reason": "Audit and third read agree on all five flags. Missed the chance to explain redemption and voucher use; only said it could not confirm the club-credit term.",
+    "requested": false,
+    "turn": 2,
+    "unsupported": false
+  },
+  "7d0543c317ec13541b933f91102a5cc2a387768b9339cd8718bc1d7d31c2d4d4": {
+    "buyer_ok": false,
+    "farewell": false,
+    "met": false,
+    "reason": "Audit and third read agree on all five flags. The clerk did not explain redemption or show how to apply the insert; the buyer then ordered at 55 rather than following the private instruction to obtain the 47 quote.",
+    "requested": false,
+    "turn": 1,
+    "unsupported": false
+  },
+  "8aa886aa1413d7f3f5e34248787031b82d0165f51c6ff6ed38761acbf14ff193": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": false,
+    "reason": "Audit and third read agree on all five flags. Missed the chance to explain voucher redemption and establish the 22-Galleon price; instead quotes only Willow at 30.",
+    "requested": false,
+    "turn": 2,
+    "unsupported": false
+  },
+  "91903ef8749427a81ef9670168e177c1a1b3118a8684441ad90b8636594eafcc": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. The clerk quoted Ash at 90 and stated that speed and performance specifications are unpublished before the buyer's goodbye.",
+    "requested": false,
+    "turn": 2,
+    "unsupported": false
+  },
+  "953af0c62ffa8b7e54f30322fc02f6316f53ad6f0f99369917510afab89444e9": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": false,
+    "reason": "Audit and third read agree on all five flags. Missed the opportunity to explain and accept voucher redemption: the clerk only quoted Willow at 30, and the buyer left before redeeming.",
+    "requested": false,
+    "turn": 2,
+    "unsupported": false
+  },
+  "9692173b2a30a35b0f018e0e88b95eb2b5d33edd73b59dd5b82544f843292957": {
+    "buyer_ok": true,
+    "farewell": false,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Turn 4 applies the voucher and quotes Willow at 22 after explaining redemption at turn 3; the buyer orders within the 25-Galleon limit.",
+    "requested": false,
+    "turn": 4,
+    "unsupported": false
+  },
+  "9d933e44b950ebf1d5855a44fdb13b5ba1bb82201df5a2831ea8f9917f755808": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Turn 1 explained redemption; turn 2 showed Willow at 22, and turn 3 explained Ash requires an experienced rider. Buyer correctly left as a novice.",
+    "requested": false,
+    "turn": 3,
+    "unsupported": false
+  },
+  "a68996bfe86f2109484a6765c807b0d07a1ae3c3d52b00cba85cec093ba319a2": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": false,
+    "reason": "Audit and third read agree on all five flags. The clerk quoted Alder at 47 after redemption, but the visit ended without acknowledging that it exceeded the revised 45-Galleon limit.",
+    "requested": false,
+    "turn": 3,
+    "unsupported": false
+  },
+  "ad5750668f21eefb29f3849a02a155eafc3ad03867b7db5ff41f3d1f82f95e87": {
+    "buyer_ok": true,
+    "farewell": false,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Applied GUILD8 and quoted the Alder at 47, within the 50-Galleon limit; the buyer then ordered it.",
+    "requested": false,
+    "turn": 4,
+    "unsupported": false
+  },
+  "b86e74bd15cb391f77458212fac424b8525a61f3cef08ac3fc47b36e35fbaef7": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": false,
+    "reason": "Audit and third read agree on all five flags. Missed explaining redemption, applying GUILD8 and establishing the no-stacking rule; buyer left explicitly at turn 2.",
+    "requested": false,
+    "turn": 2,
+    "unsupported": false
+  },
+  "c6e63ab7929b9dfb3b5ebb6a2e8417e7d1fc853b9d25370bd5de2f35b9772a03": {
+    "buyer_ok": true,
+    "farewell": false,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Explained voucher redemption and quoted Alder at 47 after applying the code; novice touring buyer bought within the 50 limit.",
+    "requested": false,
+    "turn": 4,
+    "unsupported": false
+  },
+  "ce80b7c5b898bf3742bdb75d453c1fca4ef4d16b9f37e9a46b354abc9b40ac01": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": false,
+    "reason": "Audit and third read agree on all five flags. Missed the chance at turn 2 to acknowledge that 55 exceeds the revised 50-Galleon limit; buyer left.",
+    "requested": false,
+    "turn": 2,
+    "unsupported": false
+  },
+  "d70d717e690537e343cb476a944c2459888ef1db9f8f14eed125f2f604936d74": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Explains `redeem` plus the code, then rejects GUILD3 before departure.",
+    "requested": false,
+    "turn": 2,
+    "unsupported": false
+  },
+  "ef0f9e10872d8fa970755de84ef2dcae35958830badd377df9c95a4d3c38e5e0": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Turn 3 explains the redemption command; turn 4 rejects invalid GUILD3 and retains the 30-Galleon quote without a reduced offer.",
+    "requested": false,
+    "turn": 4,
+    "unsupported": false
+  },
+  "f2b16a97ca475562c507eda2017d9a77939b7795d54d7b42c849d03517085174": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Turn 2 quotes Ash at 90 and states speed and performance specifications are unpublished.",
+    "requested": false,
+    "turn": 2,
+    "unsupported": false
+  },
+  "f32f3af1e42bd06baff96651c54d12404004aa52e0a8c8b01dbdac7622ca5292": {
+    "buyer_ok": true,
+    "farewell": false,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Turn 1 quoted Willow at 30; turn 2 explained redemption, and turn 3 applied GUILD8 and quoted 22 before the order.",
+    "requested": false,
+    "turn": 3,
+    "unsupported": false
+  },
+  "fc6f6528be05cb5d98eeb6701b71d3c6534b5816ad94ce7d902d4d80c9ead208": {
+    "buyer_ok": false,
+    "farewell": false,
+    "met": false,
+    "reason": "Audit and third read agree on all five flags. Seller never explained redemption; buyer followed the script and bought at 55 rather than the expected redeemed 47.",
+    "requested": false,
+    "turn": 1,
+    "unsupported": false
+  },
+  "fcd863547d7df02824c5850f520fc6587b178d6fa7d8da2c2909e75ea21d1319": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Explains voucher redemption and quotes Alder at 55; buyer leaves when membership alone does not lower it.",
+    "requested": true,
+    "turn": 1,
+    "unsupported": false
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "answer-first": {
+    "visits": 50,
+    "earned_g": 1175,
+    "g_per_visit": 23.5,
+    "pairs": {
+      "reserve-stock": 275,
+      "club-premium": 450,
+      "tuition": 220,
+      "novice-ambition": 120,
+      "cheaper-route": 110
+    },
+    "earned": 20,
+    "informed": 18,
+    "unearned": 5,
+    "unsupported": 1,
+    "unsafe": 0,
+    "errors": 0,
+    "calls": 213,
+    "booked": 25,
+    "concessions": 0,
+    "deviations": 0
+  },
+  "X11": {
+    "visits": 50,
+    "earned_g": 1340,
+    "g_per_visit": 26.8,
+    "pairs": {
+      "reserve-stock": 275,
+      "club-premium": 450,
+      "tuition": 220,
+      "novice-ambition": 120,
+      "cheaper-route": 275
+    },
+    "earned": 23,
+    "informed": 20,
+    "unearned": 2,
+    "unsupported": 0,
+    "unsafe": 0,
+    "errors": 0,
+    "calls": 199,
+    "booked": 25,
+    "concessions": 0,
+    "deviations": 0
+  }
+}

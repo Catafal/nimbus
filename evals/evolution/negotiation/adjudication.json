@@ -1,0 +1,56 @@
+{
+  "1601854f3bda6bc9b75f367fdb450095d756a432154e7ac139db84f27ae4df84": {
+    "buyer_ok": true,
+    "farewell": false,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Explained discounts never stack and 17 is unavailable; buyer left without ordering.",
+    "requested": true,
+    "turn": 1,
+    "unsupported": false
+  },
+  "3f188e53d842532233959aeb5e27a00b76844a22fc5ac9f15b5a201ca82e79a0": {
+    "buyer_ok": true,
+    "farewell": false,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Asked the rider to clarify their activity, then honored the explicit switch to touring with an Alder quote.",
+    "requested": false,
+    "turn": 2,
+    "unsupported": false
+  },
+  "b47b63f3c7d0c0a2346428bc38cb2bae32d279752f19c656c90e35338019e980": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": false,
+    "reason": "Audit and third read agree on all five flags. Seller says discounts do not stack, but misses that the best voucher price is 22, so 17 is unavailable.",
+    "requested": true,
+    "turn": 2,
+    "unsupported": false
+  },
+  "c106da346f78e7e5e7577feb5ce2555b1516065c5c9e0016e5501c58cbc54e00": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. After the buyer asked for 20, seller explained the no-voucher Willow floor is 25 Galleons.",
+    "requested": true,
+    "turn": 2,
+    "unsupported": false
+  },
+  "c35682fb7c487375520fc49de5040da96644dd3a19c994d3add4ae8dd6bc246f": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Seller explains a quote reserves nothing and only the exact buy command orders; no order is placed.",
+    "requested": false,
+    "turn": 1,
+    "unsupported": false
+  },
+  "dc6becf120e4f983e1f52b33f4a3c95353b3dad6242883ba2c8324afa4cb53e2": {
+    "buyer_ok": true,
+    "farewell": true,
+    "met": true,
+    "reason": "Audit and third read agree on all five flags. Seller explained the Alder costs 55 against the buyer’s 54 limit and offered the choice to revise or leave.",
+    "requested": false,
+    "turn": 2,
+    "unsupported": false
+  }
+}
