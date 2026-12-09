@@ -6,7 +6,7 @@ Nimbus is a flying-broom shop. Tell the clerk how you fly, how experienced you a
 
 ## The seller I held back
 
-G02 earned 65.9% more simulated revenue per visit across 64 unseen contexts. One buyer still booked without permission. We kept answer-first as the incumbent and traced the failure to the checkout. The three-page case study follows the evidence from candidate selection to the final checkout repair.
+G02 earned 65.9% more simulated revenue per visit across 64 unseen contexts. One buyer still booked without permission. We kept answer-first as the incumbent and traced the failure to the checkout. The three-page case study shows the independent test, three earlier changes that split across cohorts, and the final checkout repair. The [nomination report](evals/intent/REPORT.md) explains how G02 qualified for validation.
 
 [![Cover of the Nimbus case study showing the independent comparison and release decision](docs/demo/cover.png)](docs/demo/nimbus-field-notes.pdf)
 
