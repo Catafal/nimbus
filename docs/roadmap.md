@@ -1,5 +1,7 @@
 # Nimbus roadmap
 
+**Demo complete · 9 December 2026.** The next deliverable is the recorded walkthrough. The research milestones below preserve the sequence and the conditions for reopening release work. [Freeze decision](decisions.md#demo-freeze) · [Visual report](demo/nimbus-field-notes.pdf)
+
 The current seller answers handbook questions before quoting. [`baseline-v1`](https://github.com/Catafal/nimbus/tree/baseline-v1) preserves the original catalogue-only clerk. The [report index](../evals/reports/README.md) records measured work and decisions. Track future work in [GitHub issues](https://github.com/Catafal/nimbus/issues).
 
 ## Adopted direction · 6 December 2026

@@ -2,6 +2,7 @@
 
 | What you’re looking for | Where it lives |
 | --- | --- |
+| Show the frozen demo and explain the stopping decision | [Visual case study](demo/nimbus-field-notes.pdf) · [Freeze decision](decisions.md#demo-freeze) |
 | Check whether checkout reminders stopped and how each seller handled a change of mind | [V10 results and conversation receipts](../evals/quiet_pause/REPORT.md) |
 | Compare both sellers on the repaired development checkout | [V09 results, pressure and decision](../evals/repair_comparison/REPORT.md) |
 | Trace the two failed V08 checks and replay the development repairs | [Failure investigation and new evidence](../evals/repair/REPORT.md) |

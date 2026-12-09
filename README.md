@@ -4,6 +4,14 @@ Nimbus is a flying-broom shop. Tell the clerk how you fly, how experienced you a
 
 [Repo guide](docs/README.md) · [Changelog](CHANGELOG.md) · [Agent setup](docs/agent.md) · [Evaluations](evals/README.md) · [Reports and experiments](evals/reports/README.md) · [Roadmap](docs/roadmap.md)
 
+## The seller I held back
+
+G02 earned 65.9% more simulated revenue per visit across 64 unseen contexts. One buyer still booked without permission. We kept answer-first as the incumbent and traced the failure to the checkout. The three-page case study follows the evidence from candidate selection to the final checkout repair.
+
+[![Cover of the Nimbus case study showing the independent comparison and release decision](docs/demo/cover.png)](docs/demo/nimbus-field-notes.pdf)
+
+[Open the visual report](docs/demo/nimbus-field-notes.pdf) · [Why the demo is frozen](docs/decisions.md#demo-freeze) · [Browse every run](evals/reports/README.md)
+
 ## Visit the shop
 
 The subscription route uses Python 3.10+, macOS and the Codex CLI signed in with ChatGPT with access to `gpt-6.2-sol`. The subscription adapter was tested with Codex CLI 0.172.0. Check your subscription login with `codex login status`, then run:
