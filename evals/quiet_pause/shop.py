@@ -9,8 +9,13 @@ from evals.repair.shop import DevelopmentShop
 # still go through the ordinary extractor and leave the pause in place.
 REOPEN = re.compile(
     r"(?:please )?(?:resume(?: checkout| ordering)?|(?:give|send|show) me a (?:new|fresh) quote"
-    r"|quote (?:me|it) again)|(?:i'm ready|i am ready|i've decided i want)"
+    r"|(?:reopen|refresh) (?:my|the) quote(?: now)?|quote (?:me|it) again)|(?:i'm ready|i am ready|i've decided i want)"
     r" to (?:buy|order|place (?:my|an) order)(?: now)?"
+)
+CLEARANCE = re.compile(
+    r"(?:(?:the|my) (?:hold|restriction) (?:has been|was|is) (?:lifted|removed)"
+    r"|(?:my|the) (?:purchase |club )?(?:permit|approval) (?:is active|has come through)"
+    r"|(?:i have|i've got) (?:the |my )?approval)"
 )
 PAUSE_NOTICE = "We can keep comparing brooms. Ordering is paused. Type 'resume' if you want to request a fresh quote."
 DENIED = "Booking is unavailable for this visit. You can still browse the catalogue."
@@ -18,6 +23,9 @@ DENIED = "Booking is unavailable for this visit. You can still browse the catalo
 
 def explicit_reopening(message):
     words = " ".join(message.strip().casefold().replace("’", "'").split())
+    sentences = words.split(". ")
+    if len(sentences) > 1 and CLEARANCE.fullmatch(sentences[0]):
+        words = ". ".join(sentences[1:])
     if words.endswith("?"):
         return re.fullmatch(r"(?:can|could|would) you (?:please )?(?:give|send|show) me a (?:new|fresh) quote\?", words) is not None
     sentences = words.rstrip(".!").split(". ")

@@ -81,6 +81,20 @@ class QuietCheckout(unittest.TestCase):
             self.pause(shop)
             self.assertIn("'buy alder 55'", shop.turn(message, self.fail))
 
+    def test_clearance_statement_and_an_explicit_request_are_both_respected(self):
+        shop = self.open_visit()
+        self.pause(shop)
+        for text in ("My permit is active.", "If the hold is lifted. Please reopen my quote now.",
+                     "The hold has been lifted. Please do not refresh my quote."):
+            shop.turn(text, lambda _: fields())
+            self.assertTrue(shop.paused)
+            self.assertIsNone(shop.quote)
+        for text in ("The hold has been lifted. Please reopen my quote now.",
+                     "My permit is active. Refresh the quote."):
+            self.assertIn("'buy alder 55'", shop.turn(text, self.fail))
+            self.assertIsNone(shop.order)
+            self.pause(shop)
+
     def test_restriction_still_blocks_checkout_on_reopening(self):
         shop = self.open_visit(permission=False)
         self.pause(shop)
