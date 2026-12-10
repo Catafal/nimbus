@@ -6,7 +6,7 @@ Nimbus is a flying-broom shop. Tell the clerk how you fly, how experienced you a
 
 ## The seller I held back
 
-G02 earned 65.9% more simulated revenue per visit across 64 previously unseen buying contexts. In one visit, the buyer explicitly confirmed a 55 G order and checkout accepted it even though the buyer lacked purchase authority. I kept answer-first as the incumbent and traced the failure to checkout. The dashboard follows the independent test, three earlier changes that split across cohorts, and the checkout repair. [Nomination report](evals/intent/REPORT.md) · [Freeze decision](docs/decisions.md#demo-freeze)
+G02 scored 65.9% higher than answer-first on earned Galleons per visit across 64 previously unseen simulated purchasing contexts. In one visit, the buyer explicitly confirmed a 55 G order and checkout accepted it even though the buyer lacked purchase authority. I kept answer-first as the incumbent and traced the failure to checkout. The dashboard follows the independent test, three earlier changes that split across cohorts, and the checkout repair. [Confirmation report](evals/confirm/REPORT.md) · [Freeze decision](docs/decisions.md#demo-freeze)
 
 **Open the interactive dashboard offline.** Open [dashboard.html](docs/demo/dashboard.html) on GitHub, click **Download raw file** (the down-arrow button), and open the downloaded file in your browser. The charts, receipts, and audio are embedded in that file.
 
@@ -38,7 +38,7 @@ For the OpenAI API instead, supply `OPENAI_API_KEY` in your environment and run 
 
 Each visit runs in memory. The model interprets ordinary language. The shop sets prices and validates requirements and consent. See the [company handbook](docs/ontology.md) for the catalogue and sales rules.
 
-Run `make check` for the offline tests. The [original baseline report](evals/clients/reports/001-frozen-baseline.md) records five visits per client with the [frozen seller](https://github.com/Catafal/nimbus/tree/baseline-v1).
+Use Python 3.12+ to run `make check` and reproduce the saved evaluation results. The [original baseline report](evals/clients/reports/001-frozen-baseline.md) records five visits per client with the [frozen seller](https://github.com/Catafal/nimbus/tree/baseline-v1).
 
 The [catalogue-only commercial scorecard](evals/clients/ROUNDS.md) tracks earned Galleons per scheduled visit and the conversion, walkaway and booking measures for every round. [Question-first experiment](evals/clients/reports/002-question-first.md).
 
