@@ -16,6 +16,14 @@ For the demo build, `python3 docs/demo/dashboard_data.py --check` reconciles the
 
 [Repo guide](docs/README.md) · [Changelog](CHANGELOG.md) · [Agent setup](docs/agent.md) · [Evaluations](evals/README.md) · [Roadmap](docs/roadmap.md)
 
+## What I did and how I used Codex
+
+I’m Jordi Catafal. I built Nimbus with Codex. I set the shop rules, chose what to measure, and decided which changes to keep. I used Codex to help implement changes, design evaluations, and investigate failed conversations. [Decision log](docs/decisions.md) · [Example investigation](evals/intent/investigation.md)
+
+I checked Codex’s diagnoses against the original conversation, the shop rules, and the recorded order. For the purchase-authority failure, I used the exact order command from the saved visit as a regression test. The replay reproduced the prohibited booking in the frozen shop and verified that the development repair blocked it. [Checkout investigation](evals/repair/REPORT.md) · [Regression tests](tests/test_release_repairs.py)
+
+I set the release criteria before looking at the confirmation results. G02 passed the commercial test, but the prohibited booking and two errors in the incumbent meant the comparison failed the full set of checks. I kept answer-first as the incumbent and saved G02 for a fresh confirmation after the checkout work. [Registered plan](evals/confirm/plan.md) · [Confirmation results](evals/confirm/REPORT.md)
+
 ## Visit the shop
 
 The subscription route uses Python 3.10+, macOS and the Codex CLI signed in with ChatGPT with access to `gpt-6.2-sol`. The subscription adapter was tested with Codex CLI 0.172.0. Check your subscription login with `codex login status`, then run:
@@ -35,3 +43,7 @@ Run `make check` for the offline tests. The [original baseline report](evals/cli
 The [catalogue-only commercial scorecard](evals/clients/ROUNDS.md) tracks earned Galleons per scheduled visit and the conversion, walkaway and booking measures for every round. [Question-first experiment](evals/clients/reports/002-question-first.md).
 
 The current shop supports request-only lesson discounts and guild vouchers. The [discount policy](docs/ontology.md#discount-policy-v1) gives the eligible prices for every model. The [discount benchmark](evals/negotiation/README.md) compares both seller strategies on forty clients.
+
+## License
+
+Nimbus source code and its original documentation are available under the [MIT License](LICENSE). Third-party materials retain their own terms.
